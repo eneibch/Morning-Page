@@ -1,8 +1,9 @@
 """Refreshes data.json once a day. Standard library only.
 If a source fails, its section keeps the previous data and the page says so."""
-import html, json, os, re, time, urllib.error, urllib.parse, urllib.request
+import html, json, math, os, re, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from itertools import zip_longest
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -94,6 +95,76 @@ def parse_weather(j, place, now=None):
     return {"place": place, "now": j["current"]["temperature_2m"], "days": days}
 
 
+def sun_times(date, lat, lon):
+    """Sunrise and sunset from the standard NOAA formula, for the backup source."""
+    g = 2 * math.pi / 365 * (date.timetuple().tm_yday - .5)
+    eq = 229.18 * (.000075 + .001868 * math.cos(g) - .032077 * math.sin(g) - .014615 * math.cos(2 * g) - .040849 * math.sin(2 * g))
+    dec = .006918 - .399912 * math.cos(g) + .070257 * math.sin(g) - .006758 * math.cos(2 * g) + .000907 * math.sin(2 * g)
+    la = math.radians(lat)
+    h = math.degrees(math.acos(math.cos(math.radians(90.833)) / (math.cos(la) * math.cos(dec)) - math.tan(la) * math.tan(dec)))
+    day = datetime(date.year, date.month, date.day, tzinfo=timezone.utc)
+    return ", ".join(clock((day + timedelta(minutes=720 - 4 * (lon + x) - eq)).astimezone(TZ)) for x in (h, -h))
+
+
+def parse_nws(periods, c, now):
+    """National Weather Service hourly forecast, in the same shape as the main source."""
+    hours = []
+    for p in periods:
+        t = datetime.fromisoformat(p["startTime"]).astimezone(TZ)
+        mph = [int(x) for x in re.findall(r"\d+", p.get("windSpeed") or "0")]
+        hours.append({"t": t, "temp": p["temperature"], "rain": (p.get("probabilityOfPrecipitation") or {}).get("value") or 0,
+                      "hum": (p.get("relativeHumidity") or {}).get("value"), "wind": max(mph or [0]),
+                      "dir": p.get("windDirection", ""), "text": p["shortForecast"]})
+    days = []
+    for n in range(3):
+        date = (now + timedelta(days=n)).date()
+        start = datetime(date.year, date.month, date.day, 6, tzinfo=TZ)
+        hs = [h for h in hours if start <= h["t"] < start + timedelta(hours=24)]
+        if not hs:
+            continue
+        light = [h for h in hs if 7 <= h["t"].hour < 20] or hs
+        text = max((h["text"] for h in light), key=[h["text"] for h in light].count)
+        low = text.lower()
+        kind = ("snow" if "snow" in low else "rain" if re.search("rain|shower|storm|drizzle", low) else
+                "partly" if "partly" in low or "mostly sunny" in low or "mostly clear" in low else
+                "clear" if "sunny" in low or "clear" in low else "cloudy")
+        parts = []
+        for i, label in enumerate(("Morning", "Afternoon", "Evening", "Overnight")):
+            ph = [h for h in hs if int((h["t"] - start).total_seconds() // 21600) == i]
+            if ph:
+                parts.append({"label": label, "temp": (min if i == 3 else max)(h["temp"] for h in ph), "rain": max(h["rain"] for h in ph)})
+        windy, hum = max(hs, key=lambda h: h["wind"]), [h["hum"] for h in hs if h["hum"] is not None]
+        days.append({"date": date.isoformat(), "hi": max(h["temp"] for h in hs), "lo": min(h["temp"] for h in hs), "kind": kind,
+                     "text": text, "wet": wet_times([(h["t"], h["rain"], "snow" in h["text"].lower()) for h in hs]), "amount": "",
+                     "feels": "", "wind": f"Up to {windy['wind']} mph from the {windy['dir']}", "gust": "",
+                     "humidity": f"About {sum(hum) / len(hum):.0f}%" if hum else "", "sun": sun_times(date, c["lat"], c["lon"]),
+                     "parts": parts})
+    if not days:
+        raise ValueError("no hours in the forecast")
+    return {"place": c["place"], "now": hours[0]["temp"], "days": days}
+
+
+def nws(c, now):
+    point = get_json(f"https://api.weather.gov/points/{c['lat']},{c['lon']}")
+    return parse_nws(get_json(point["properties"]["forecastHourly"])["properties"]["periods"], c, now)
+
+
+def best_weather(c, now):
+    for wait in (0, 8):
+        time.sleep(wait)
+        try:
+            return weather(c)
+        except Exception as e:
+            note("Main weather source", e)
+    return nws(c, now)
+
+
+def weather_alerts(c):
+    j = get_json(f"https://api.weather.gov/alerts/active?point={c['lat']},{c['lon']}")
+    return [{"text": p["event"], "ends": p.get("ends") or p.get("expires")} for p in (f["properties"] for f in j.get("features", []))
+            if p.get("severity") in ("Moderate", "Severe", "Extreme")][:3]
+
+
 def weather(c):
     q = urllib.parse.urlencode({"latitude": c["lat"], "longitude": c["lon"], "timezone": str(TZ), "forecast_days": 4,
         "temperature_unit": "fahrenheit", "wind_speed_unit": "mph", "precipitation_unit": "inch", "current": "temperature_2m",
@@ -136,7 +207,8 @@ def games(t):
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=5)).strftime("%Y-%m-%dT%H:%MZ")
     ahead = [g for g in ahead if g["start"] >= cutoff]
     return {"record": j.get("team", {}).get("recordSummary", ""),
-            "last": max(done, key=key, default=None), "next": min(ahead, key=key, default=None)}
+            "last": max(done, key=key, default=None), "next": min(ahead, key=key, default=None),
+            "ahead": sorted(ahead, key=key)[:20]}
 
 
 def short_title(t):
@@ -266,6 +338,23 @@ def iufb_dates(now):
     return {"iufb_opener": {"date": local_day(g["start"]), "what": f"Season opener {'vs.' if g['home'] else 'at'} {g['opp']}"}}
 
 
+def game_days(teams, listed, now, per_team=2, days=45):
+    """The next games for each team. Baseball games against one opponent in a row count as one series."""
+    limit, out = (now + timedelta(days=days)).date().isoformat(), []
+    for t in teams:
+        taken, rows = {d["date"] for d in listed if d["team"] == t["short"]}, []
+        for g in t.get("ahead", []):
+            d = local_day(g["start"])
+            what = ("vs. " if g["home"] else "at ") + g["opp"]
+            if t["series"] and rows and rows[-1]["what"].endswith(what):
+                rows[-1]["end"] = d
+                continue
+            rows.append({"date": d, "team": t["short"], "what": f"{t['short']} {what}", "url": t["page"], "game": True, "live": True,
+                         "start": "" if g.get("timeTBD") or t["series"] else g["start"], "tv": "" if t["series"] else g.get("tv", "")})
+        out += [r for r in rows if r["date"] <= limit and r["date"] not in taken][:per_team]
+    return out
+
+
 def merge_dates(listed, live):
     """A live date replaces the listed one. The listed date stays as the backup."""
     out = []
@@ -301,6 +390,16 @@ def live_dates(now):
 
 
 # ---------- headlines ----------
+def when(text):
+    """Turns a feed's date into one format. Empty if the feed gives none we can read."""
+    try:
+        d = parsedate_to_datetime(text) if "," in text else datetime.fromisoformat(text.replace("Z", "+00:00"))
+        d = d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+        return d.astimezone(TZ).isoformat(timespec="minutes") if d.year > 2000 else ""
+    except (TypeError, ValueError, IndexError, AttributeError):
+        return ""
+
+
 def parse_rss(raw, limit, source=""):
     out, seen = [], set()
     for i in ET.fromstring(raw).iter("item"):
@@ -311,7 +410,7 @@ def parse_rss(raw, limit, source=""):
         if not title or title.lower() in seen:
             continue
         seen.add(title.lower())
-        out.append({"title": title, "url": url, "source": src})
+        out.append({"title": title, "url": url, "source": src, "date": when(i.findtext("pubDate") or "")})
         if len(out) == limit:
             break
     if not out:
@@ -330,7 +429,8 @@ def parse_bing(raw, limit):
         src = next((c.text for c in i if c.tag.endswith("Source") and c.text), "")
         title = (i.findtext("title") or "").strip()
         if title and link.startswith("http"):
-            out.append({"title": title, "url": re.sub(r"^http:", "https:", link), "source": src})
+            out.append({"title": title, "url": re.sub(r"^http:", "https:", link), "source": src,
+                        "date": when(i.findtext("pubDate") or "")})
     if not out:
         raise ValueError("Bing had no headlines")
     return out[:limit]
@@ -380,8 +480,9 @@ def espn_news(path, team=None):
 
 
 def team_news(t, skip):
-    mixed = gather(t["name"], [lambda: google(t["query"], 3), *[lambda f=f: site_feed(f) for f in t["feeds"]],
-                               lambda: espn_news(t["espn"], t["id"])])
+    named = lambda items: [h for h in items if any(has(plain(h["title"]), w) for w in t["must"])]
+    mixed = gather(t["name"], [lambda: named(google(t["query"], 3)), *[lambda f=f: site_feed(f) for f in t["feeds"]],
+                               lambda: named(espn_news(t["espn"], t["id"]))])
     for each in (1, 3):                         # one story per outlet when there are enough outlets
         out = rank(mixed, 3, t["prefer"], [*skip, *t["exclude"]], per_source=each)
         if len(out) == 3:
@@ -389,14 +490,22 @@ def team_news(t, skip):
     return out
 
 
+def has(text, word):
+    return re.search(r"(?<!\w)" + re.escape(word.lower()) + r"(?!\w)", text)
+
+
+def plain(text):
+    return text.lower().replace("’", "'").replace("‘", "'")
+
+
 def rank(items, limit, prefer=(), exclude=(), mine=None, max_mine=2, per_source=2):
     """Feed order is the starting point. Preferred outlets and my teams move up;
     excluded words drop out; no outlet or team can take over the list."""
-    has = lambda text, w: re.search(r"(?<!\w)" + re.escape(w.lower()) + r"(?!\w)", text)
+    oldest = (datetime.now(TZ) - timedelta(days=8)).isoformat()
     scored = []
     for i, h in enumerate(items):
-        text = h["title"].lower().replace("’", "'").replace("‘", "'")
-        if any(w.lower() in text for w in exclude):
+        text = plain(h["title"])
+        if any(w.lower() in text for w in exclude) or (h.get("date") and h["date"] < oldest):
             continue
         h = dict(h)
         tag = next((name for name, words in (mine or {}).items() if any(has(text, w) for w in words)), None)
@@ -445,7 +554,7 @@ def parse_espn_news(j):
         if len(leagues) > 1:                    # general features that ESPN files under every sport
             continue
         if a.get("type") != "Media" and a.get("headline") and url.startswith("https://"):
-            out.append({"title": a["headline"].strip(), "url": url, "source": "ESPN"})
+            out.append({"title": a["headline"].strip(), "url": url, "source": "ESPN", "date": when(a.get("published") or "")})
     if not out:
         raise ValueError("ESPN list was empty")
     return out
@@ -464,6 +573,84 @@ def pick_league(mixed, l, skip):
     # League-wide stories come only from the outlets listed under "prefer".
     trusted = [h for h in ranked if h.get("mine") or h["source"] in l["prefer"]]
     return (trusted if len(trusted) >= 3 else ranked)[:6]
+
+
+# ---------- Chicago ----------
+def chicago_news(c):
+    mixed = gather("Chicago", [*[lambda f=f: site_feed(f) for f in c["feeds"]], lambda: google(c["query"], 2)])
+    return pick_chicago(mixed, c)
+
+
+def pick_chicago(items, c):
+    """Keeps practical stories only: it must name something useful and nothing on the avoid list."""
+    keep = []
+    for h in items:
+        text = plain(h["title"])
+        if any(has(text, w) for w in c["practical"] + c["near"]) and not any(has(text, w) for w in c["avoid"]):
+            keep.append(h)
+    return rank(keep, 6, c["prefer"], (), {"Near you": c["near"]}, max_mine=3, per_source=3)
+
+
+# ---------- pictures ----------
+def strip_tags(t):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t or ""))).strip()
+
+
+def sentences(t, limit):
+    """Whole sentences up to a length."""
+    out = ""
+    for s in re.split(r"(?<=[.!?])\s+(?=[A-Z\"“])", t):
+        if out and len(out) + len(s) > limit:
+            break
+        out = (out + " " + s).strip()
+    return out
+
+
+ART = "https://api.artic.edu/api/v1/artworks/search?params="
+
+
+def art(today):
+    """One highlight a day from the Art Institute of Chicago's public-domain works."""
+    def page(n):
+        q = {"query": {"bool": {"filter": [{"term": {"is_public_domain": True}}, {"term": {"is_boosted": True}}, {"exists": {"field": "image_id"}}]}},
+             "sort": [{"id": "asc"}], "limit": 1, "page": n,
+             "fields": ["id", "title", "artist_title", "artist_display", "date_display", "medium_display", "image_id", "short_description", "description", "thumbnail"]}
+        return get_json(ART + urllib.parse.quote(json.dumps(q)))
+    total = min(page(1)["pagination"]["total"], 900)
+    if not total:
+        raise ValueError("no artworks found")
+    return parse_art(page(today.toordinal() * 37 % total + 1)["data"][0])      # steps through the collection out of order
+
+
+def parse_art(a):
+    return {"title": a["title"], "by": a.get("artist_title") or strip_tags((a.get("artist_display") or "").split("\n")[0]),
+            "date": a.get("date_display") or "", "medium": a.get("medium_display") or "",
+            "text": sentences(strip_tags(a.get("short_description") or a.get("description")), 320),
+            "image": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/843,/0/default.jpg",
+            "alt": (a.get("thumbnail") or {}).get("alt_text") or a["title"], "url": f"https://www.artic.edu/artworks/{a['id']}"}
+
+
+def nasa():
+    """Astronomy Picture of the Day, from NASA's data service or, if that is busy, its web page."""
+    try:
+        a = get_json("https://api.nasa.gov/planetary/apod?thumbs=true&api_key=" + (os.environ.get("NASA_API_KEY") or "DEMO_KEY"))
+        image = a.get("url") if a.get("media_type") == "image" else a.get("thumbnail_url")
+        return {"title": a["title"], "text": sentences(strip_tags(a["explanation"]), 320), "image": image or "", "alt": a["title"],
+                "credit": strip_tags(a.get("copyright")) or "NASA", "date": a["date"], "video": a.get("media_type") != "image",
+                "url": "https://apod.nasa.gov/apod/ap" + a["date"][2:].replace("-", "") + ".html"}
+    except Exception as e:
+        note("NASA data service", e)
+    return parse_apod_page(get("https://apod.nasa.gov/apod/astropix.html").decode("utf-8", "replace"))
+
+
+def parse_apod_page(p):
+    image = re.search(r"<img\s+src=\"(image/[^\"]+)\"", p, re.I)
+    title = strip_tags(re.search(r"<b>(.+?)</b>", p, re.S | re.I)[1])
+    text = strip_tags(re.search(r"Explanation:\s*</b>(.+?)(?:<p>\s*<center>|Tomorrow's picture)", p, re.S | re.I)[1])
+    credit = re.search(r"Credit[^:]*:\s*</b>(.+?)</center>", p, re.S | re.I)
+    return {"title": title, "text": sentences(text, 320), "image": "https://apod.nasa.gov/apod/" + image[1] if image else "",
+            "alt": title, "credit": strip_tags(credit[1]) if credit else "NASA", "date": "", "video": not image,
+            "url": "https://apod.nasa.gov/apod/astropix.html"}
 
 
 # ---------- posts on X (optional, paid) ----------
@@ -580,7 +767,12 @@ def build(cfg, old, now):
             note("FAILED " + label, e)
             stale.append(label)
 
-    new["weather"] = attempt("weather", lambda: weather(cfg["weather"])) or old["weather"]
+    new["weather"] = attempt("weather", lambda: best_weather(cfg["weather"], now)) or old["weather"]
+    try:
+        new["weather"] = {**new["weather"], "alerts": weather_alerts(cfg["weather"])}
+    except Exception as e:
+        note("Weather alerts", e)
+        new["weather"] = {**new["weather"], "alerts": []}
     before = {t["name"]: t for t in old["teams"]}
     new["teams"] = []
     for t in cfg["teams"]:
@@ -589,9 +781,14 @@ def build(cfg, old, now):
         if g:
             row.update(g)
             if g["next"]: row.pop("idle", None)
+        else:
+            row["ahead"] = [row["next"]] if row["next"] else []
         row["news"] = attempt(t["name"] + " headlines", lambda: team_news(t, cfg["skip"])) or row["news"]
         new["teams"].append(row)
     new["national"] = attempt("national news", lambda: merged_news(cfg["news"]["national"], 6, (), [*cfg["skip"], *cfg["skip_news"]], 3)) or old["national"]
+    new["chicago"] = attempt("Chicago news", lambda: chicago_news(cfg["chicago"])) or old.get("chicago", [])
+    new["art"] = attempt("art of the day", lambda: art(now.date())) or old.get("art")
+    new["nasa"] = attempt("NASA photo", nasa) or old.get("nasa")
     new["watch"] = attempt("big games", lambda: big_games(cfg, now)) or []     # never show an old schedule
     was = {l["name"]: l for l in old["leagues"]}
     new["leagues"] = []
@@ -615,6 +812,8 @@ def build(cfg, old, now):
     live, failed = live_dates(now)
     stale += failed
     new["dates"] = merge_dates(cfg["dates"], live)
+    rows = [{**c, "ahead": t.pop("ahead", [])} for c, t in zip(cfg["teams"], new["teams"])]
+    new["dates"] = sorted(new["dates"] + game_days(rows, new["dates"], now), key=lambda d: d["date"])
     for k in ("alerts", "tba", "voices"):
         new[k] = cfg[k]
     new["problems"] = list(PROBLEMS)
