@@ -271,12 +271,26 @@
     "mock draft",
     "promo code",
     "how to watch",
-    "live stream"
+    "live stream",
+    "gameday",
+    "start 'em",
+    "sit 'em",
+    "start em",
+    "probable pitchers",
+    "final score",
+    "box score",
+    "game notes",
+    "basketball stats",
+    "football stats",
+    "roundup",
+    "scores, rankings",
+    "bowl game schedule",
+    "on social media",
+    "new site"
   ],
   "leagues": [
     {
       "name": "NFL",
-      "rss": "https://www.espn.com/espn/rss/nfl/news",
       "query": "NFL",
       "mine": {
         "Bears": [
@@ -291,12 +305,16 @@
         "NFL.com",
         "CBS Sports",
         "NBC Sports",
-        "AP News"
-      ]
+        "AP News",
+        "Yahoo Sports",
+        "USA Today",
+        "Sports Illustrated",
+        "FOX Sports"
+      ],
+      "espn": "football/nfl"
     },
     {
       "name": "NCAA football",
-      "rss": "https://www.espn.com/espn/rss/ncf/news",
       "query": "\"college football\"",
       "mine": {
         "IU football": [
@@ -314,12 +332,17 @@
         "The Athletic",
         "CBS Sports",
         "AP News",
-        "On3"
-      ]
+        "On3",
+        "Yahoo Sports",
+        "USA Today",
+        "Sports Illustrated",
+        "NBC Sports",
+        "FOX Sports"
+      ],
+      "espn": "football/college-football"
     },
     {
       "name": "NCAA basketball",
-      "rss": "https://www.espn.com/espn/rss/ncb/news",
       "query": "\"men's college basketball\"",
       "mine": {
         "IU basketball": [
@@ -336,12 +359,17 @@
         "ESPN",
         "The Athletic",
         "CBS Sports",
-        "AP News"
-      ]
+        "AP News",
+        "Yahoo Sports",
+        "USA Today",
+        "Sports Illustrated",
+        "NBC Sports",
+        "FOX Sports"
+      ],
+      "espn": "basketball/mens-college-basketball"
     },
     {
       "name": "MLB",
-      "rss": "https://www.espn.com/espn/rss/mlb/news",
       "query": "MLB",
       "mine": {
         "White Sox": [
@@ -354,8 +382,14 @@
         "The Athletic",
         "MLB Trade Rumors",
         "MLB.com",
-        "AP News"
-      ]
+        "AP News",
+        "Yahoo Sports",
+        "USA Today",
+        "Sports Illustrated",
+        "NBC Sports",
+        "FOX Sports"
+      ],
+      "espn": "baseball/mlb"
     }
   ],
   "voices": [

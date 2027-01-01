@@ -72,7 +72,8 @@ def parse_weather(j, place, now=None):
                 temps = [h["temperature_2m"][k] for k in ks]
                 parts.append({"label": label, "temp": min(temps) if n == 3 else max(temps), "rain": max(chance[k] for k in ks)})
         rain, snow = sum(h["precipitation"][k] or 0 for k in ahead), sum(h["snowfall"][k] or 0 for k in ahead)
-        kind, text = sky(d["weather_code"][i])
+        daytime = [h["weather_code"][k] for k in ahead if 7 <= at[k].hour < 20] or [d["weather_code"][i]]
+        kind, text = sky(max(set(daytime), key=daytime.count))        # the sky for most of the day
         hum = [h["relative_humidity_2m"][k] for k in idx if h["relative_humidity_2m"][k] is not None]
         days.append({
             "date": date, "hi": d["temperature_2m_max"][i], "lo": d["temperature_2m_min"][i], "kind": kind, "text": text,
@@ -89,7 +90,7 @@ def parse_weather(j, place, now=None):
 def weather(c):
     q = urllib.parse.urlencode({"latitude": c["lat"], "longitude": c["lon"], "timezone": str(TZ), "forecast_days": 4,
         "temperature_unit": "fahrenheit", "wind_speed_unit": "mph", "precipitation_unit": "inch", "current": "temperature_2m",
-        "hourly": "temperature_2m,relative_humidity_2m,precipitation_probability,precipitation,snowfall",
+        "hourly": "weather_code,temperature_2m,relative_humidity_2m,precipitation_probability,precipitation,snowfall",
         "daily": "weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min,"
                  "wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,sunrise,sunset"})
     return parse_weather(get_json("https://api.open-meteo.com/v1/forecast?" + q), c["place"])
@@ -162,7 +163,7 @@ def rank(items, limit, prefer=(), exclude=(), mine=None, max_mine=2, per_source=
     has = lambda text, w: re.search(r"(?<!\w)" + re.escape(w.lower()) + r"(?!\w)", text)
     scored = []
     for i, h in enumerate(items):
-        text = h["title"].lower()
+        text = h["title"].lower().replace("’", "'").replace("‘", "'")
         if any(w.lower() in text for w in exclude):
             continue
         h = dict(h)
@@ -203,9 +204,21 @@ def merged_news(feeds, limit, prefer, exclude, per_source):
     return rank([h for row in zip_longest(*items) for h in row if h], limit, prefer, exclude, per_source=per_source)
 
 
+def parse_espn_news(j):
+    """Stories only: ESPN's list also holds video clips."""
+    out = []
+    for a in j.get("articles", []):
+        url = a.get("links", {}).get("web", {}).get("href", "")
+        if a.get("type") != "Media" and a.get("headline") and url.startswith("https://"):
+            out.append({"title": a["headline"].strip(), "url": url, "source": "ESPN"})
+    if not out:
+        raise ValueError("ESPN list was empty")
+    return out
+
+
 def league_news(l, skip):
     items = []
-    for fn in (lambda: parse_rss(get(l["rss"]), 25, source="ESPN"), lambda: google(l["query"], 1),
+    for fn in (lambda: parse_espn_news(get_json(f"https://site.api.espn.com/apis/site/v2/sports/{l['espn']}/news?limit=25")), lambda: google(l["query"], 1),
                lambda: google(" OR ".join(f'"{w}"' for ws in l["mine"].values() for w in ws[:2]), 2)):
         try:
             items.append(fn())
