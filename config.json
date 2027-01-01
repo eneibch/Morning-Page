@@ -164,14 +164,16 @@
       "end": "2027-01-15",
       "team": "NCAA football",
       "what": "College Football Playoff semifinals",
-      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games"
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+      "auto": "cfp_semis"
     },
     {
       "date": "2027-01-16",
       "end": "2027-01-18",
       "team": "Bears",
       "what": "NFL Wild Card weekend",
-      "url": "https://www.steelers.com/news/2027-nfl-key-dates"
+      "url": "https://www.steelers.com/news/2027-nfl-key-dates",
+      "auto": "nfl_wildcard"
     },
     {
       "date": "2027-01-19",
@@ -183,20 +185,23 @@
       "date": "2027-01-25",
       "team": "NCAA football",
       "what": "National championship, Las Vegas",
-      "url": "https://fanaticsmarkets.com/learn/college-football-playoff-rankings"
+      "url": "https://fanaticsmarkets.com/learn/college-football-playoff-rankings",
+      "auto": "cfp_final"
     },
     {
       "date": "2027-02-14",
       "team": "NFL",
       "what": "Super Bowl LXI",
-      "url": "https://bvmsports.com/2026/12/24/2027-nfl-key-dates-combine-free-agency-draft-and-more/"
+      "url": "https://bvmsports.com/2026/12/24/2027-nfl-key-dates-combine-free-agency-draft-and-more/",
+      "auto": "super_bowl"
     },
     {
       "date": "2027-02-19",
       "team": "White Sox",
       "what": "First spring training game, at the Dodgers",
       "url": "https://www.espn.com/mlb/team/schedule/_/name/chw",
-      "atRisk": true
+      "atRisk": true,
+      "auto": "sox_spring"
     },
     {
       "date": "2027-03-10",
@@ -222,14 +227,16 @@
       "team": "White Sox",
       "what": "Opening Day, at Detroit",
       "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
-      "atRisk": true
+      "atRisk": true,
+      "auto": "sox_opener"
     },
     {
       "date": "2027-04-01",
       "team": "White Sox",
       "what": "Home opener at Rate Field",
       "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
-      "atRisk": true
+      "atRisk": true,
+      "auto": "sox_home"
     },
     {
       "date": "2027-04-03",
@@ -256,7 +263,8 @@
       "date": "2027-08-28",
       "team": "IU football",
       "what": "Season opener vs. Jacksonville State",
-      "url": "https://fbschedules.com/indiana-adds-jacksonville-state-to-2027-football-schedule-per-report/"
+      "url": "https://fbschedules.com/indiana-adds-jacksonville-state-to-2027-football-schedule-per-report/",
+      "auto": "iufb_opener"
     }
   ],
   "skip": [
@@ -286,7 +294,16 @@
     "scores, rankings",
     "bowl game schedule",
     "on social media",
-    "new site"
+    "new site",
+    "game summary",
+    "pregame",
+    "tv schedule",
+    "wildest bets",
+    "photos:",
+    "prospect vote",
+    "reacts results",
+    "minecraft",
+    "soxon35th.com"
   ],
   "leagues": [
     {
@@ -309,9 +326,23 @@
         "Yahoo Sports",
         "USA Today",
         "Sports Illustrated",
-        "FOX Sports"
+        "FOX Sports",
+        "NCAA.com",
+        "On3",
+        "The New York Times",
+        "MLB Trade Rumors"
       ],
-      "espn": "football/nfl"
+      "espn": "football/nfl",
+      "sites": [
+        "espn.com",
+        "cbssports.com",
+        "apnews.com",
+        "nytimes.com/athletic",
+        "sports.yahoo.com",
+        "si.com",
+        "nbcsports.com",
+        "nfl.com"
+      ]
     },
     {
       "name": "NCAA football",
@@ -337,9 +368,22 @@
         "USA Today",
         "Sports Illustrated",
         "NBC Sports",
-        "FOX Sports"
+        "FOX Sports",
+        "NCAA.com",
+        "The New York Times",
+        "MLB Trade Rumors"
       ],
-      "espn": "football/college-football"
+      "espn": "football/college-football",
+      "sites": [
+        "espn.com",
+        "cbssports.com",
+        "apnews.com",
+        "nytimes.com/athletic",
+        "sports.yahoo.com",
+        "si.com",
+        "nbcsports.com",
+        "on3.com"
+      ]
     },
     {
       "name": "NCAA basketball",
@@ -364,9 +408,23 @@
         "USA Today",
         "Sports Illustrated",
         "NBC Sports",
-        "FOX Sports"
+        "FOX Sports",
+        "NCAA.com",
+        "On3",
+        "The New York Times",
+        "MLB Trade Rumors"
       ],
-      "espn": "basketball/mens-college-basketball"
+      "espn": "basketball/mens-college-basketball",
+      "sites": [
+        "espn.com",
+        "cbssports.com",
+        "apnews.com",
+        "nytimes.com/athletic",
+        "sports.yahoo.com",
+        "si.com",
+        "nbcsports.com",
+        "ncaa.com"
+      ]
     },
     {
       "name": "MLB",
@@ -387,9 +445,24 @@
         "USA Today",
         "Sports Illustrated",
         "NBC Sports",
-        "FOX Sports"
+        "FOX Sports",
+        "NCAA.com",
+        "On3",
+        "The New York Times",
+        "CBS Sports"
       ],
-      "espn": "baseball/mlb"
+      "espn": "baseball/mlb",
+      "sites": [
+        "espn.com",
+        "cbssports.com",
+        "apnews.com",
+        "nytimes.com/athletic",
+        "sports.yahoo.com",
+        "si.com",
+        "nbcsports.com",
+        "mlbtraderumors.com",
+        "mlb.com/news"
+      ]
     }
   ],
   "voices": [
@@ -475,20 +548,19 @@
     }
   ],
   "x_posts_per_group": 12,
-  "watch": [
-    {
-      "title": "Peach Bowl",
-      "what": "BYU vs. Georgia",
-      "tv": "ABC, ESPN",
-      "start": "2027-01-01T21:00Z"
-    },
-    {
-      "title": "Rose Bowl",
-      "what": "Wake Forest vs. Texas",
-      "start": "2027-01-02T01:00Z"
-    }
-  ],
   "skip_news": [
     "opinion |"
+  ],
+  "big_games": [
+    "playoff",
+    "bowl",
+    "championship",
+    "final four",
+    "elite eight",
+    "sweet 16",
+    "world series",
+    "wild card",
+    "all-star",
+    "opening day"
   ]
 }

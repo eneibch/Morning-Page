@@ -132,6 +132,145 @@ def games(t):
             "last": max(done, key=key, default=None), "next": min(ahead, key=key, default=None)}
 
 
+def parse_big_games(j, words, now):
+    """Playoffs, bowls and championships in the next five days, by the name ESPN gives them."""
+    out = []
+    for e in j.get("events", []):
+        comp = e["competitions"][0]
+        title = next((n["headline"] for n in comp.get("notes", []) if n.get("headline")), "")
+        start = datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
+        if comp["status"]["type"].get("state") == "post" or not any(w in title.lower() for w in words):
+            continue
+        if not now - timedelta(hours=5) < start < now + timedelta(days=5):
+            continue
+        side = {t["homeAway"]: t["team"].get("shortDisplayName") or t["team"]["displayName"] for t in comp["competitors"]}
+        out.append({"title": title, "what": f"{side['away']} vs. {side['home']}", "start": e["date"],
+                    "tv": ", ".join(dict.fromkeys(n for b in comp.get("broadcasts", []) for n in b.get("names", []))),
+                    "timeTBD": comp.get("timeValid") is False})
+    return out
+
+
+def big_games(cfg, now):
+    out, answered = [], 0
+    for l in cfg["leagues"]:
+        try:
+            j = get_json(f"https://site.api.espn.com/apis/site/v2/sports/{l['espn']}/scoreboard")
+            out += parse_big_games(j, cfg["big_games"], now)
+            answered += 1
+        except Exception as e:
+            print("Partial big games", l["name"], e)
+    if not answered:
+        raise ValueError("no scoreboard answered")
+    return sorted(out, key=lambda g: g["start"])[:8]
+
+
+# ---------- key dates that follow live schedules ----------
+ESPN_BOARD = "https://site.api.espn.com/apis/site/v2/sports/{}/scoreboard?{}"
+
+
+def local_day(iso):
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ).date().isoformat()
+
+
+def mlb_games(j, team_id):
+    """Official MLB schedule, oldest first, leaving out postponed and cancelled games."""
+    out = []
+    for d in j.get("dates", []):
+        for g in d["games"]:
+            if g["status"]["detailedState"].startswith(("Postponed", "Cancel")):
+                continue
+            home = g["teams"]["home"]["team"]["id"] == team_id
+            out.append({"date": g.get("officialDate") or d["date"], "home": home,
+                        "opp": g["teams"]["away" if home else "home"]["team"]["name"]})
+    return sorted(out, key=lambda g: g["date"])
+
+
+def sox_dates(now):
+    def first(kind):
+        return mlb_games(get_json("https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=145"
+                                  f"&season={now.year}&gameTypes={kind}"), 145)
+    name = lambda what, g: f"{what}, {'vs.' if g['home'] else 'at'} {g['opp']}"
+    out, spring, season = {}, first("S"), first("R")
+    if spring:
+        out["sox_spring"] = {"date": spring[0]["date"], "what": name("First spring training game", spring[0])}
+    if season:
+        out["sox_opener"] = {"date": season[0]["date"], "what": name("Opening Day", season[0])}
+        home = next((g for g in season if g["home"]), None)
+        if home:
+            out["sox_home"] = {"date": home["date"], "what": name("Home opener", home)}
+    return out
+
+
+def board_days(j, words=None):
+    days = []
+    for e in j.get("events", []):
+        title = next((n["headline"] for n in e["competitions"][0].get("notes", []) if n.get("headline")), "")
+        if words is None or any(w in title.lower() for w in words):
+            days.append(local_day(e["date"]))
+    return {"date": min(days), "end": max(days)} if days else None
+
+
+def nfl_dates(now):
+    year, out = now.year if now.month > 2 else now.year - 1, {}
+    for key, week in (("nfl_wildcard", 1), ("super_bowl", 5)):
+        d = board_days(get_json(ESPN_BOARD.format("football/nfl", f"dates={year}&seasontype=3&week={week}")))
+        if d:
+            out[key] = d
+    return out
+
+
+def cfp_dates(now):
+    if now.month not in (12, 1):
+        return {}
+    span = f"{now:%Y%m%d}-{now + timedelta(days=45):%Y%m%d}"
+    j = get_json(ESPN_BOARD.format("football/college-football", f"dates={span}&groups=80&limit=300"))
+    found = {"cfp_semis": board_days(j, ["playoff semifinal"]), "cfp_final": board_days(j, ["playoff national championship"])}
+    return {k: v for k, v in found.items() if v}
+
+
+def iufb_dates(now):
+    j = get_json(ESPN.format("football/college-football", 84) + f"?season={now.year}&seasontype=2")
+    done, ahead = parse_games(j, 84)
+    if done or not ahead:
+        return {}
+    g = min(ahead, key=lambda g: g["start"])
+    return {"iufb_opener": {"date": local_day(g["start"]), "what": f"Season opener {'vs.' if g['home'] else 'at'} {g['opp']}"}}
+
+
+def merge_dates(listed, live):
+    """A live date replaces the listed one. The listed date stays as the backup."""
+    out = []
+    for d in listed:
+        d, new = dict(d), live.get(d.get("auto"))
+        d.pop("auto", None)
+        if new:
+            gap = abs((datetime.fromisoformat(new["date"]) - datetime.fromisoformat(d["date"])).days)
+            if gap <= 150:                      # further off than that is a different season
+                d["live"] = True
+                inside = d.get("end") and d["date"] <= new["date"] <= d["end"]
+                if not inside:                  # early placeholders can sit on one day of a weekend
+                    if gap:
+                        print("Date moved:", d["what"], d["date"], "->", new["date"])
+                    d["date"] = new["date"]
+                    d.pop("end", None)
+                    if new.get("end", new["date"]) != new["date"]:
+                        d["end"] = new["end"]
+                    d["what"] = new.get("what", d["what"])
+        out.append(d)
+    return sorted(out, key=lambda d: d["date"])
+
+
+def live_dates(now):
+    live, failed = {}, []
+    for label, fn in (("MLB", sox_dates), ("NFL", nfl_dates), ("playoff", cfp_dates), ("IU football", iufb_dates)):
+        try:
+            live.update(fn(now))
+        except Exception as e:
+            print("Partial dates", label, type(e).__name__, e)
+            failed.append(label + " dates")
+    return live, failed
+
+
 # ---------- headlines ----------
 def parse_rss(raw, limit, source=""):
     out, seen = [], set()
@@ -218,7 +357,7 @@ def parse_espn_news(j):
 
 def league_news(l, skip):
     items = []
-    for fn in (lambda: parse_espn_news(get_json(f"https://site.api.espn.com/apis/site/v2/sports/{l['espn']}/news?limit=25")), lambda: google(l["query"], 1),
+    for fn in (lambda: parse_espn_news(get_json(f"https://site.api.espn.com/apis/site/v2/sports/{l['espn']}/news?limit=25")), lambda: google(f"{l['query']} ({' OR '.join('site:' + x for x in l['sites'])})", 2),
                lambda: google(" OR ".join(f'"{w}"' for ws in l["mine"].values() for w in ws[:2]), 2)):
         try:
             items.append(fn())
@@ -227,7 +366,10 @@ def league_news(l, skip):
     if not items:
         raise ValueError("no feed answered")
     mixed = [h for row in zip_longest(*items) for h in row if h]
-    return rank(mixed, 6, l["prefer"], [*skip, *l["exclude"]], l["mine"], per_source=3)
+    ranked = rank(mixed, 40, l["prefer"], [*skip, *l["exclude"]], l["mine"], per_source=3)
+    # League-wide stories come only from the outlets listed under "prefer".
+    trusted = [h for h in ranked if h.get("mine") or h["source"] in l["prefer"]]
+    return (trusted if len(trusted) >= 3 else ranked)[:6]
 
 
 # ---------- posts on X (optional, paid) ----------
@@ -354,6 +496,7 @@ def build(cfg, old, now):
         row["news"] = attempt(t["name"] + " headlines", lambda: rank(google(t["query"], 3), 3, t["prefer"], [*cfg["skip"], *t["exclude"]], per_source=1)) or row["news"]
         new["teams"].append(row)
     new["national"] = attempt("national news", lambda: merged_news(cfg["news"]["national"], 6, (), [*cfg["skip"], *cfg["skip_news"]], 3)) or old["national"]
+    new["watch"] = attempt("big games", lambda: big_games(cfg, now)) or []     # never show an old schedule
     was = {l["name"]: l for l in old["leagues"]}
     new["leagues"] = [{"name": l["name"], "news": attempt(l["name"] + " news", lambda: league_news(l, cfg["skip"]))
                        or was.get(l["name"], {}).get("news", [])} for l in cfg["leagues"]]
@@ -370,7 +513,10 @@ def build(cfg, old, now):
     if idx: m["indexes"], m["note"] = idx
     new["markets"] = m
     new["lesson"] = attempt("daily read", lambda: lesson(cfg, now.date())) or old["lesson"]
-    for k in ("dates", "alerts", "tba", "voices", "watch"):
+    live, failed = live_dates(now)
+    stale += failed
+    new["dates"] = merge_dates(cfg["dates"], live)
+    for k in ("alerts", "tba", "voices"):
         new[k] = cfg[k]
     new["updated"], new["stale"] = now.isoformat(timespec="seconds"), stale
     return new
