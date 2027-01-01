@@ -1,7 +1,7 @@
 name: Daily refresh
 on:
   schedule:
-    - cron: "47 10 * * *"   # 4:47 a.m. Central in winter, 5:47 a.m. in summer
+    - cron: "47 10 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,8 +18,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: python update.py
         env:
@@ -32,7 +32,7 @@ jobs:
           git add data.json
           git diff --cached --quiet || (git commit -m "Daily refresh" && git push)
       - run: mkdir site && cp index.html data.json site/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with: {path: site}
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
