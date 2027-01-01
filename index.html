@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My morning page</title>
+<meta name="claude:search" content="A personal daily dashboard built from cards: Chicago weather, a scrolling ticker of upcoming games and dates, four teams, league-wide sports news, key dates, voices on X, national and market headlines, and a short read. Cards can be moved, resized or hidden. Neutral grey with ink and vermilion. Also called a morning briefing, start page or news digest.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9e9e7,#101012);--card:light-dark(#fff,#1b1b1e);--ink:light-dark(#151517,#f3f3f1);--soft:light-dark(#5d5d62,#a5a5ab);--rule:light-dark(#e3e3e1,#303035);--fill:light-dark(#f1f1ef,#28282c);--hot:light-dark(#d23a12,#ff7a52);--dark:light-dark(#18181b,#242429)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}ul{list-style:none;margin:0;padding:0}h1{font-size:clamp(30px,4.4vw,42px);line-height:1.05;font-weight:600;letter-spacing:-.03em}h2{font-size:17px;font-weight:600;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:3px}:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+.soft{color:var(--soft)}.s{font-size:13px}.n{font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+button{font:600 14px Onest,system-ui,sans-serif;color:var(--ink);background:var(--card);border:0;border-radius:99px;min-height:44px;padding:0 18px;cursor:pointer}button:hover{background:var(--fill)}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<style>
+.wrap{max-width:1320px;margin:auto;padding:24px clamp(16px,2.4vw,32px) 48px}header{display:flex;flex-wrap:wrap;gap:14px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;grid-auto-flow:dense}
+.card{grid-column:span var(--w);background:var(--card);border-radius:20px;padding:20px;display:flex;flex-direction:column}.card>h2{margin-bottom:12px}
+@media(max-width:1020px){.card{grid-column:span 6}.card.big{grid-column:span 12}}@media(max-width:600px){.card,.card.big{grid-column:span 12}}
+.card li+li{border-top:1px solid var(--rule)}.hl li{padding:10px 0}.hl a{font-weight:500;line-height:1.38;display:block}.hl li:first-child{padding-top:0}
+.tag{display:inline-block;background:var(--hot);color:light-dark(#fff,#1d0a04);border-radius:6px;padding:0 7px;font-size:13px;font-weight:600;margin-right:6px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 14px}.tools button{background:var(--fill);color:var(--ink);padding:0 14px}.tools button:disabled{opacity:.4}
+#tray{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}#tray[hidden]{display:none}
+.wx{background:var(--dark);color:#f6f6f4}.wx .soft{color:#b4b4ba}.wx svg{width:64px;height:64px;flex:none;overflow:visible}
+.w3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}.w3>div{background:#ffffff12;border-radius:16px;padding:16px;display:flex;flex-direction:column}
+.w3 .h{display:flex;justify-content:space-between;gap:12px}.w3 .deg{font-size:46px;line-height:1.05}.w3 .deg span{font-size:26px;font-weight:500}.w3 .rain{font-weight:600;margin:12px 0}
+.w3 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 16px;margin:0;font-size:14px}.w3 dt{color:#b4b4ba}.w3 dd{margin:0;text-align:right}
+.pt{display:flex;gap:6px;margin:auto 0 0;padding-top:16px}.pt div{flex:1;background:#ffffff12;border-radius:10px;padding:8px;font-size:13px}.pt b{display:block;font-weight:600;font-size:17px}.pt i{display:block;height:4px;border-radius:4px;background:#ffffff26;margin-top:6px;overflow:hidden}.pt i::before{content:"";display:block;height:100%;width:var(--p);background:#ff7a52}
+#tape{background:var(--hot);color:light-dark(#fff,#1d0a04);display:flex;align-items:center;position:sticky;top:0;z-index:5}#tape[hidden]{display:none}
+#tape button{flex:none;background:none;color:inherit;border-radius:0;padding:0 16px;min-height:44px}#tape button:hover{text-decoration:underline}
+#run{flex:1;overflow:hidden}.belt{display:flex;width:max-content;animation:tape var(--t,40s) linear infinite}#run:hover .belt,#tape.stop .belt{animation-play-state:paused}
+.belt ul{display:flex;flex:none}.belt li{white-space:nowrap;padding:10px 26px 10px 0;font-size:14px}.belt b{font-weight:700;margin-right:8px}@keyframes tape{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){#run{overflow-x:auto}.belt ul+ul,#tape button{display:none}}
+.res{font-size:34px;line-height:1.1;margin:10px 0 2px}.up{background:var(--fill);border-radius:12px;padding:10px 12px;margin:14px 0;font-weight:500}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}.tabs button{background:var(--fill);flex:none}.tabs button[aria-pressed=true]{background:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));column-gap:28px}.two li{border-top:1px solid var(--rule);padding:12px 0!important}
+.d{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;padding:10px 0;align-items:center}.d .n{font-size:26px;line-height:1}.warn{background:light-dark(#fbe6df,#43231a);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:14px}.warn a{text-decoration:underline}
+.v{padding:9px 0}.v b{font-weight:600}.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px 28px}.vh{font-weight:600;color:var(--hot)}
+.ix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:10px}.ix div{background:var(--fill);border-radius:12px;padding:10px}.ix .n{font-size:clamp(17px,1.7vw,21px)}.dn{color:var(--hot);font-weight:600}
+.read .t{font-size:clamp(28px,3.6vw,38px);line-height:1.08;font-weight:600;letter-spacing:-.03em;margin:4px 0 8px;max-width:20ch}.read .b{max-width:68ch;font-size:17px;line-height:1.65}.read .b p,.read .b h3{margin-top:16px}.read .b h3{font-size:21px;margin-top:28px}.read button{background:var(--ink);color:var(--bg);align-self:start;margin-top:18px}
+</style>
+<section id="tape" aria-label="Coming up" hidden><div id="run" tabindex="0"><div class="belt" id="belt"></div></div><button id="pause" aria-pressed="false">Pause</button></section>
+<div class="wrap"><header><div><h1 id="date">Today</h1><p class="soft" id="stamp">Loading</p></div><button id="edit" aria-pressed="false">Customize</button></header>
+<div id="tray" hidden></div><main class="grid" id="grid"></main><p class="soft s" id="stale" style="margin-top:16px"></p></div>
+<script>
+{
+const $=i=>document.getElementById(i),TZ='America/Chicago',KEY='morning-layout-1';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const link=(u,t)=>/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const fmt=(d,o)=>new Intl.DateTimeFormat('en-US',{timeZone:TZ,...o}).format(d),ymd=d=>new Intl.DateTimeFormat('en-CA',{timeZone:TZ}).format(d);
+const day=s=>Date.parse(s+'T12:00:00Z'),until=s=>Math.round((day(s)-day(ymd(new Date())))/864e5),md={month:'short',day:'numeric'};
+const time=g=>g.timeTBD?'Time to be set':fmt(new Date(g.start),{hour:'numeric',minute:'2-digit'});
+const live=g=>g&&Date.parse(g.start)>Date.now()-4*36e5,vs=g=>(g.home?'vs. ':'at ')+g.opp;
+const hl=(a,c='hl')=>`<ul class="${c}">${a.map(h=>`<li>${link(h.url,h.title)}<span class="soft s">${h.mine?`<span class="tag">${esc(h.mine)}</span>`:''}${esc(h.source)}</span></li>`).join('')}</ul>`;
+const sun='<circle cx="48" cy="48" r="22" fill="#ff7a52"/>',cloud='<path d="M28 74a18 18 0 0 1 2-36 24 24 0 0 1 45 6 15 15 0 0 1 1 30z" fill="#e9e9e7"/>';
+const icon=k=>`<svg viewBox="0 0 96 96" aria-hidden="true">${k=='clear'?sun:k=='partly'?`<g transform="translate(14 -14)">${sun}</g>`+cloud:k=='rain'||k=='snow'?`<g transform="translate(0 -12)">${cloud}</g><g stroke="#ff7a52" stroke-width="5" stroke-linecap="round" ${k=='snow'?'stroke-dasharray="1 9"':''}><path d="M34 72l-5 14M52 72l-5 14M70 72l-5 14"/></g>`:`<g opacity=".4" transform="translate(16 -14)">${cloud}</g>`+cloud}</svg>`;
+let D,tab='All',open=false,all=false,editing=false;
+const team=i=>()=>{const t=D.teams[i];return `<p class="soft s">${esc(t.record)}</p><p class="n res">${t.last?`${t.last.us>t.last.them?'Won':t.last.us<t.last.them?'Lost':'Tied'} ${esc(t.last.us)}–${esc(t.last.them)}`:'Offseason'}</p>${t.last?`<p class="soft s">${esc(vs(t.last))}, ${fmt(new Date(t.last.start),md)}</p>`:''}<p class="up">${live(t.next)?`Next: ${esc(vs(t.next))}<br><span class="soft s">${fmt(new Date(t.next.start),{weekday:'short',...md})}, ${time(t.next)}${t.next.tv?', '+esc(t.next.tv):''}</span>`:esc(t.idle||'Next game not scheduled')}</p>${hl(t.news)}`};
+const M={
+ weather:['Chicago weather, next 3 days',12,()=>`<div class="w3">${D.weather.days.filter(x=>until(x.date)>=0).slice(0,3).map(x=>{const n=until(x.date),row=(k,v)=>v?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
+  return `<div><div class="h"><div><p><b>${n==0?'Today':n==1?'Tomorrow':fmt(day(x.date),{weekday:'long'})}</b> <span class="soft">${fmt(day(x.date),md)}</span></p><p class="n deg">${Math.round(x.hi)}° <span class="soft">${Math.round(x.lo)}°</span></p><p>${esc(x.text)}</p></div>${icon(x.kind)}</div><p class="rain">${esc(x.wet)}</p><dl>${row('Right now',n==0&&D.weather.now!=null?Math.round(D.weather.now)+'° at last update':'')}${row('Feels like',x.feels)}${row('Amount',x.amount)}${row('Wind',x.wind)}${row('Gusts',x.gust)}${row('Humidity',x.humidity)}${row('Sunrise, sunset',x.sun)}</dl><div class="pt">${x.parts.map(p=>`<div><span class="soft">${esc(p.label)}</span><b>${Math.round(p.temp)}°</b><span>${esc(p.rain)}% chance</span><i style="--p:${Math.min(100,+p.rain||0)}%"></i></div>`).join('')}</div></div>`}).join('')}</div>`],
+ team0:['Chicago Bears',3,team(0)],team1:['IU football',3,team(1)],team2:['IU basketball',3,team(2)],team3:['Chicago White Sox',3,team(3)],
+ leagues:['Around the leagues',8,()=>{const L=D.leagues,names=['All',...L.map(l=>l.name)];if(!names.includes(tab))tab='All';
+  return `<div class="tabs" role="group" aria-label="Choose a league">${names.map(n=>`<button data-tab="${esc(n)}" aria-pressed="${n==tab}">${esc(n)}</button>`).join('')}</div>`+hl(tab=='All'?L.flatMap(l=>l.news.slice(0,2).map(h=>({...h,source:l.name+', '+h.source}))):L.find(l=>l.name==tab).news,'hl two')}],
+ dates:['Key dates',4,()=>{const a=D.dates.filter(x=>until(x.end||x.date)>=0).sort((a,b)=>a.date<b.date?-1:1);return (D.alerts||[]).filter(x=>!x.until||until(x.until)>=0).map(x=>`<p class="warn">${esc(x.text)} ${link(x.url,'Read more')}</p>`).join('')+`<ul>${(all?a:a.slice(0,5)).map(x=>{const n=until(x.date);return `<li class="d"><p class="n">${n>0?n:'Now'}${n>0?`<br><span class="soft s" style="font-weight:400;letter-spacing:0">${n>1?'days':'day'}</span>`:''}</p><div>${link(x.url,x.what)}<br><span class="soft s">${esc(x.team)}, ${fmt(day(x.date),md)}${x.end?' to '+fmt(day(x.end),md):''}${x.atRisk?', could move':''}</span></div></li>`}).join('')}</ul>${a.length>5?`<button data-all style="background:var(--fill);margin-top:10px">${all?'Show fewer':`Show all ${a.length}`}</button>`:''}${all&&D.tba?.length?`<p class="soft s" style="margin-top:12px">Not confirmed yet: ${esc(D.tba.join('; '))}.</p>`:''}`}],
+ voices:['Voices on X',12,()=>'<div class="vg">'+D.voices.map(v=>{const p=(D.posts||{})[v.group]||[];return `<div><p class="vh">${esc(v.group)}</p><ul>${p.length?p.map(x=>`<li class="v"><b>${esc(x.name)}</b> <span class="soft s">@${esc(x.handle)}</span><p style="overflow-wrap:anywhere">${esc(x.text)}</p>${link(x.url,'View on X')}</li>`).join(''):v.accounts.map(x=>`<li class="v"><b>${link('https://x.com/'+x.handle,x.name)}</b> <span class="soft s">@${esc(x.handle)}</span><br><span class="soft s">${esc(x.why)}</span></li>`).join('')}</ul></div>`}).join('')+'</div>'],
+ national:['National news',6,()=>hl(D.national)],
+ markets:['Markets',6,()=>`<div class="ix">${D.markets.indexes.map(x=>`<div><p class="soft s">${esc(x.name)}</p><p class="n">${Math.round(x.close).toLocaleString('en-US')}</p><p class="s ${x.pct<0?'dn':''}">${x.pct<0?'−':'+'}${Math.abs(x.pct).toFixed(2)}%</p></div>`).join('')}</div><p class="soft s" style="margin-bottom:14px">${esc(D.markets.note)}</p>${hl(D.markets.news)}`],
+ read:['Learn something new',12,()=>{const l=D.lesson,w=l.body.join(' ').split(/\s+/).length;return `<p class="t">${esc(l.title)}</p><p class="soft s">${l.ai?`${Math.max(1,Math.round(w/220))} minute read, written by AI. Check the sources for anything important.`:'Introduction from Wikipedia (CC BY-SA).'}</p><div class="b">${(open?l.body:l.body.slice(0,2)).map(p=>p.startsWith('## ')?`<h3>${esc(p.slice(3))}</h3>`:`<p>${esc(p)}</p>`).join('')}${open||l.body.length<3?`<p class="soft s">Sources: ${l.sources.map(s=>link(s.url,s.title)).join(', ')}</p>`:''}</div>${l.body.length>2?`<button data-read>${open?'Close':'Read it'}</button>`:''}`}]
+};
+const BIG=['weather','leagues','voices','read'],SIZES=[3,4,6,8,12],SN={3:'quarter',4:'third',6:'half',8:'two thirds',12:'full'};
+const base=()=>Object.keys(M).map(id=>({id,w:M[id][1],off:false}));
+let L=base();try{/* the first version had a separate games card */const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s)){if(s.some(x=>x?.id=='games'))for(const x of s)if(x.id=='weather')x.w=12;const k=s.filter(x=>x&&M[x.id]&&SIZES.includes(x.w));L=[...k,...base().filter(x=>!k.some(y=>y.id==x.id))]}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(L))}catch{}};
+function tape(){
+ const soon=g=>{const n=until(ymd(new Date(g.start)));return (n<=0?'Today':n==1?'Tomorrow':fmt(new Date(g.start),{weekday:'short',...md}))+', '+time(g)+(g.tv?', '+g.tv:'')};
+ const games=[...D.teams.filter(t=>live(t.next)).map(t=>({n:t.name+' '+vs(t.next),g:t.next})),...(D.watch||[]).filter(live).map(g=>({n:g.title+': '+g.what,g}))].sort((a,b)=>Date.parse(a.g.start)-Date.parse(b.g.start)).slice(0,10).map(x=>[x.n,soon(x.g)]);
+ const dates=D.dates.filter(x=>until(x.date)>0).sort((a,b)=>a.date<b.date?-1:1).slice(0,5).map(x=>[x.what,until(x.date)==1?'Tomorrow':'In '+until(x.date)+' days']);
+ const a=[...games,...dates];$('tape').hidden=!a.length;if(!a.length)return;
+ const li=a.map(([n,w])=>`<li><b>${esc(n)}</b>${esc(w)}</li>`).join(''),k=Math.ceil(12/a.length);
+ $('belt').innerHTML=`<ul>${li}${`${li.replaceAll('<li>','<li aria-hidden="true">')}`.repeat(k-1)}</ul><ul aria-hidden="true">${li.repeat(k)}</ul>`;
+ $('belt').style.setProperty('--t',Math.round($('belt').scrollWidth/2/55)+'s');
+}
+function draw(){
+ const on=L.filter(x=>!x.off);
+ $('grid').innerHTML=on.map((x,i)=>{const [t,w,f]=M[x.id];let h;try{h=f()}catch(e){console.error(x.id,e);h='<p class="soft">This card could not load.</p>'}
+  return `<section class="card ${BIG.includes(x.id)||x.w>6?'big':''} ${x.id=='weather'?'wx':''} ${x.id=='read'?'read':''}" style="--w:${x.w}"><h2>${t}</h2>${editing?`<div class="tools"><button data-do="up" data-id="${x.id}" ${i?'':'disabled'} aria-label="Move ${t} earlier">Earlier</button><button data-do="down" data-id="${x.id}" ${i<on.length-1?'':'disabled'} aria-label="Move ${t} later">Later</button><button data-do="size" data-id="${x.id}" aria-label="Change width of ${t}">Width: ${SN[x.w]}</button><button data-do="hide" data-id="${x.id}" aria-label="Hide ${t}">Hide</button></div>`:''}${h}</section>`}).join('');
+ const off=L.filter(x=>x.off);$('tray').hidden=!editing;$('tray').innerHTML=`<span class="soft">Changes save in this browser.</span>${off.map(x=>`<button data-do="show" data-id="${x.id}">Add ${M[x.id][0]}</button>`).join('')}<button data-do="reset">Reset layout</button>`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!D)return;const q=b.dataset;
+ if(b.id=='pause'){const p=$('tape').classList.toggle('stop');b.textContent=p?'Play':'Pause';b.setAttribute('aria-pressed',p);return}
+ if(b.id=='edit'){editing=!editing;b.textContent=editing?'Done':'Customize';b.setAttribute('aria-pressed',editing)}
+ else if(q.tab)tab=q.tab;else if('all' in q)all=!all;else if('read' in q)open=!open;
+ else if(q.do=='reset'){L=base();save()}
+ else if(q.do){const i=L.findIndex(x=>x.id==q.id),x=L[i];
+  if(q.do=='hide')x.off=true;if(q.do=='show')x.off=false;if(q.do=='size')x.w=SIZES[(SIZES.indexOf(x.w)+1)%SIZES.length];
+  if(q.do=='up'||q.do=='down'){const s=q.do=='up'?-1:1;let j=i+s;while(L[j]?.off)j+=s;if(L[j])[L[i],L[j]]=[L[j],L[i]]}save()}
+ else return;
+ const sel=q.tab?`[data-tab="${q.tab}"]`:q.do&&q.id?`[data-do="${q.do}"][data-id="${q.id}"]`:'all' in q?'[data-all]':'read' in q?'[data-read]':'';draw();if(sel)document.querySelector(sel)?.focus({preventScroll:!/up|down/.test(q.do)});
+});
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{D=d;$('date').textContent=fmt(new Date(),{weekday:'long',month:'long',day:'numeric'});$('stamp').textContent='Updated '+fmt(new Date(d.updated),{...md,hour:'numeric',minute:'2-digit'})+' Central';$('stale').textContent=d.stale?.length?'Could not refresh, showing earlier data: '+d.stale.join(', ')+'.':'';tape();draw()}).catch(e=>{console.error(e);$('stamp').textContent='The data could not be loaded. Try refreshing the page.'});
+}
+</script></body></html>

@@ -1,0 +1,620 @@
+{
+ "updated": "2027-01-01T12:15:00-06:00",
+ "stale": [],
+ "weather": {
+  "place": "Chicago 60614",
+  "now": 42.2,
+  "days": [
+   {
+    "date": "2027-01-01",
+    "hi": 43,
+    "lo": 36,
+    "kind": "cloudy",
+    "text": "Mostly cloudy",
+    "wet": "No rain or snow expected",
+    "amount": "",
+    "wind": "10 to 15 mph from the NNE",
+    "gust": "Up to 17 mph",
+    "sun": "7:18 AM, 4:30 PM",
+    "parts": [
+     {
+      "label": "Day",
+      "temp": 43,
+      "rain": 10
+     },
+     {
+      "label": "Night",
+      "temp": 36,
+      "rain": 10
+     }
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "hi": 42,
+    "lo": 33,
+    "kind": "partly",
+    "text": "Mostly sunny",
+    "wet": "No rain or snow expected",
+    "amount": "",
+    "wind": "About 10 mph from the E",
+    "gust": "Up to 20 mph",
+    "sun": "7:18 AM, 4:31 PM",
+    "parts": [
+     {
+      "label": "Day",
+      "temp": 42,
+      "rain": 10
+     },
+     {
+      "label": "Night",
+      "temp": 33,
+      "rain": 5
+     }
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "hi": 44,
+    "lo": 40,
+    "kind": "partly",
+    "text": "Partly sunny, breezy",
+    "wet": "30% chance of rain after midnight",
+    "amount": "About 0.02 in",
+    "wind": "15 to 20 mph from the SE",
+    "gust": "Up to 25 mph",
+    "sun": "7:18 AM, 4:32 PM",
+    "parts": [
+     {
+      "label": "Day",
+      "temp": 44,
+      "rain": 10
+     },
+     {
+      "label": "Night",
+      "temp": 40,
+      "rain": 30
+     }
+    ]
+   }
+  ]
+ },
+ "teams": [
+  {
+   "record": "12–3, playoff spot clinched",
+   "last": {
+    "start": "2026-12-25T18:00Z",
+    "home": true,
+    "opp": "Green Bay Packers",
+    "us": 21,
+    "them": 19
+   },
+   "next": {
+    "start": "2027-01-03T21:25Z",
+    "home": true,
+    "opp": "Detroit Lions",
+    "tv": "FOX"
+   },
+   "news": [
+    {
+     "title": "NFL Week 17 clinching scenarios: Bears, Lions battle for NFC North title",
+     "url": "https://www.foxsports.com/stories/nfl/nfl-week-17-playoff-clinching-scenarios",
+     "source": "FOX Sports"
+    },
+    {
+     "title": "Bears-Lions: Previewing Week 17's NFC North showdown",
+     "url": "https://www.newsbreak.com/the-bear-down-buzz-390652809/5101867916440-bears-lions-previewing-week-17-s-nfc-north-showdown",
+     "source": "The Bear Down Buzz"
+    }
+   ],
+   "name": "Chicago Bears"
+  },
+  {
+   "record": "11–3, Big Ten champions",
+   "last": {
+    "start": "2026-12-19T01:00Z",
+    "home": false,
+    "opp": "BYU, College Football Playoff",
+    "us": 21,
+    "them": 31
+   },
+   "next": null,
+   "idle": "Season over. Back August 28 vs. Jacksonville State.",
+   "news": [
+    {
+     "title": "Indiana football loses staff member at key position to Ohio State",
+     "url": "https://sports.yahoo.com/college-football/articles/indiana-football-loses-staff-member-224405574.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Who is out of eligibility and who can return for IU football: Quarterback",
+     "url": "https://www.thedailyhoosier.com/who-is-out-of-eligibility-and-who-can-return-for-iu-football-quarterback/",
+     "source": "The Daily Hoosier"
+    }
+   ],
+   "name": "IU football"
+  },
+  {
+   "record": "14–0, 2–0 Big Ten, ranked No. 13",
+   "last": {
+    "start": "2026-12-23T00:00Z",
+    "home": true,
+    "opp": "FDU",
+    "us": 92,
+    "them": 61
+   },
+   "next": {
+    "start": "2027-01-02T19:00Z",
+    "home": true,
+    "opp": "No. 15 USC",
+    "tv": "Peacock, NBCSN"
+   },
+   "news": [
+    {
+     "title": "Game 15: IU basketball vs. USC preview",
+     "url": "https://www.insidethehall.com/2026/12/31/game-15-iu-basketball-vs-usc-preview/",
+     "source": "Inside the Hall"
+    },
+    {
+     "title": "Full 2026-27 schedule and game notes",
+     "url": "https://iuhoosiers.com/sports/mens-basketball/schedule",
+     "source": "IU Athletics"
+    }
+   ],
+   "name": "IU basketball"
+  },
+  {
+   "record": "MLB lockout under way",
+   "last": null,
+   "next": null,
+   "idle": "First spring game: February 19 at the Dodgers, if the lockout ends in time.",
+   "news": [
+    {
+     "title": "White Sox quietly sign 6-foot-5, 215-pound right-hander amid MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-quietly-sign-6-174932199.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "White Sox to add Nick Otte to coaching staff",
+     "url": "https://www.mlbtraderumors.com/chicago-white-sox",
+     "source": "MLB Trade Rumors"
+    }
+   ],
+   "name": "Chicago White Sox"
+  }
+ ],
+ "national": [
+  {
+   "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+   "url": "https://www.2news.com/news/national/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains/article_512dc473-a1fe-5958-bbe3-7e3fe3fbbb6a.html",
+   "source": "AP"
+  },
+  {
+   "title": "Tornado strikes north of LA as storms, rain batter California",
+   "url": "https://www.yahoo.com/news/weather-news/articles/southern-california-braces-storm-potentially-124515720.html",
+   "source": "Yahoo News"
+  },
+  {
+   "title": "Jan. 1 national and world news summary",
+   "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/",
+   "source": "AP via WHAV"
+  },
+  {
+   "title": "New laws going into effect in California on Jan. 1",
+   "url": "https://www.yahoo.com/news/politics/articles/laws-going-effect-california-jan-135914934.html",
+   "source": "Yahoo News"
+  },
+  {
+   "title": "Friday morning news: January 1, 2027",
+   "url": "https://wng.org/podcasts/friday-morning-news-january-1-2027-1798747287",
+   "source": "WORLD Radio"
+  }
+ ],
+ "markets": {
+  "note": "Close on Thursday, December 31. Markets are closed today for New Year's Day.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "close": 7265.61,
+    "pct": -0.9
+   },
+   {
+    "name": "Dow",
+    "close": 49520.78,
+    "pct": -0.88
+   },
+   {
+    "name": "Nasdaq",
+    "close": 24493.17,
+    "pct": -0.96
+   }
+  ],
+  "news": [
+   {
+    "title": "How major US stock indexes fared Thursday 12/31/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+    "source": "AP via Yahoo Finance"
+   },
+   {
+    "title": "Stocks end 2026 with a fourth straight loss as oil, copper and Treasury yields jump",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+    "source": "TheStreet"
+   },
+   {
+    "title": "S&P 500 falls for a fourth month in a row",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+    "source": "Stock Titan"
+   },
+   {
+    "title": "Stock market news for Dec 31, 2026",
+    "url": "https://www.nasdaq.com/articles/stock-market-news-dec-31-2026",
+    "source": "Nasdaq"
+   },
+   {
+    "title": "How did the Nasdaq and stock market do in 2026?",
+    "url": "https://www.nacionale.com/en/articles/how-did-the-stock-market-do-in-2026-sp-500-dow-nasdaq-year-end-gains",
+    "source": "Nacionale"
+   }
+  ]
+ },
+ "lesson": {
+  "title": "The metal box that remade the world",
+  "ai": true,
+  "body": [
+   "In 1956, the slowest part of sending goods across an ocean often had nothing to do with the ocean. It was the dock.",
+   "Picture a cargo ship of the time. Its hold might contain sacks of coffee, bales of cotton, barrels, crates, cartons and loose machinery, every piece a different shape. Crews of longshoremen moved it all by hand, hook and net, off a truck, through a shed, over the rail and into a space where it had to be packed like a puzzle so it would not shift at sea. At the other end, another crew took the puzzle apart. This was called break-bulk shipping, and a ship could spend days tied up at the pier, earning nothing, while it happened.",
+   "The fix was a metal box. It sounds too dull to matter. It went on to change which cities grew rich, where your clothes are made and what a store can afford to put on its shelves.",
+   "## A trucker, not a sailor",
+   "The person most associated with the change, Malcom McLean, came from trucking. He was born in Maxton, North Carolina, in 1913 and built a small hauling business into one of the largest trucking firms in the country.",
+   "The story usually told is that in 1937 he drove a load of cotton to the New York area, then sat waiting while dockworkers unloaded trucks piece by piece. Why not, he wondered, just lift the whole trailer onto the ship? It is a neat origin story, and like many neat origin stories it may have been polished in the retelling. What is clear is that he came back to the problem in the 1950s with money and a plan.",
+   "Regulators would not let one company own both a trucking line and a shipping line. So in 1955 McLean gave up the trucking company he had spent two decades building and bought his way into shipping instead.",
+   "His first idea was to roll entire trailers aboard. That wasted too much room, because wheels and axles take up space and carry nothing. The better idea was to leave the wheels behind and ship only the box.",
+   "## The voyage of the Ideal X",
+   "On April 26, 1956, a converted wartime oil tanker named the Ideal X left Newark, New Jersey, for Houston. Fixed to a specially built deck were 58 metal containers, each about 35 feet long, which was a common truck length at the time. Below them the ship still carried oil. Five days later it arrived in Houston, where the boxes were set on trucks and driven away unopened.",
+   "It was not a glamorous ship, but the arithmetic was startling. Loading loose cargo by hand was calculated to cost about $5.83 a ton. Loading the Ideal X cost less than 16 cents a ton, a drop of roughly 97 percent.",
+   "That number deserves a caution. It covers only the loading, not the whole trip. Someone still had to pay for the containers, cranes, paved yards and rebuilt ships. But it showed that the most expensive, unpredictable step in moving goods could almost disappear.",
+   "## The boring part that made it work",
+   "McLean did not invent the idea of putting cargo in boxes. Railways and shippers had tried versions of it for generations. What was missing was a system, and a system requires agreement.",
+   "In the early years, companies used containers of different lengths with different fittings. A box built for one line's cranes might not fit another's ships. Through the 1960s, engineers, shipping lines, railroads and governments argued their way toward common international standards. The results covered dimensions, strength and, above all, the corners.",
+   "Look closely at a container and you will see a steel casting with oval holes at each corner. A device called a twistlock slides into the hole, turns and holds. Because those corners match, the same box can be gripped by a crane in Shanghai, stacked on a ship, locked onto a train in Los Angeles and set on a truck outside Chicago. Nobody along the way needs to know what is inside.",
+   "That is the real invention. The box is simple. The agreement about the box is what changed the world.",
+   "## Winners and losers",
+   "Containers needed something old ports did not have: space. Traditional docks were narrow piers in the middle of crowded cities. Container terminals needed acres of flat pavement, deep water and direct road and rail links.",
+   "So the trade moved. Around New York, shipping shifted from the piers of Manhattan and Brooklyn to open land in New Jersey. In London, the historic docks emptied out, and ports such as Felixstowe grew instead. Waterfront neighborhoods that had lived off the ships for a century lost their purpose within about a generation. Some of today's fashionable riverside apartments stand where cargo was once unloaded by hand.",
+   "The human cost was real. Dock work had been hard and dangerous, but it supported whole communities. Unions fought the change, and in some places negotiated payments and job guarantees in exchange for accepting it. Even so, the number of jobs on the docks fell steeply.",
+   "## Why it still matters",
+   "Once shipping became cheap and reliable, distance stopped being such a barrier. A company no longer had to build things near its customers. It could make parts in one country, assemble them in another and sell them in a third. Economists still debate how much of the growth in world trade to credit to the container and how much to falling tariffs and other changes. Few doubt that it was a large share.",
+   "The same efficiency created a new kind of fragility. Businesses learned to keep little stock on hand, trusting the next box to arrive on time. When one giant container ship, the Ever Given, wedged itself across the Suez Canal in March 2021, it blocked one of the world's busiest trade routes for six days, and the effects rippled through supply chains far from Egypt.",
+   "So the next time a freight train rolls past with its long row of colored boxes, look at the corners. Much of the modern economy is held together there, by a small piece of steel that everyone agreed to make the same way."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Containerization",
+    "url": "https://en.wikipedia.org/wiki/Containerization"
+   },
+   {
+    "title": "Wikipedia: Malcom McLean",
+    "url": "https://en.wikipedia.org/wiki/Malcom_McLean"
+   },
+   {
+    "title": "The Geography of Transport Systems: Ideal-X",
+    "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/"
+   }
+  ]
+ },
+ "dates": [
+  {
+   "date": "2027-01-14",
+   "end": "2027-01-15",
+   "team": "NCAA football",
+   "what": "College Football Playoff semifinals",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games"
+  },
+  {
+   "date": "2027-01-16",
+   "end": "2027-01-18",
+   "team": "Bears",
+   "what": "NFL Wild Card weekend",
+   "url": "https://www.steelers.com/news/2027-nfl-key-dates"
+  },
+  {
+   "date": "2027-01-19",
+   "team": "MLB",
+   "what": "Hall of Fame results",
+   "url": "https://en.wikipedia.org/wiki/2027_Baseball_Hall_of_Fame_balloting"
+  },
+  {
+   "date": "2027-01-25",
+   "team": "NCAA football",
+   "what": "National championship, Las Vegas",
+   "url": "https://fanaticsmarkets.com/learn/college-football-playoff-rankings"
+  },
+  {
+   "date": "2027-02-14",
+   "team": "NFL",
+   "what": "Super Bowl LXI",
+   "url": "https://bvmsports.com/2026/12/24/2027-nfl-key-dates-combine-free-agency-draft-and-more/"
+  },
+  {
+   "date": "2027-02-19",
+   "team": "White Sox",
+   "what": "First spring training game, at the Dodgers",
+   "url": "https://www.espn.com/mlb/team/schedule/_/name/chw",
+   "atRisk": true
+  },
+  {
+   "date": "2027-03-10",
+   "end": "2027-03-14",
+   "team": "IU basketball",
+   "what": "Big Ten tournament, Indianapolis",
+   "url": "https://indianasportscorp.org/events/upcoming-events/2027-big-ten-mens-basketball-tournament/"
+  },
+  {
+   "date": "2027-03-11",
+   "team": "Bears",
+   "what": "NFL free agency begins",
+   "url": "https://www.nfl.com/news/nfl-important-dates"
+  },
+  {
+   "date": "2027-03-14",
+   "team": "IU basketball",
+   "what": "Selection Sunday",
+   "url": "https://www.ncaa.com/news/basketball-men/article/2024-04-06/2024-march-madness-mens-ncaa-tournament-schedule-dates"
+  },
+  {
+   "date": "2027-03-25",
+   "team": "White Sox",
+   "what": "Opening Day, at Detroit",
+   "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
+   "atRisk": true
+  },
+  {
+   "date": "2027-04-01",
+   "team": "White Sox",
+   "what": "Home opener at Rate Field",
+   "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
+   "atRisk": true
+  },
+  {
+   "date": "2027-04-03",
+   "end": "2027-04-05",
+   "team": "IU basketball",
+   "what": "Final Four, Detroit",
+   "url": "https://www.ncaa.com/news/basketball-men/article/2024-04-06/2024-march-madness-mens-ncaa-tournament-schedule-dates"
+  },
+  {
+   "date": "2027-04-06",
+   "end": "2027-04-20",
+   "team": "IU basketball",
+   "what": "Basketball transfer window",
+   "url": "https://www.ncsasports.org/recruiting/ncaa-transfer-rules"
+  },
+  {
+   "date": "2027-04-29",
+   "end": "2027-05-01",
+   "team": "Bears",
+   "what": "NFL Draft, Washington, D.C.",
+   "url": "https://www.nfl.com/news/nfl-important-dates"
+  },
+  {
+   "date": "2027-08-28",
+   "team": "IU football",
+   "what": "Season opener vs. Jacksonville State",
+   "url": "https://fbschedules.com/indiana-adds-jacksonville-state-to-2027-football-schedule-per-report/"
+  }
+ ],
+ "alerts": [
+  {
+   "text": "MLB is in a lockout, so White Sox spring training and Opening Day could be delayed.",
+   "url": "https://pitcherlist.com/mlb-lockout/",
+   "until": "2027-03-25"
+  }
+ ],
+ "tba": [
+  "NFL schedule release",
+  "IU football signing day and spring game",
+  "MLB trade deadline"
+ ],
+ "leagues": [
+  {
+   "name": "NFL",
+   "news": [
+    {
+     "title": "NFL Week 17 clinching scenarios: Bears, Lions battle for NFC North title",
+     "url": "https://www.foxsports.com/stories/nfl/nfl-week-17-playoff-clinching-scenarios",
+     "source": "FOX Sports",
+     "mine": "Bears"
+    },
+    {
+     "title": "Bengals claw back to beat Ravens in overtime, clinch AFC North title",
+     "url": "https://sports.yahoo.com/nfl/live/bengals-ravens-score-live-updates-highlights-stats-week-17-thursday-night-football-000803746.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "NFL playoff picture 2027: Week 17 scenarios, standings and bracket",
+     "url": "https://bleacherreport.com/articles/25550477-nfl-playoff-picture-2027-week-17-scenarios-standings-and-bracket-predictions",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "2027 New Year's resolutions for every NFL team",
+     "url": "https://www.cbssports.com/nfl/news/2027-new-years-resolutions-nfl-team-super-bowl-49ers-cowboys/",
+     "source": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "name": "NCAA football",
+   "news": [
+    {
+     "title": "Talkin' Bout the Hoosiers: looking back on the 2026 season",
+     "url": "https://www.on3.com/teams/indiana-hoosiers/news/talkin-bout-the-hoosiers-ep-97-indiana-football-podcast-after-2026-season-ends-at-byu/",
+     "source": "On3",
+     "mine": "IU football"
+    },
+    {
+     "title": "Utah stifles Miami to win Fiesta Bowl and advance in College Football Playoff",
+     "url": "https://www.nbcdfw.com/news/sports/ncaaf/miami-utah-college-football-playoff-fiesta-bowl-score/4123325/",
+     "source": "NBC"
+    },
+    {
+     "title": "College Football Playoff quarterfinals: games, schedule, TV",
+     "url": "https://fbschedules.com/college-football-playoff-2026-quarterfinal-games-schedule-tv-channels/",
+     "source": "FBSchedules"
+    },
+    {
+     "title": "Playoff picture after the Fiesta Bowl",
+     "url": "https://bleacherreport.com/articles/25550795-college-football-playoff-picture-2026-27-latest-bracket-after-fiesta-bowl-quarterfinal",
+     "source": "Bleacher Report"
+    }
+   ]
+  },
+  {
+   "name": "NCAA basketball",
+   "news": [
+    {
+     "title": "Game 15: IU basketball vs. USC preview",
+     "url": "https://www.insidethehall.com/2026/12/31/game-15-iu-basketball-vs-usc-preview/",
+     "source": "Inside the Hall",
+     "mine": "IU basketball"
+    },
+    {
+     "title": "New men's college basketball rankings: Duke falls to begin 2027",
+     "url": "https://sportsnaut.com/college-basketball/top-25-mens-college-basketball-rankings-december-31-2026",
+     "source": "Sportsnaut"
+    },
+    {
+     "title": "AP Top 25 after Week 8",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/2026-college-basketball-top-25-172950099.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Kentucky becomes first program with 1,000 weeks ranked in the AP Top 25",
+     "url": "https://www.news4jax.com/sports/2026/12/21/kentucky-becomes-the-first-program-with-1000-weeks-ranked-in-the-ap-top-25-mens-basketball-poll/",
+     "source": "AP"
+    }
+   ]
+  },
+  {
+   "name": "MLB",
+   "news": [
+    {
+     "title": "White Sox quietly sign right-hander amid MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-quietly-sign-6-174932199.html",
+     "source": "Yahoo Sports",
+     "mine": "White Sox"
+    },
+    {
+     "title": "As MLB enters 2027 with a lockout, keep your eye on these dates",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-enters-2027-lockout-keep-153000150.html",
+     "source": "NY Daily News"
+    },
+    {
+     "title": "A legal deadline and $300M in potential bonuses loom",
+     "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom",
+     "source": "Front Office Sports"
+    },
+    {
+     "title": "Hall of Fame releases 2027 ballot",
+     "url": "https://www.mlbtraderumors.com/2026/11/hall-of-fame-releases-2027-ballot.html",
+     "source": "MLB Trade Rumors"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Peach Bowl",
+   "what": "BYU vs. Georgia",
+   "tv": "ABC, ESPN",
+   "start": "2027-01-01T21:00Z"
+  },
+  {
+   "title": "Rose Bowl",
+   "what": "Wake Forest vs. Texas",
+   "start": "2027-01-02T01:00Z"
+  }
+ ],
+ "voices": [
+  {
+   "group": "Bears",
+   "accounts": [
+    {
+     "name": "Kevin Fishbain",
+     "handle": "kfishbain",
+     "why": "The Athletic, film and numbers"
+    },
+    {
+     "name": "Dan Wiederer",
+     "handle": "danwiederer",
+     "why": "The Athletic, longer reporting"
+    },
+    {
+     "name": "Brad Biggs",
+     "handle": "BradBiggs",
+     "why": "Chicago Tribune, on the beat since 2001"
+    }
+   ]
+  },
+  {
+   "group": "IU",
+   "accounts": [
+    {
+     "name": "Inside the Hall",
+     "handle": "insidethehall",
+     "why": "Independent IU basketball and football analysis"
+    },
+    {
+     "name": "Michael Niziolek",
+     "handle": "michaelniziolek",
+     "why": "IU beat writer, The Herald-Times"
+    },
+    {
+     "name": "HoosierHysterics!",
+     "handle": "HoosierHystrcs",
+     "why": "Fan podcast and conversation"
+    }
+   ]
+  },
+  {
+   "group": "White Sox",
+   "accounts": [
+    {
+     "name": "James Fegan",
+     "handle": "JRFegan",
+     "why": "White Sox beat writer, Sun-Times"
+    },
+    {
+     "name": "Josh Nelson",
+     "handle": "soxmachine_josh",
+     "why": "Host of the Sox Machine podcast"
+    }
+   ]
+  },
+  {
+   "group": "Around the leagues",
+   "accounts": [
+    {
+     "name": "Adam Schefter",
+     "handle": "AdamSchefter",
+     "why": "NFL news, ESPN"
+    },
+    {
+     "name": "Pete Thamel",
+     "handle": "PeteThamel",
+     "why": "College football, ESPN"
+    },
+    {
+     "name": "Jon Rothstein",
+     "handle": "JonRothstein",
+     "why": "College basketball, CBS Sports"
+    },
+    {
+     "name": "Jeff Passan",
+     "handle": "JeffPassan",
+     "why": "MLB news, ESPN"
+    }
+   ]
+  }
+ ],
+ "posts": {}
+}

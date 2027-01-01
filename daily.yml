@@ -1,0 +1,38 @@
+name: Daily refresh
+on:
+  schedule:
+    - cron: "47 10 * * *"   # 4:47 a.m. Central in winter, 5:47 a.m. in summer
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python update.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+      - name: Save today's data
+        run: |
+          git config user.name "daily-refresh"
+          git config user.email "daily-refresh@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || (git commit -m "Daily refresh" && git push)
+      - run: mkdir site && cp index.html data.json site/
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,460 @@
+{
+  "weather": {
+    "place": "Chicago 60614",
+    "lat": 41.92,
+    "lon": -87.65
+  },
+  "teams": [
+    {
+      "name": "Chicago Bears",
+      "espn": "football/nfl",
+      "id": 3,
+      "query": "\"Chicago Bears\"",
+      "exclude": [],
+      "prefer": [
+        "Chicago Tribune",
+        "Chicago Sun-Times",
+        "The Athletic",
+        "The New York Times",
+        "ESPN",
+        "Windy City Gridiron",
+        "NBC Sports Chicago"
+      ]
+    },
+    {
+      "name": "IU football",
+      "espn": "football/college-football",
+      "id": 84,
+      "query": "\"Indiana football\" Hoosiers",
+      "exclude": [
+        "portal",
+        "transfer"
+      ],
+      "prefer": [
+        "The Daily Hoosier",
+        "The Herald-Times",
+        "IndyStar",
+        "Inside the Hall",
+        "Crimson Quarry",
+        "ESPN"
+      ]
+    },
+    {
+      "name": "IU basketball",
+      "espn": "basketball/mens-college-basketball",
+      "id": 84,
+      "query": "\"Indiana basketball\" Hoosiers men's",
+      "exclude": [
+        "women"
+      ],
+      "prefer": [
+        "Inside the Hall",
+        "The Daily Hoosier",
+        "The Herald-Times",
+        "IndyStar",
+        "Crimson Quarry",
+        "ESPN"
+      ]
+    },
+    {
+      "name": "Chicago White Sox",
+      "espn": "baseball/mlb",
+      "id": 4,
+      "query": "\"White Sox\"",
+      "exclude": [],
+      "prefer": [
+        "Sox Machine",
+        "Chicago Sun-Times",
+        "Chicago Tribune",
+        "South Side Sox",
+        "MLB Trade Rumors",
+        "The Athletic"
+      ]
+    }
+  ],
+  "news": {
+    "national": [
+      {
+        "source": "NPR",
+        "url": "https://feeds.npr.org/1003/rss.xml"
+      },
+      {
+        "source": "WSJ",
+        "url": "https://feeds.content.dowjones.io/public/rss/RSSUSnews"
+      }
+    ],
+    "markets": [
+      {
+        "source": "WSJ",
+        "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+      },
+      {
+        "source": "WSJ",
+        "url": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
+      },
+      {
+        "source": "",
+        "url": "https://news.google.com/rss/search?q=stock+market+OR+%22Federal+Reserve%22+when:1d&hl=en-US&gl=US&ceid=US:en"
+      }
+    ],
+    "markets_prefer": [
+      "WSJ",
+      "Reuters",
+      "CNBC",
+      "Bloomberg",
+      "Bloomberg.com",
+      "AP News",
+      "MarketWatch",
+      "Yahoo Finance"
+    ]
+  },
+  "indexes": {
+    "S&P 500": "^GSPC",
+    "Dow": "^DJI",
+    "Nasdaq": "^IXIC"
+  },
+  "model": "claude-haiku-5-5",
+  "topics": [
+    "Longitude rewards",
+    "Great Oxidation Event",
+    "Tulip mania",
+    "Cadaver Synod",
+    "Antikythera mechanism",
+    "Mary Anning",
+    "Dancing plague of 1518",
+    "Mycorrhizal network",
+    "Bretton Woods system",
+    "Kintsugi",
+    "Voynich manuscript",
+    "Tacoma Narrows Bridge (1940)",
+    "Hanseatic League",
+    "Tardigrade",
+    "Great Stink",
+    "Byzantine fault",
+    "Silphium (antiquity)",
+    "Phantom time conspiracy theory",
+    "Erie Canal",
+    "Sea Peoples",
+    "Ukiyo-e",
+    "Prisoner's dilemma",
+    "Lake Nyos disaster",
+    "Rosalind Franklin",
+    "Zheng He",
+    "Baumol effect",
+    "Cargo cult",
+    "Oklo",
+    "Brunelleschi's Dome",
+    "Haber process"
+  ],
+  "alerts": [
+    {
+      "text": "MLB is in a lockout, so White Sox spring training and Opening Day could be delayed.",
+      "url": "https://pitcherlist.com/mlb-lockout/",
+      "until": "2027-03-25"
+    }
+  ],
+  "tba": [
+    "NFL schedule release",
+    "IU football signing day and spring game",
+    "MLB trade deadline"
+  ],
+  "dates": [
+    {
+      "date": "2027-01-14",
+      "end": "2027-01-15",
+      "team": "NCAA football",
+      "what": "College Football Playoff semifinals",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games"
+    },
+    {
+      "date": "2027-01-16",
+      "end": "2027-01-18",
+      "team": "Bears",
+      "what": "NFL Wild Card weekend",
+      "url": "https://www.steelers.com/news/2027-nfl-key-dates"
+    },
+    {
+      "date": "2027-01-19",
+      "team": "MLB",
+      "what": "Hall of Fame results",
+      "url": "https://en.wikipedia.org/wiki/2027_Baseball_Hall_of_Fame_balloting"
+    },
+    {
+      "date": "2027-01-25",
+      "team": "NCAA football",
+      "what": "National championship, Las Vegas",
+      "url": "https://fanaticsmarkets.com/learn/college-football-playoff-rankings"
+    },
+    {
+      "date": "2027-02-14",
+      "team": "NFL",
+      "what": "Super Bowl LXI",
+      "url": "https://bvmsports.com/2026/12/24/2027-nfl-key-dates-combine-free-agency-draft-and-more/"
+    },
+    {
+      "date": "2027-02-19",
+      "team": "White Sox",
+      "what": "First spring training game, at the Dodgers",
+      "url": "https://www.espn.com/mlb/team/schedule/_/name/chw",
+      "atRisk": true
+    },
+    {
+      "date": "2027-03-10",
+      "end": "2027-03-14",
+      "team": "IU basketball",
+      "what": "Big Ten tournament, Indianapolis",
+      "url": "https://indianasportscorp.org/events/upcoming-events/2027-big-ten-mens-basketball-tournament/"
+    },
+    {
+      "date": "2027-03-11",
+      "team": "Bears",
+      "what": "NFL free agency begins",
+      "url": "https://www.nfl.com/news/nfl-important-dates"
+    },
+    {
+      "date": "2027-03-14",
+      "team": "IU basketball",
+      "what": "Selection Sunday",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2024-04-06/2024-march-madness-mens-ncaa-tournament-schedule-dates"
+    },
+    {
+      "date": "2027-03-25",
+      "team": "White Sox",
+      "what": "Opening Day, at Detroit",
+      "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
+      "atRisk": true
+    },
+    {
+      "date": "2027-04-01",
+      "team": "White Sox",
+      "what": "Home opener at Rate Field",
+      "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
+      "atRisk": true
+    },
+    {
+      "date": "2027-04-03",
+      "end": "2027-04-05",
+      "team": "IU basketball",
+      "what": "Final Four, Detroit",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2024-04-06/2024-march-madness-mens-ncaa-tournament-schedule-dates"
+    },
+    {
+      "date": "2027-04-06",
+      "end": "2027-04-20",
+      "team": "IU basketball",
+      "what": "Basketball transfer window",
+      "url": "https://www.ncsasports.org/recruiting/ncaa-transfer-rules"
+    },
+    {
+      "date": "2027-04-29",
+      "end": "2027-05-01",
+      "team": "Bears",
+      "what": "NFL Draft, Washington, D.C.",
+      "url": "https://www.nfl.com/news/nfl-important-dates"
+    },
+    {
+      "date": "2027-08-28",
+      "team": "IU football",
+      "what": "Season opener vs. Jacksonville State",
+      "url": "https://fbschedules.com/indiana-adds-jacksonville-state-to-2027-football-schedule-per-report/"
+    }
+  ],
+  "skip": [
+    "odds",
+    "betting",
+    "best bets",
+    "prop bets",
+    "picks",
+    "prediction",
+    "fantasy",
+    "start/sit",
+    "mock draft",
+    "promo code",
+    "how to watch",
+    "live stream"
+  ],
+  "leagues": [
+    {
+      "name": "NFL",
+      "rss": "https://www.espn.com/espn/rss/nfl/news",
+      "query": "NFL",
+      "mine": {
+        "Bears": [
+          "bears",
+          "caleb williams"
+        ]
+      },
+      "exclude": [],
+      "prefer": [
+        "ESPN",
+        "The Athletic",
+        "NFL.com",
+        "CBS Sports",
+        "NBC Sports",
+        "AP News"
+      ]
+    },
+    {
+      "name": "NCAA football",
+      "rss": "https://www.espn.com/espn/rss/ncf/news",
+      "query": "\"college football\"",
+      "mine": {
+        "IU football": [
+          "indiana football",
+          "iu football",
+          "cignetti",
+          "hoosiers"
+        ]
+      },
+      "exclude": [
+        "portal"
+      ],
+      "prefer": [
+        "ESPN",
+        "The Athletic",
+        "CBS Sports",
+        "AP News",
+        "On3"
+      ]
+    },
+    {
+      "name": "NCAA basketball",
+      "rss": "https://www.espn.com/espn/rss/ncb/news",
+      "query": "\"men's college basketball\"",
+      "mine": {
+        "IU basketball": [
+          "indiana basketball",
+          "iu basketball",
+          "hoosiers",
+          "devries"
+        ]
+      },
+      "exclude": [
+        "women"
+      ],
+      "prefer": [
+        "ESPN",
+        "The Athletic",
+        "CBS Sports",
+        "AP News"
+      ]
+    },
+    {
+      "name": "MLB",
+      "rss": "https://www.espn.com/espn/rss/mlb/news",
+      "query": "MLB",
+      "mine": {
+        "White Sox": [
+          "white sox"
+        ]
+      },
+      "exclude": [],
+      "prefer": [
+        "ESPN",
+        "The Athletic",
+        "MLB Trade Rumors",
+        "MLB.com",
+        "AP News"
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "group": "Bears",
+      "accounts": [
+        {
+          "name": "Kevin Fishbain",
+          "handle": "kfishbain",
+          "why": "The Athletic, film and numbers"
+        },
+        {
+          "name": "Dan Wiederer",
+          "handle": "danwiederer",
+          "why": "The Athletic, longer reporting"
+        },
+        {
+          "name": "Brad Biggs",
+          "handle": "BradBiggs",
+          "why": "Chicago Tribune, on the beat since 2001"
+        }
+      ]
+    },
+    {
+      "group": "IU",
+      "accounts": [
+        {
+          "name": "Inside the Hall",
+          "handle": "insidethehall",
+          "why": "Independent IU basketball and football analysis"
+        },
+        {
+          "name": "Michael Niziolek",
+          "handle": "michaelniziolek",
+          "why": "IU beat writer, The Herald-Times"
+        },
+        {
+          "name": "HoosierHysterics!",
+          "handle": "HoosierHystrcs",
+          "why": "Fan podcast and conversation"
+        }
+      ]
+    },
+    {
+      "group": "White Sox",
+      "accounts": [
+        {
+          "name": "James Fegan",
+          "handle": "JRFegan",
+          "why": "White Sox beat writer, Sun-Times"
+        },
+        {
+          "name": "Josh Nelson",
+          "handle": "soxmachine_josh",
+          "why": "Host of the Sox Machine podcast"
+        }
+      ]
+    },
+    {
+      "group": "Around the leagues",
+      "accounts": [
+        {
+          "name": "Adam Schefter",
+          "handle": "AdamSchefter",
+          "why": "NFL news, ESPN"
+        },
+        {
+          "name": "Pete Thamel",
+          "handle": "PeteThamel",
+          "why": "College football, ESPN"
+        },
+        {
+          "name": "Jon Rothstein",
+          "handle": "JonRothstein",
+          "why": "College basketball, CBS Sports"
+        },
+        {
+          "name": "Jeff Passan",
+          "handle": "JeffPassan",
+          "why": "MLB news, ESPN"
+        }
+      ]
+    }
+  ],
+  "x_posts_per_group": 12,
+  "watch": [
+    {
+      "title": "Peach Bowl",
+      "what": "BYU vs. Georgia",
+      "tv": "ABC, ESPN",
+      "start": "2027-01-01T21:00Z"
+    },
+    {
+      "title": "Rose Bowl",
+      "what": "Wake Forest vs. Texas",
+      "start": "2027-01-02T01:00Z"
+    }
+  ],
+  "skip_news": [
+    "opinion |"
+  ]
+}
