@@ -1,9 +1,16 @@
 {
- "updated": "2027-01-01T13:10:33-06:00",
- "stale": [],
+ "updated": "2027-01-01T13:17:34-06:00",
+ "stale": [
+  "Chicago Bears headlines",
+  "IU football headlines",
+  "IU basketball headlines",
+  "Chicago White Sox headlines",
+  "NCAA basketball news",
+  "playoff dates"
+ ],
  "weather": {
   "place": "Chicago 60614",
-  "now": 40.7,
+  "now": 40.9,
   "days": [
    {
     "date": "2027-01-01",
@@ -307,21 +314,6 @@
     "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
     "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
     "source": "WSJ"
-   },
-   {
-    "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXNYMlZrcndqUFJVLWdsM1RkNGJobWZkMVRBb182aDlGaTgyLTZ1SnNzT016OC1PQldCQTlzQkhIZGpGMHhPWWtCc1FJM1NmMzFTTzZZTDQ1a1JsNGg4dFlZcWpiSHVUQ3RYcGI2U3BqekNrejBTXzhiamQ1ZVV1ZGlYS0dTWGFuN2hDc2FfcnRyVlc1dTExZFpGM2xRTXFa?oc=5",
-    "source": "Yahoo Finance"
-   },
-   {
-    "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
-    "source": "AgroLatam"
-   },
-   {
-    "title": "Stock Market Week Ahead: Putting Some Early Spin On 2027",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzFfdmkwXy1yWWl5VjhaSy1iWTE5SWk3cDRUUy1rUVRrRnJmaUptYjNFeEhOTmgtd2t5ZDFJa19BbS03Rjc1cXZtbm9tNVhDWW9QbUNacThhOGljUnZLTG50amlGUUszWllSaEgxM1JjZmZGZk81T2VyTUN2TUZrV0JDOVRHMHlhZXRDNVRWaW80Z21ZVTBncGMta3hvTm5FMXd4MDdHNUtONE9fM0RQTmRIZw?oc=5",
-    "source": "Investor's Business Daily"
    }
   ]
  },
@@ -351,11 +343,12 @@
    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games"
   },
   {
-   "date": "2027-01-16",
-   "end": "2027-01-18",
+   "date": "2027-01-15",
    "team": "Bears",
    "what": "NFL Wild Card weekend",
-   "url": "https://www.steelers.com/news/2027-nfl-key-dates"
+   "url": "https://www.steelers.com/news/2027-nfl-key-dates",
+   "live": true,
+   "end": "2027-01-17"
   },
   {
    "date": "2027-01-19",
@@ -378,9 +371,10 @@
   {
    "date": "2027-02-19",
    "team": "White Sox",
-   "what": "First spring training game, at the Dodgers",
+   "what": "First spring training game, at Los Angeles Dodgers",
    "url": "https://www.espn.com/mlb/team/schedule/_/name/chw",
-   "atRisk": true
+   "atRisk": true,
+   "live": true
   },
   {
    "date": "2027-03-10",
@@ -404,16 +398,18 @@
   {
    "date": "2027-03-25",
    "team": "White Sox",
-   "what": "Opening Day, at Detroit",
+   "what": "Opening Day, at Detroit Tigers",
    "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
-   "atRisk": true
+   "atRisk": true,
+   "live": true
   },
   {
    "date": "2027-04-01",
    "team": "White Sox",
-   "what": "Home opener at Rate Field",
+   "what": "Home opener, vs. Milwaukee Brewers",
    "url": "https://www.southsidesox.com/white-sox-game-information/130907/white-sox-unveil-2027-schedule",
-   "atRisk": true
+   "atRisk": true,
+   "live": true
   },
   {
    "date": "2027-04-03",
@@ -460,14 +456,14 @@
    "name": "NFL",
    "news": [
     {
-     "title": "Bears Must Find Snaps For Shemar Turner Before Sunday",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclVEM1FxbzM2R04wR2lManpOZ3VFaDJqazhscnBWVFFQTlR2UGxES01jU1Z5LW1GeFlNem9idkVuRWtOMTlrVXF1T3NpUFBjamdLejc1WTY4d1p0UEFiUkZBNVdEV3hIQ09OQVNzUjN4Mms3TXlSSHdRNEdzS3Z5eHVwSXhnMjRaSEc0?oc=5",
-     "source": "Yahoo Sports",
+     "title": "Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, coach Dan Campbell says",
+     "url": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
+     "source": "ESPN",
      "mine": "Bears"
     },
     {
-     "title": "Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, coach Dan Campbell says",
-     "url": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
+     "title": "Bears rookie TE Sam Roush out rest of regular season with lacerated kidney",
+     "url": "https://www.espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season",
      "source": "ESPN",
      "mine": "Bears"
     },
@@ -475,39 +471,12 @@
      "title": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
      "url": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
      "source": "ESPN"
-    },
-    {
-     "title": "Cowboys WR George Pickens breaks silence, but remains mum on coach Brian Schottenheimer",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkg4aklYemtUN090TGVsZzNlUy1nYlRCMmJXTTVmdnc2eDNSaWRBUkpYV2lkUTdOZjJscmdyRTVfSi1fZmNOZXVObmVmLXVuaFJXaS0xNE1IQWxZTjdtMmt6cHJIell6MWs3cURNb19keEF6eWJ4VVJGYjV5S0hPQUVONWN1UXVjV01uY3FOcnRtWXlhTmxsSlpKY0M5eDV2T0ZTZ0hEZXBvTjU3b3h4NA?oc=5",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
-     "url": "https://www.espn.com/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints",
-     "source": "ESPN"
-    },
-    {
-     "title": "LIONS DAILY: NFL players name Dan Campbell the coach they most want to play for",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczd6VEMzaW94MHJ3TGl1Y05OZ18tSkhwMkVQV1BTc1p5YnVWdzA2MGt2RW50Ynl0T0hEZFZUaDNvLUVNaDd5SmNVLW83LVJkZjZseXIxQUFmWEVRVkNNaF9tMXZzWDk2ZDhtSjIyVHNDMmVRdERuR2k3b2RhdzVndG9iRE83YVRCc1RIa1RKRU5XZ0ZIWXJIRHdHSTc3T2thdmFCZi0xdlkzTmNKdWlodWx3?oc=5",
-     "source": "Detroit Lions"
     }
    ]
   },
   {
    "name": "NCAA football",
    "news": [
-    {
-     "title": "5 offensive players Indiana football can build around with 2027 roster",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDZ6aFRxQ0dCbU53Mk5qWEpiX0F5NmVCNEpLeWRJa2I4NURmMXhvUGp0aW0tMloySS1kTEJHbEd6dTNZcU43Yll6anNjMlY0cTdRa3FCOTdBMUU1dG1XRWZTb01iSHJ5dzl1UzIzUVFHaXlRUXVaZDctQ3V4NXRWUGIxUkNIWFFmN1FhSXB2WThDcGJ2S2EwQXhlZlk1UnVpNGxKRVVWbjVwQ3lhZ3BJSkVsTmNwLXpDaDVVLUUxb1VGX01zVEJiR25ZQ01xVEpaR2JqZ2UzVDl3cTFnQXNOZVZyQQ?oc=5",
-     "source": "IndyStar",
-     "mine": "IU football"
-    },
-    {
-     "title": "Indiana football RB Lee Beebe Jr. to return for 2027 season",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGU4cjdfLUtRLTlYV0ItTW40N2pSaV9mYmdkLWc1cV9MeDA5UU9NRVE3cXM0TVNCS2ZuVjkyMW0taEtWcGNaR1hhRGV2Tk01VVB5Zlg5WGhlVlpzWnFzMm5sTjhONkE1ZUwydzhJQ3FlejFtRVF4a2dwSkxHQVVpTWtNNXoxVndEMVVlb09xejBrSVdjcDNPSzA4NXRHR2ZUODdzZg?oc=5",
-     "source": "Indiana Daily Student",
-     "mine": "IU football"
-    },
     {
      "title": "Sources: Hall of Fame coach Patterson retiring as USC defensive coordinator",
      "url": "https://www.espn.com/college-football/story/_/id/50939413/sources-garry-patterson-retiring-usc-defensive-coordinator",
@@ -522,11 +491,6 @@
      "title": "Why this year's Rose Bowl will be unusually wet, and what fans can expect",
      "url": "https://www.espn.com/college-football/story/_/id/50925872/rose-bowl-game-2026-meteorologist-breakdown",
      "source": "ESPN"
-    },
-    {
-     "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0VxejZKeURuVWdwaGp2My15TmRFck94S04xWjRGRjFCa0p6TjJ5OHA2Rmgtdi1WNmhvX1VOcGdRWlZrRHRRN09mX0dqQ3RVcUlaYWNpWDlTTW41aVFQUDJjNC1talozdDdYOU15U2JtUUMtLU8zb1JBQmNmOTRVS0M0U1ZDeWdxd3RUeU5mejBtanNwOUdIVlNfYnBMUVFVUG5MRVZaS1BxdEJYcnFKNlE2anpJUGliU2hJ?oc=5",
-     "source": "CBS Sports"
     }
    ]
   },
@@ -571,51 +535,72 @@
    "name": "MLB",
    "news": [
     {
-     "title": "Texas Rangers at Chicago White Sox - MLB Game Summary - Feb 24, 2027",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JSmNQWlo5TzJjUXMwaWpJck1rSmpFeUxVellyYVRhSlpSTEdLWHhYZlo5Y0R2alhKaE5BdHZwc1BBLUxWLXJSZU9URjBjZmlkWlJ2THBLRlh4dGVOOE1wV3BwOHlsVkpTaGNGOQ?oc=5",
-     "source": "USA Today",
-     "mine": "White Sox"
-    },
-    {
-     "title": "White Sox vs. Nationals (Sep 19, 2027) Pregame",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLNU9CUXFkbFNkcjNJRGVmbXgwTEZaa2xzRy0zYklnR2VMODBtOWpqaUJadnN4RFNlQ21kQnJaNUtrWnliLWtqWURBNENQWXR1Y3l3UUtBRW1WbEs1eGc?oc=5",
-     "source": "ESPN",
-     "mine": "White Sox"
-    },
-    {
-     "title": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
-     "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+     "title": "Our favorite baseball games of 2026: MLB playoffs, WBC, more",
+     "url": "https://www.espn.com/mlb/story/_/id/50910813/favorite-baseball-games-playoffs-wbc",
      "source": "ESPN"
     },
     {
-     "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
+     "title": "Draymond Green latest among athletes to suit up far from where they became stars",
+     "url": "https://www.espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams",
      "source": "ESPN"
     },
     {
-     "title": "New Year, New SoxOn35th.com",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsT3RaNDNiUEUwamdnVzRlbE5fbVdZNnU3X2NKWktnWkF2ZWxJYzRyRldkNmM5MjlFUVRjazh2dnk2T3YwZHFzVDc3YUtKanoxR1phcnozUXhyTGNqTEhGdW5Zbw?oc=5",
-     "source": "Sox On 35th"
-    },
-    {
-     "title": "2027 South Side Sox Prospect Vote: Round 30",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFBSZHgyNlNGQUJSQlFDN2VydG5EbjJyV2NfdHV4bWxJQS1DMnlXbXR2UzR0Z0FOOUtIZ19NMTJUR2JNU0c3NHNMYWpTalBERl8wY1B1NDN4LXo0Y2JvVlJRZnNEaWZRNFlvZDBnWHBCb2xjZ0I1dzdHN1FSRlplRG9UVjAxb1lDZkw0ZC14UFJhemctUUhpbXVVVHdMMTJTa0VBbDhiZVpsUQ?oc=5",
-     "source": "South Side Sox"
+     "title": "The cities in which I've loved you",
+     "url": "https://www.espn.com/mlb/story/_/id/50900547/ufo-field-dreams-notre-dame-piedmont-missouri",
+     "source": "ESPN"
     }
    ]
   }
  ],
  "watch": [
   {
-   "title": "Peach Bowl",
-   "what": "BYU vs. Georgia",
-   "tv": "ABC, ESPN",
-   "start": "2027-01-01T21:00Z"
+   "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+   "what": "Iowa vs. Notre Dame",
+   "start": "2027-01-01T17:00Z",
+   "tv": "TNT",
+   "timeTBD": false
   },
   {
-   "title": "Rose Bowl",
-   "what": "Wake Forest vs. Texas",
-   "start": "2027-01-02T01:00Z"
+   "title": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+   "what": "BYU vs. Georgia",
+   "start": "2027-01-01T21:00Z",
+   "tv": "ABC, ESPN",
+   "timeTBD": false
+  },
+  {
+   "title": "Ethos Citrus Bowl",
+   "what": "Oklahoma vs. Wisconsin",
+   "start": "2027-01-02T17:00Z",
+   "tv": "ABC",
+   "timeTBD": false
+  },
+  {
+   "title": "SERVPRO First Responder Bowl",
+   "what": "Memphis vs. Louisiana Tech",
+   "start": "2027-01-02T20:30Z",
+   "tv": "ABC",
+   "timeTBD": false
+  },
+  {
+   "title": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
+   "what": "Texas vs. Wake Forest",
+   "start": "2027-01-02T21:00Z",
+   "tv": "ABC",
+   "timeTBD": false
+  },
+  {
+   "title": "Snoop Dogg Arizona Bowl",
+   "what": "Ohio vs. N Dakota St",
+   "start": "2027-01-02T21:30Z",
+   "tv": "CW",
+   "timeTBD": false
+  },
+  {
+   "title": "AutoZone Liberty Bowl",
+   "what": "Iowa State vs. LSU",
+   "start": "2027-01-03T00:30Z",
+   "tv": "ABC",
+   "timeTBD": false
   }
  ],
  "voices": [
