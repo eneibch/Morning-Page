@@ -19,7 +19,8 @@
         "ESPN",
         "Windy City Gridiron",
         "NBC Sports Chicago"
-      ]
+      ],
+      "feeds": []
     },
     {
       "name": "IU football",
@@ -37,6 +38,26 @@
         "Inside the Hall",
         "Crimson Quarry",
         "ESPN"
+      ],
+      "feeds": [
+        {
+          "source": "The Daily Hoosier",
+          "url": "https://www.thedailyhoosier.com/feed/",
+          "words": [
+            "football",
+            "cignetti",
+            "quarterback"
+          ]
+        },
+        {
+          "source": "Inside the Hall",
+          "url": "https://www.insidethehall.com/feed/",
+          "words": [
+            "football",
+            "cignetti",
+            "quarterback"
+          ]
+        }
       ]
     },
     {
@@ -54,6 +75,26 @@
         "IndyStar",
         "Crimson Quarry",
         "ESPN"
+      ],
+      "feeds": [
+        {
+          "source": "Inside the Hall",
+          "url": "https://www.insidethehall.com/feed/",
+          "words": [
+            "basketball",
+            "devries",
+            "big ten hoops"
+          ]
+        },
+        {
+          "source": "The Daily Hoosier",
+          "url": "https://www.thedailyhoosier.com/feed/",
+          "words": [
+            "basketball",
+            "devries",
+            "big ten hoops"
+          ]
+        }
       ]
     },
     {
@@ -69,6 +110,12 @@
         "South Side Sox",
         "MLB Trade Rumors",
         "The Athletic"
+      ],
+      "feeds": [
+        {
+          "source": "Sox Machine",
+          "url": "https://soxmachine.com/feed/"
+        }
       ]
     }
   ],
@@ -342,6 +389,12 @@
         "si.com",
         "nbcsports.com",
         "nfl.com"
+      ],
+      "feeds": [
+        {
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/rss/headlines/nfl/"
+        }
       ]
     },
     {
@@ -383,6 +436,12 @@
         "si.com",
         "nbcsports.com",
         "on3.com"
+      ],
+      "feeds": [
+        {
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/rss/headlines/college-football/"
+        }
       ]
     },
     {
@@ -424,6 +483,12 @@
         "si.com",
         "nbcsports.com",
         "ncaa.com"
+      ],
+      "feeds": [
+        {
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/rss/headlines/college-basketball/"
+        }
       ]
     },
     {
@@ -462,6 +527,16 @@
         "nbcsports.com",
         "mlbtraderumors.com",
         "mlb.com/news"
+      ],
+      "feeds": [
+        {
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/rss/headlines/mlb/"
+        },
+        {
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/feed"
+        }
       ]
     }
   ],

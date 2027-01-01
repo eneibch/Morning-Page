@@ -1,6 +1,6 @@
 """Refreshes data.json once a day. Standard library only.
 If a source fails, its section keeps the previous data and the page says so."""
-import html, json, os, re, urllib.parse, urllib.request
+import html, json, os, re, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from itertools import zip_longest
 from datetime import datetime, timedelta, timezone
@@ -8,7 +8,14 @@ from zoneinfo import ZoneInfo
 
 UA = "Mozilla/5.0 (personal morning page)"
 TZ = ZoneInfo("America/Chicago")
+PROBLEMS = []        # saved in data.json so a bad run can be diagnosed
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/{}/teams/{}/schedule"
+
+
+def note(what, e):
+    line = f"{what}: {type(e).__name__} {str(e)[:120]}"
+    print(line)
+    PROBLEMS.append(line)
 
 
 def get(url, data=None, headers=None):
@@ -124,12 +131,20 @@ def games(t):
             d, a = parse_games(get_json(url + extra), t["id"])
             done += d; ahead += a
         except Exception as e:
-            print("No postseason data:", t["name"], e)
+            note("No postseason data: " + t["name"], e)
     key = lambda g: g["start"]
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=5)).strftime("%Y-%m-%dT%H:%MZ")
     ahead = [g for g in ahead if g["start"] >= cutoff]
     return {"record": j.get("team", {}).get("recordSummary", ""),
             "last": max(done, key=key, default=None), "next": min(ahead, key=key, default=None)}
+
+
+def short_title(t):
+    t = re.sub(r"\s+(Game\s+)?(Pres\.|Presented) by .*$", "", t, flags=re.I)
+    m = re.match(r"College Football Playoff (First Round|Quarterfinal|Semifinal)s?\b(?: at (?:the )?(.+))?", t, re.I)
+    if m:
+        return f"{m[2]} (playoff {m[1].lower()})" if m[2] else f"Playoff {m[1].lower()}"
+    return t
 
 
 def parse_big_games(j, words, now):
@@ -144,7 +159,7 @@ def parse_big_games(j, words, now):
         if not now - timedelta(hours=5) < start < now + timedelta(days=5):
             continue
         side = {t["homeAway"]: t["team"].get("shortDisplayName") or t["team"]["displayName"] for t in comp["competitors"]}
-        out.append({"title": title, "what": f"{side['away']} vs. {side['home']}", "start": e["date"],
+        out.append({"title": short_title(title), "what": f"{side['away']} vs. {side['home']}", "start": e["date"],
                     "tv": ", ".join(dict.fromkeys(n for b in comp.get("broadcasts", []) for n in b.get("names", []))),
                     "timeTBD": comp.get("timeValid") is False})
     return out
@@ -158,7 +173,7 @@ def big_games(cfg, now):
             out += parse_big_games(j, cfg["big_games"], now)
             answered += 1
         except Exception as e:
-            print("Partial big games", l["name"], e)
+            note("Partial big games " + l["name"], e)
     if not answered:
         raise ValueError("no scoreboard answered")
     return sorted(out, key=lambda g: g["start"])[:8]
@@ -169,7 +184,8 @@ ESPN_BOARD = "https://site.api.espn.com/apis/site/v2/sports/{}/scoreboard?{}"
 
 
 def local_day(iso):
-    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ).date().isoformat()
+    """Leagues set dates in Eastern time. Games without a time yet are stored as midnight Eastern."""
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York")).date().isoformat()
 
 
 def mlb_games(j, team_id):
@@ -222,10 +238,23 @@ def nfl_dates(now):
 def cfp_dates(now):
     if now.month not in (12, 1):
         return {}
-    span = f"{now:%Y%m%d}-{now + timedelta(days=45):%Y%m%d}"
-    j = get_json(ESPN_BOARD.format("football/college-football", f"dates={span}&groups=80&limit=300"))
-    found = {"cfp_semis": board_days(j, ["playoff semifinal"]), "cfp_final": board_days(j, ["playoff national championship"])}
-    return {k: v for k, v in found.items() if v}
+    year = now.year if now.month == 12 else now.year - 1
+    span = f"{now:%Y%m%d}-{now + timedelta(days=30):%Y%m%d}"
+    found = {}
+    for q in (f"dates={year}&seasontype=3&week=1&groups=80&limit=300", f"dates={span}&groups=80&limit=100",
+              f"dates={year}&seasontype=3&week=999&groups=80&limit=100"):
+        try:
+            j = get_json(ESPN_BOARD.format("football/college-football", q))
+        except Exception as e:
+            note("Partial playoff dates", e)
+            continue
+        for key, words in (("cfp_semis", ["playoff semifinal"]), ("cfp_final", ["national championship"])):
+            days = board_days(j, words)
+            if days and key not in found:
+                found[key] = days
+        if len(found) == 2:
+            break
+    return found
 
 
 def iufb_dates(now):
@@ -266,7 +295,7 @@ def live_dates(now):
         try:
             live.update(fn(now))
         except Exception as e:
-            print("Partial dates", label, type(e).__name__, e)
+            note("Partial dates " + label, e)
             failed.append(label + " dates")
     return live, failed
 
@@ -290,10 +319,74 @@ def parse_rss(raw, limit, source=""):
     return out
 
 
+BLOCKED = set()
+
+
+def parse_bing(raw, limit):
+    out = []
+    for i in ET.fromstring(raw).iter("item"):
+        link = i.findtext("link") or ""
+        link = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url", [link])[0]
+        src = next((c.text for c in i if c.tag.endswith("Source") and c.text), "")
+        title = (i.findtext("title") or "").strip()
+        if title and link.startswith("http"):
+            out.append({"title": title, "url": re.sub(r"^http:", "https:", link), "source": src})
+    if not out:
+        raise ValueError("Bing had no headlines")
+    return out[:limit]
+
+
 def google(q, days=2):
-    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": f"{q} when:{days}d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
-    return parse_rss(get(url), 40)
+    """Google News search. If Google turns us away, the rest of the run uses Bing News."""
+    if "google" not in BLOCKED:
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": f"{q} when:{days}d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+        for wait in (0, 6):
+            time.sleep(wait)
+            try:
+                return parse_rss(get(url), 40)
+            except urllib.error.HTTPError as e:
+                note("Google News", e)
+            except ValueError:
+                return []                       # it answered, with nothing new
+        BLOCKED.add("google")
+    return parse_bing(get("https://www.bing.com/news/search?" + urllib.parse.urlencode(
+        {"q": q, "format": "rss", "qft": 'interval="7"'})), 40)
+
+
+def site_feed(f):
+    items = parse_rss(get(f["url"]), 30, source=f["source"])
+    words = f.get("words")
+    return [h for h in items if not words or any(w in h["title"].lower() for w in words)]
+
+
+def gather(label, sources):
+    """Runs each source and takes turns between them. Fails only if every source does."""
+    lists = []
+    for fn in sources:
+        try:
+            lists.append(fn())
+        except Exception as e:
+            note("Partial " + label, e)
+    mixed = [h for row in zip_longest(*lists) for h in row if h]
+    if not mixed:
+        raise ValueError("no source had headlines")
+    return mixed
+
+
+def espn_news(path, team=None):
+    return parse_espn_news(get_json(f"https://site.api.espn.com/apis/site/v2/sports/{path}/news?limit=25"
+                                    + (f"&team={team}" if team else "")))
+
+
+def team_news(t, skip):
+    mixed = gather(t["name"], [lambda: google(t["query"], 3), *[lambda f=f: site_feed(f) for f in t["feeds"]],
+                               lambda: espn_news(t["espn"], t["id"])])
+    for each in (1, 3):                         # one story per outlet when there are enough outlets
+        out = rank(mixed, 3, t["prefer"], [*skip, *t["exclude"]], per_source=each)
+        if len(out) == 3:
+            break
+    return out
 
 
 def rank(items, limit, prefer=(), exclude=(), mine=None, max_mine=2, per_source=2):
@@ -333,7 +426,7 @@ def merged_news(feeds, limit, prefer, exclude, per_source):
         try:
             items.append(parse_rss(get(f["url"]), 25, source=f["source"]))
         except Exception as e:
-            print("Partial news", f["url"], e)
+            note("Partial news " + f["url"], e)
     if not items:
         raise ValueError("no feed answered")
     for row in items:
@@ -348,6 +441,9 @@ def parse_espn_news(j):
     out = []
     for a in j.get("articles", []):
         url = a.get("links", {}).get("web", {}).get("href", "")
+        leagues = {c.get("description") for c in a.get("categories", []) if c.get("type") == "league"}
+        if len(leagues) > 1:                    # general features that ESPN files under every sport
+            continue
         if a.get("type") != "Media" and a.get("headline") and url.startswith("https://"):
             out.append({"title": a["headline"].strip(), "url": url, "source": "ESPN"})
     if not out:
@@ -355,17 +451,15 @@ def parse_espn_news(j):
     return out
 
 
-def league_news(l, skip):
-    items = []
-    for fn in (lambda: parse_espn_news(get_json(f"https://site.api.espn.com/apis/site/v2/sports/{l['espn']}/news?limit=25")), lambda: google(f"{l['query']} ({' OR '.join('site:' + x for x in l['sites'])})", 2),
-               lambda: google(" OR ".join(f'"{w}"' for ws in l["mine"].values() for w in ws[:2]), 2)):
-        try:
-            items.append(fn())
-        except Exception as e:
-            print("Partial", l["name"], e)
-    if not items:
-        raise ValueError("no feed answered")
-    mixed = [h for row in zip_longest(*items) for h in row if h]
+def league_news(l, skip, team_items):
+    mixed = gather(l["name"], [
+        lambda: espn_news(l["espn"]),
+        lambda: google(f"{l['query']} ({' OR '.join('site:' + x for x in l['sites'])})", 2),
+        *[lambda f=f: site_feed(f) for f in l["feeds"]], lambda: team_items])
+    return pick_league(mixed, l, skip)
+
+
+def pick_league(mixed, l, skip):
     ranked = rank(mixed, 40, l["prefer"], [*skip, *l["exclude"]], l["mine"], per_source=3)
     # League-wide stories come only from the outlets listed under "prefer".
     trusted = [h for h in ranked if h.get("mine") or h["source"] in l["prefer"]]
@@ -475,13 +569,15 @@ def parse_lesson(out, src):
 
 # ---------- put it together ----------
 def build(cfg, old, now):
+    PROBLEMS.clear()
+    BLOCKED.clear()
     new, stale = dict(old), []
 
     def attempt(label, fn):
         try:
             return fn()
         except Exception as e:
-            print("FAILED", label, type(e).__name__, e)
+            note("FAILED " + label, e)
             stale.append(label)
 
     new["weather"] = attempt("weather", lambda: weather(cfg["weather"])) or old["weather"]
@@ -493,13 +589,16 @@ def build(cfg, old, now):
         if g:
             row.update(g)
             if g["next"]: row.pop("idle", None)
-        row["news"] = attempt(t["name"] + " headlines", lambda: rank(google(t["query"], 3), 3, t["prefer"], [*cfg["skip"], *t["exclude"]], per_source=1)) or row["news"]
+        row["news"] = attempt(t["name"] + " headlines", lambda: team_news(t, cfg["skip"])) or row["news"]
         new["teams"].append(row)
     new["national"] = attempt("national news", lambda: merged_news(cfg["news"]["national"], 6, (), [*cfg["skip"], *cfg["skip_news"]], 3)) or old["national"]
     new["watch"] = attempt("big games", lambda: big_games(cfg, now)) or []     # never show an old schedule
     was = {l["name"]: l for l in old["leagues"]}
-    new["leagues"] = [{"name": l["name"], "news": attempt(l["name"] + " news", lambda: league_news(l, cfg["skip"]))
-                       or was.get(l["name"], {}).get("news", [])} for l in cfg["leagues"]]
+    new["leagues"] = []
+    for l in cfg["leagues"]:
+        own = [h for t in new["teams"] for c in cfg["teams"] if c["name"] == t["name"] and c["espn"] == l["espn"] for h in t["news"]]
+        news = attempt(l["name"] + " news", lambda: league_news(l, cfg["skip"], own))
+        new["leagues"].append({"name": l["name"], "news": news or was.get(l["name"], {}).get("news", [])})
     token = os.environ.get("X_BEARER_TOKEN")
     if token:
         ids = dict(old.get("x_ids", {}))
@@ -518,6 +617,7 @@ def build(cfg, old, now):
     new["dates"] = merge_dates(cfg["dates"], live)
     for k in ("alerts", "tba", "voices"):
         new[k] = cfg[k]
+    new["problems"] = list(PROBLEMS)
     new["updated"], new["stale"] = now.isoformat(timespec="seconds"), stale
     return new
 
