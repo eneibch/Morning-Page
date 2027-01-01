@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:03:02-06:00",
+ "updated": "2027-01-01T13:10:33-06:00",
  "stale": [],
  "weather": {
   "place": "Chicago 60614",
@@ -10,7 +10,7 @@
     "hi": 41.1,
     "lo": 34.1,
     "kind": "cloudy",
-    "text": "Fog",
+    "text": "Cloudy",
     "wet": "No rain or snow expected",
     "amount": "",
     "feels": "35° high, 27° low",
@@ -129,14 +129,14 @@
    },
    "news": [
     {
-     "title": "Bears embracing opportunity to capture NFC North in battle with Lions",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2xYcnM2cWZSM2M5VFdhWi01ZExGaVJHUW9yTDFLOW5vSjdWVmpVM0xHX2Q4S2p4VHJlNDZvTFRWNldJc0N3YUk3eUFRVWc5OHpaYlFSb1lpWE9XSjMzSXlCb0Q4N3Z2d0JZd282N09obml2OUxYc1B2aVI5NVZSS0ZQVWlHY2JmRGhacHFBaVVuWXNXc2xkOHdyczRpSVhic2Z3R2pn?oc=5",
-     "source": "Chicago Bears"
-    },
-    {
      "title": "Chicago Bears lose another tight end to injured reserve",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUdWUGkxWHg4TkJEZ0VBUkVEa0twUE9LNXhHM0c0QUEzLW05YlBmZDhuQWJrd0xLLUV3aS1TajhuUlMtWVVHV3pRY2V6aGZpMnZON0lTNnpfei1uQjMzVHh6X1EyMmpleHpGOENGUkNxZkJpRjFBU0E1TENmbkprVjdOOXhYN1dyX3M5bWln?oc=5",
      "source": "Yahoo Sports"
+    },
+    {
+     "title": "Bears embracing opportunity to capture NFC North in battle with Lions",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2xYcnM2cWZSM2M5VFdhWi01ZExGaVJHUW9yTDFLOW5vSjdWVmpVM0xHX2Q4S2p4VHJlNDZvTFRWNldJc0N3YUk3eUFRVWc5OHpaYlFSb1lpWE9XSjMzSXlCb0Q4N3Z2d0JZd282N09obml2OUxYc1B2aVI5NVZSS0ZQVWlHY2JmRGhacHFBaVVuWXNXc2xkOHdyczRpSVhic2Z3R2pn?oc=5",
+     "source": "Chicago Bears"
     },
     {
      "title": "Bears' Sam Roush Heads to IR With Uncommon but Serious Injury",
@@ -228,14 +228,14 @@
      "source": "Sox Machine"
     },
     {
-     "title": "2027 South Side Sox Prospect Vote: Round 30",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFBSZHgyNlNGQUJSQlFDN2VydG5EbjJyV2NfdHV4bWxJQS1DMnlXbXR2UzR0Z0FOOUtIZ19NMTJUR2JNU0c3NHNMYWpTalBERl8wY1B1NDN4LXo0Y2JvVlJRZnNEaWZRNFlvZDBnWHBCb2xjZ0I1dzdHN1FSRlplRG9UVjAxb1lDZkw0ZC14UFJhemctUUhpbXVVVHdMMTJTa0VBbDhiZVpsUQ?oc=5",
+     "title": "In Memoriam: The White Sox We Lost in 2026",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFVQaHQzWHh0djJzaW5lemdyUkdpYnV6c3RUV2NDVUlWNS1yM3lzMUJ3d1lPRVRDbDBHaHI5V20wRjRqY2dLZWJFNlJUcFRBV2JxQkN1VjV0RkZPMFZCWExwZ29ta0U1Mzh6SGxhODJMaDRVMHFNWk9WQmMySWpyU19CRlV0RXBJUXhDMWdoVEp1UFpSVGE3aHR5bXhxV0E2OEVCdGhR?oc=5",
      "source": "South Side Sox"
     },
     {
-     "title": "MLB Gameday: Tigers 3, White Sox 4 Final Score (09/15/1902)",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VVDVObHB1SXJOR2xCazVGSWsyd28wTXhQZy00MlN6dkhtNlhrVWlCYUU1UWtuQnpQNW5PSUpMYkVPNElFYkdKa3FHdkhUQUJnYVMteXNqVzk3Zm91ZWlFTlpIRmM0VGdLVWVSdmQ0WG4yQ3lqMU1EWG13?oc=5",
-     "source": "MLB.com"
+     "title": "3 White Sox New Year's resolutions for the 2027 season",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYktNc3pWNHprMmJCeUNtQkZDWFlVNU1oRU1qNTV1OWloV3FlTThQYmtiYjExVjV6eFZCdDNPUVhVRVZjR1l2YWJHYWNsbW9xWFNJVHVPNUdNd004UGhjMEJxWjBTaHd2VVU2dGFDMjlvRHFBZ0RKRlNZdVgwR3YzMDBIOXZJSGdfc1hjMA?oc=5",
+     "source": "Southside Showdown"
     }
    ],
    "name": "Chicago White Sox"
@@ -460,16 +460,21 @@
    "name": "NFL",
    "news": [
     {
-     "title": "Bears put Sam Roush on injured reserve after he played through lacerated kidney vs. Packers",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMllRZUVGb1RsbHF3TTlxMktZMDdtaDdxQ0g2ZFktLW1sOTdjSmZiNWRhUWNYVXVZNHlDU0daTHIyeXJURXVwMVAxcEtJbmpUZjhiNlc1X3BUMnFleEtjdmZsYm5rbjExTFFuNXl2YWhCZnBwX09RNDI1Y2lhWHFUTXJ1QnhjOFNhVW12RmtGSl9vNjlYWXo1MGIxVFQycUtjendaYUg4OF9UTmk0YlM3cV8tYVFIWTBJSXV1SDRSUUV0dk1FYkVFQVFpLUo4MmpVSjZiMl93ZkN5WDdqek9TYlRJeW5QcUk?oc=5",
-     "source": "NBC Sports",
-     "mine": "Bears"
-    },
-    {
      "title": "Bears Must Find Snaps For Shemar Turner Before Sunday",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclVEM1FxbzM2R04wR2lManpOZ3VFaDJqazhscnBWVFFQTlR2UGxES01jU1Z5LW1GeFlNem9idkVuRWtOMTlrVXF1T3NpUFBjamdLejc1WTY4d1p0UEFiUkZBNVdEV3hIQ09OQVNzUjN4Mms3TXlSSHdRNEdzS3Z5eHVwSXhnMjRaSEc0?oc=5",
      "source": "Yahoo Sports",
      "mine": "Bears"
+    },
+    {
+     "title": "Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, coach Dan Campbell says",
+     "url": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
+     "source": "ESPN",
+     "mine": "Bears"
+    },
+    {
+     "title": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+     "url": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
+     "source": "ESPN"
     },
     {
      "title": "Cowboys WR George Pickens breaks silence, but remains mum on coach Brian Schottenheimer",
@@ -477,19 +482,14 @@
      "source": "NFL.com"
     },
     {
-     "title": "NFL 2026 Week 17 Start ‘Em Sit ‘Em: Kaelon Black and Khalil Shakir bring home the hardware",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSUdDZHVaSTdGZ3lFcTBqRGpXZ1djTDdsZ1VNM20xcHRPeEdORDJud2JYQWJ6NGctNWM5ZWpPdFcyNTRaeGRPR1d0ZlVhT0s4MXNkbmRSb3VRZ2ZUbF9LbXJkTWdWcjBuUHBZU0dRRjJuUjJZelRwTU5vSmdwRk0tUGxJeGJGTmpxOWE4MjFkUjJlbUYxWmZCVFhOX0xJempfalJEZS0xMkFkLWttX0lUdDhILUdHRVVTdUswX0dxNmJFcWJFOE1wZzVabkJINGZT?oc=5",
-     "source": "NBC Sports"
+     "title": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
+     "url": "https://www.espn.com/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints",
+     "source": "ESPN"
     },
     {
      "title": "LIONS DAILY: NFL players name Dan Campbell the coach they most want to play for",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczd6VEMzaW94MHJ3TGl1Y05OZ18tSkhwMkVQV1BTc1p5YnVWdzA2MGt2RW50Ynl0T0hEZFZUaDNvLUVNaDd5SmNVLW83LVJkZjZseXIxQUFmWEVRVkNNaF9tMXZzWDk2ZDhtSjIyVHNDMmVRdERuR2k3b2RhdzVndG9iRE83YVRCc1RIa1RKRU5XZ0ZIWXJIRHdHSTc3T2thdmFCZi0xdlkzTmNKdWlodWx3?oc=5",
      "source": "Detroit Lions"
-    },
-    {
-     "title": "NFL community celebrates New Years Day on social media",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR3lSX3hzdXZxYzYyRDFuTFVEeTZnOUpYdTFGVGJmcWpqVG9iQ2k2dEt5WnkyazhFdDNYS01TMGRpcmk1WlhEaU9ydXZ6YnR6amNiX2VrMk4xUlhPUjRhY3l1UDR1TmdCbmduXzAyLTM3ZnJjaVpkRzBvUGR3Ml9vWllVbDc0czNEbG5TNA?oc=5",
-     "source": "NFL.com"
     }
    ]
   },
@@ -509,24 +509,24 @@
      "mine": "IU football"
     },
     {
+     "title": "Sources: Hall of Fame coach Patterson retiring as USC defensive coordinator",
+     "url": "https://www.espn.com/college-football/story/_/id/50939413/sources-garry-patterson-retiring-usc-defensive-coordinator",
+     "source": "ESPN"
+    },
+    {
+     "title": "Persistent, intense storm plaguing region forces Rose Bowl to move to Saturday",
+     "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+     "source": "ESPN"
+    },
+    {
+     "title": "Why this year's Rose Bowl will be unusually wet, and what fans can expect",
+     "url": "https://www.espn.com/college-football/story/_/id/50925872/rose-bowl-game-2026-meteorologist-breakdown",
+     "source": "ESPN"
+    },
+    {
      "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0VxejZKeURuVWdwaGp2My15TmRFck94S04xWjRGRjFCa0p6TjJ5OHA2Rmgtdi1WNmhvX1VOcGdRWlZrRHRRN09mX0dqQ3RVcUlaYWNpWDlTTW41aVFQUDJjNC1talozdDdYOU15U2JtUUMtLU8zb1JBQmNmOTRVS0M0U1ZDeWdxd3RUeU5mejBtanNwOUdIVlNfYnBMUVFVUG5MRVZaS1BxdEJYcnFKNlE2anpJUGliU2hJ?oc=5",
      "source": "CBS Sports"
-    },
-    {
-     "title": "College Football Playoff bracket, schedule, scores, rankings",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFpwNkVIRDVtLWtDNTlCNzFBNUVveTZhR05FcFlSSzQzdUMzVWpWZ3NpMmdEQjI4STlnLWFpbXhMYUtZTGdCZXJXRVUyZDlqQ3pNR2xMaUl5Sk93cG4tN0Z2UWZRem9EbmFWRHQ1dk5EaTZpWkF4QkQ4TFdlb29oMnB0Vk1vanVseERPWjctakNwRjZqUml0WHFLR1JnNmdTT3cxRHI5R3czOFV3UkRUUNIBtgFBVV95cUxQTmdvZDk4R2Q4ckNNdFRhYlkwUjJ4eWRRZlRQQUdtOC1HUHRLc29wRng0Y0dYYzhqLXFiOER3TEFSV0VoMTdpelI0YV82QldKQWtrdnJTd0NkVDJ2cks3LUFGLVZVR3dvSHJGb0sxTkNkTm1SWHBPNmQwN0lMQnFvQUYxZExZV1QtMDkydUczMFFfM3V4SU5VREhWMTFicGc3bDBNY200MW1VTmZLdnJMVk1KemlNdw?oc=5",
-     "source": "NCAA.com"
-    },
-    {
-     "title": "Bowl game schedule today: Previewing the College Football Playoff matchups on Jan. 1",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1hlcUdEaWh4OURJWHoxek9oR2JVMnpQMjhKdjExcjRFcm1jVkFCTV9RLUdWR1JfZ0NBdzVhSXNuZ2dpU0NlVFhSLWZZcU1zVWtnYm02QmhzM3dDeWtMNHlGWTR4UGt1bFItTlVYSXdFYXdKeldsak1NLTZVOG1rRjB1QkVMbU1hdjhvaUtWUjJSLXphZjU1VUtaZFVwNVgxdksxZDdpb2lXU2dMcklFdFZKX2hCT3M?oc=5",
-     "source": "USA Today"
-    },
-    {
-     "title": "Kirk Herbstreit Calls Out SEC Amid College Football Bowl Season",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlR5ZUR3TkwyX0FiSG45ekhTUDJaMVhNMC1KRmVyOHBKbnVaQ3VhZFdCOFh6TjhXZUpIbUV1ejYzeF9IeFRabU5TaHYwT2pQTl80eGIxZ1RhR2xtY1lmb3hEcjMtczh3bnFsd3dGcUJINDZfVDF2WmFsT2ZWa1J1ZkVtcGNwSjgtNm1Kdm1hUXpSaWIxOEhMQTVTM0hLaDdvbGRneF9sM3I0Q3hGTXFz?oc=5",
-     "source": "Sports Illustrated"
     }
    ]
   },
@@ -534,21 +534,16 @@
    "name": "NCAA basketball",
    "news": [
     {
+     "title": "Why Trevor Manhertz Could Become More Important to Indiana Basketball in Big Ten Play",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR0MyckxjcUE3RnRZdUFfNG5ESS1tblJVM0FrdlBDTXVCX0ptQ0dsVWFEdzdMa2dqZzRzcXpCc0E0SmwycmVVbFZBNnNjT3dkNEpOdy1WVDd1ZDJXNjFpb0QyOTFHX0plaV85dFFfRnJwd28tcTU5UkhYdWZhcFh6NVBaZi04Y3FxeGljTWFNVDgtRkxNb29PUmtGU1VVYkQ1dDUzS2U4SjRwV0piNWhvMkNVZzAycllrNjhNaQ?oc=5",
+     "source": "Sports Illustrated",
+     "mine": "IU basketball"
+    },
+    {
      "title": "Why is IU basketball off to its best start in 50 years? Here’s what the numbers tell us",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEVpeVJvdEt4X3ctOTljbHN4Mk1QVkpvRGdlNUx4SjVxc3l1V1FtWjM2LTlVVW5sTXkyd1l5OFBRX05yME00b3BHN0NQblAyRmJKNWR6QkYwZVdhdHJUQlYySFZNR09jTnFMTTZEc1NTU3pYQk01WXBLMlBaZGdaQjBkMUNMeHhYTmdrUWV5b1MtSUludzRTbFhxaUNvUWtlZUpwS2xhcjlSWE90V3liQ29UZzZYNy1SZ1E?oc=5",
      "source": "The Daily Hoosier",
      "mine": "IU basketball"
-    },
-    {
-     "title": "IU basketball mid-season review: Darren Harris",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM291SUl1LXNDUVEtX2Fic3VXZWpWRnlBS0IxeVhWU2lvQUFOTEl6NFhIN1Jmb1JVdjhxVGJpaUw2bFZHdVhVeDViSzQ3c1dyQ1luUEVpZFRmSkdhM1BsZFBROGxqZFBlemJtYTV2S21GOTc0UjRWUWRHWko5WkFuOU9DUk92YTFjRWxENjlIQUk?oc=5",
-     "source": "Inside the Hall",
-     "mine": "IU basketball"
-    },
-    {
-     "title": "SAINT KATHERINE 2023-24 Men's College Basketball Stats",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVV4cmozVFVXMHZPeFdIeHNTSlktT3hzV1BmcTBFUWZ2Njc1VThOMmMyY1QtbVU0MjZjU21abVpFbUw0UWd3SUhQcVAzQlhseGkxOU5nNkg2dmxpYjdSeldMODkxSGNTZE9KSjk3YUVLdEkzSWQxenMtUlU1V1pHZGQ3dlBwUQ?oc=5",
-     "source": "ESPN"
     },
     {
      "title": "NCAA basketball: Murray State, Utah State headline New Year's Day college basketball schedule",
@@ -556,14 +551,19 @@
      "source": "Busting Brackets"
     },
     {
-     "title": "Men’s College Basketball Roundup: Thursday’s Small-Conference Results",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQUtFSUlON0I3TkRZUVF6SnBfeFVvQWkyMmNWNUlCcjV5QVE1ZXZrQi1taHo3ODFFNEpRZDF5WnR4bFJuV0NmUTdpUzdsUUo3YTZnUW1pdXZ6a29UNGJwb3dPOTF2WjVkMDRxWHBEemVWR0NZeUtQUmVrSG5SVzFZZzhWam5HbjBpelRlUmRpekRLR0NBb3Eta0t6aHBtdUd1Skk2aVpBX3FnODJjWTBFeE9MXy04WWNQWURmck1MS0JzejJNMXE3Yy1LMGFHMmc?oc=5",
-     "source": "NewsBreak: Local News & Alerts"
+     "title": "TNIAAM Reacts Results: Orange fans believe in GMac",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUMxZTJxT0lNTElzcURjUDBTdVdqcUR0V3dMY0p1cjduX2F0dGJ2cVd6S1hDZzJRMU12SEhFUHpmdHRGZzlqSlp4a3BTR2NhM1lIS1Rnc3UzNjlDOHJ2ZVlDR0o5X2hEVU9jUkl4czJ1WXdQUEY1RVl5RXBaNDd6V0xSYm5idVViUEtLdDB2NGRPaUJBN0F1THlrS3p4Zw?oc=5",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Men's Basketball Game Notes At DePaul - Providence College Athletics",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RYjB3QnFoR3ppYVZJU1ItcjZjTGxYNFFDY2wyRmo3ck9OMXZMQVZfaHBHbUpnaWdKaE5OR0NOa045NmdfNjEtRE5wWHBuZGR1NWM3WDF1SzRROWxxVmt0blh0NkFKWEpOdGRfZS1tRFJiYTRWOE9pclBKSQ?oc=5",
-     "source": "Providence College Athletics"
+     "title": "Photos: Creighton men's basketball hosts Marquette",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1R3SDAtMjNVM3FGRXBjYzBFUXo5S2hKMm0yV2hJYW02U2M5VmdCSDYwQVl6VVM0UnQydThjcXR5NU5kUTItWk9iNVZGbVRfRFBPeElFRXVaT1A3eGZQMkszN2ptNDdXWVpDX0VBMVlMeEg1Y1JnNkY1ZHAyNmJ0RF83R3EzZ0NLbU9JZGZxbVRSb1JRSms2dkJzWQ?oc=5",
+     "source": "Omaha World-Herald"
+    },
+    {
+     "title": "College Basketball TV Schedule Today: Games, Times & Channels",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbnJSZ3h1MTQxWlQzVEpualFFck9uWGlPVlhWcW1RbUdNbTNhMEZRekQ3SnZIa1pORVRfVkxYSWgwVXJfYXN2SFhkWjZxR2g0THRtV3VQRS1TSjEyQTdPMy16d0U3RS11S2hXclNKUWZ0bTNaMm9XWU1VcnVKQmVoVWN6amVrRVp0b2hmOG5XR3hwVEJ4a0RWRGJSbmowdlpBQldfcDln?oc=5",
+     "source": "BetMGM US"
     }
    ]
   },
@@ -571,36 +571,36 @@
    "name": "MLB",
    "news": [
     {
-     "title": "In memoriam: The White Sox’s other losses in 2026",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPektxcXZLb3hTTWxfQnUtV0VWcUZ5ZVdpaEdSN0NEODA2Mkw4RUFpODFsakppWTBYSnFjYmZnLWs2U3loc3BTXzZ0RlBscVZzenZvcktEZHlDSkhESldia1U3a0swX2VkNHVNbmdzdkU5cXd2M3l3VTVkQWNPazJUTXZYRnQ?oc=5",
-     "source": "Sox Machine",
+     "title": "Texas Rangers at Chicago White Sox - MLB Game Summary - Feb 24, 2027",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JSmNQWlo5TzJjUXMwaWpJck1rSmpFeUxVellyYVRhSlpSTEdLWHhYZlo5Y0R2alhKaE5BdHZwc1BBLUxWLXJSZU9URjBjZmlkWlJ2THBLRlh4dGVOOE1wV3BwOHlsVkpTaGNGOQ?oc=5",
+     "source": "USA Today",
      "mine": "White Sox"
     },
     {
-     "title": "3 White Sox New Year's resolutions for the 2027 season",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYktNc3pWNHprMmJCeUNtQkZDWFlVNU1oRU1qNTV1OWloV3FlTThQYmtiYjExVjV6eFZCdDNPUVhVRVZjR1l2YWJHYWNsbW9xWFNJVHVPNUdNd004UGhjMEJxWjBTaHd2VVU2dGFDMjlvRHFBZ0RKRlNZdVgwR3YzMDBIOXZJSGdfc1hjMA?oc=5",
-     "source": "Southside Showdown",
+     "title": "White Sox vs. Nationals (Sep 19, 2027) Pregame",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLNU9CUXFkbFNkcjNJRGVmbXgwTEZaa2xzRy0zYklnR2VMODBtOWpqaUJadnN4RFNlQ21kQnJaNUtrWnliLWtqWURBNENQWXR1Y3l3UUtBRW1WbEs1eGc?oc=5",
+     "source": "ESPN",
      "mine": "White Sox"
     },
     {
-     "title": "MLB Gameday: Sea Dogs at Yard Goats, Probable Pitchers, Lineups, and more",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmU5djRaNU04cVJFSmFIaC1vZi1kMzdyNFMtTkNXYm8wRXFrNUdPZjVwWC00bnQ3UTNXVmFCbHlmWU9YNFdBYkstNWpPOTdJQnpuVUxqdi1pTFNzeEsyMFFrUVZuWGd2QS1wZmFpZW5iZ0ZVVFU0MllxZUlMUTVRNHZ3?oc=5",
-     "source": "MLB.com"
+     "title": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+     "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+     "source": "ESPN"
     },
     {
-     "title": "MLB Gameday: Sounds at Bulls, Probable Pitchers, Lineups, and more",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fdHhVX19XOUk0NVJQS3hfaXZIbHlZZHVqN2JIU0lkZU9QLU93XzFuN2NIbzZWVi1jY3ROeXdrWWJtTGl2YkVKU3Uxcl9MV2tOLWViUGFQS0NHUDVQWEhxTHhTOFFwR0hiSzR1ZG5mMkJhZXhlR1hleQ?oc=5",
-     "source": "MLB.com"
-    },
-    {
-     "title": "MLB Gameday: Howlers at Nationals, Probable Pitchers, Lineups, and more",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSUR0akNZRUE5ams4Vko1Wm4zMXRBZTRQY0UxTXh6Ul9QSjFrWFZEaWZDbWhHd1gybUFEVkMxc21IQ3YwTGdHWVl2QkpuaHUzZWFvT19yT0RtRHFqVm4xMEdJSDE3NlR2blZXQUMwYld4M3JOcF82ZERycWxpa1k?oc=5",
-     "source": "MLB.com"
+     "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
+     "source": "ESPN"
     },
     {
      "title": "New Year, New SoxOn35th.com",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsT3RaNDNiUEUwamdnVzRlbE5fbVdZNnU3X2NKWktnWkF2ZWxJYzRyRldkNmM5MjlFUVRjazh2dnk2T3YwZHFzVDc3YUtKanoxR1phcnozUXhyTGNqTEhGdW5Zbw?oc=5",
      "source": "Sox On 35th"
+    },
+    {
+     "title": "2027 South Side Sox Prospect Vote: Round 30",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFBSZHgyNlNGQUJSQlFDN2VydG5EbjJyV2NfdHV4bWxJQS1DMnlXbXR2UzR0Z0FOOUtIZ19NMTJUR2JNU0c3NHNMYWpTalBERl8wY1B1NDN4LXo0Y2JvVlJRZnNEaWZRNFlvZDBnWHBCb2xjZ0I1dzdHN1FSRlplRG9UVjAxb1lDZkw0ZC14UFJhemctUUhpbXVVVHdMMTJTa0VBbDhiZVpsUQ?oc=5",
+     "source": "South Side Sox"
     }
    ]
   }
