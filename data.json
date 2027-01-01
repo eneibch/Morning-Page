@@ -1,79 +1,110 @@
 {
- "updated": "2027-01-01T12:15:00-06:00",
+ "updated": "2027-01-01T13:03:02-06:00",
  "stale": [],
  "weather": {
   "place": "Chicago 60614",
-  "now": 42.2,
+  "now": 40.7,
   "days": [
    {
     "date": "2027-01-01",
-    "hi": 43,
-    "lo": 36,
+    "hi": 41.1,
+    "lo": 34.1,
     "kind": "cloudy",
-    "text": "Mostly cloudy",
+    "text": "Fog",
     "wet": "No rain or snow expected",
     "amount": "",
-    "wind": "10 to 15 mph from the NNE",
-    "gust": "Up to 17 mph",
+    "feels": "35° high, 27° low",
+    "wind": "Up to 12 mph from the N",
+    "gust": "Up to 23 mph",
+    "humidity": "About 79%",
     "sun": "7:18 AM, 4:30 PM",
     "parts": [
      {
-      "label": "Day",
-      "temp": 43,
-      "rain": 10
+      "label": "Afternoon",
+      "temp": 40.7,
+      "rain": 0
      },
      {
-      "label": "Night",
-      "temp": 36,
-      "rain": 10
+      "label": "Evening",
+      "temp": 38.1,
+      "rain": 0
+     },
+     {
+      "label": "Overnight",
+      "temp": 35.0,
+      "rain": 0
      }
     ]
    },
    {
     "date": "2027-01-02",
-    "hi": 42,
-    "lo": 33,
-    "kind": "partly",
-    "text": "Mostly sunny",
+    "hi": 38.2,
+    "lo": 33.9,
+    "kind": "cloudy",
+    "text": "Cloudy",
     "wet": "No rain or snow expected",
     "amount": "",
-    "wind": "About 10 mph from the E",
-    "gust": "Up to 20 mph",
-    "sun": "7:18 AM, 4:31 PM",
+    "feels": "29° high, 23° low",
+    "wind": "Up to 16 mph from the E",
+    "gust": "Up to 25 mph",
+    "humidity": "About 81%",
+    "sun": "7:18 AM, 4:30 PM",
     "parts": [
      {
-      "label": "Day",
-      "temp": 42,
-      "rain": 10
+      "label": "Morning",
+      "temp": 38.1,
+      "rain": 0
      },
      {
-      "label": "Night",
-      "temp": 33,
-      "rain": 5
+      "label": "Afternoon",
+      "temp": 38.2,
+      "rain": 0
+     },
+     {
+      "label": "Evening",
+      "temp": 36.5,
+      "rain": 0
+     },
+     {
+      "label": "Overnight",
+      "temp": 33.0,
+      "rain": 0
      }
     ]
    },
    {
     "date": "2027-01-03",
-    "hi": 44,
-    "lo": 40,
-    "kind": "partly",
-    "text": "Partly sunny, breezy",
-    "wet": "30% chance of rain after midnight",
-    "amount": "About 0.02 in",
-    "wind": "15 to 20 mph from the SE",
-    "gust": "Up to 25 mph",
-    "sun": "7:18 AM, 4:32 PM",
+    "hi": 42.8,
+    "lo": 33.0,
+    "kind": "cloudy",
+    "text": "Cloudy",
+    "wet": "No rain or snow expected",
+    "amount": "",
+    "feels": "33° high, 23° low",
+    "wind": "Up to 16 mph from the SE",
+    "gust": "Up to 38 mph",
+    "humidity": "About 54%",
+    "sun": "7:18 AM, 4:31 PM",
     "parts": [
      {
-      "label": "Day",
-      "temp": 44,
-      "rain": 10
+      "label": "Morning",
+      "temp": 39.1,
+      "rain": 0
      },
      {
-      "label": "Night",
-      "temp": 40,
-      "rain": 30
+      "label": "Afternoon",
+      "temp": 42.7,
+      "rain": 0
+     },
+     {
+      "label": "Evening",
+      "temp": 40.9,
+      "rain": 2
+     },
+     {
+      "label": "Overnight",
+      "temp": 39.6,
+      "rain": 22
      }
     ]
    }
@@ -81,7 +112,7 @@
  },
  "teams": [
   {
-   "record": "12–3, playoff spot clinched",
+   "record": "12-3",
    "last": {
     "start": "2026-12-25T18:00Z",
     "home": true,
@@ -93,91 +124,118 @@
     "start": "2027-01-03T21:25Z",
     "home": true,
     "opp": "Detroit Lions",
-    "tv": "FOX"
+    "tv": "Fox",
+    "timeTBD": false
    },
    "news": [
     {
-     "title": "NFL Week 17 clinching scenarios: Bears, Lions battle for NFC North title",
-     "url": "https://www.foxsports.com/stories/nfl/nfl-week-17-playoff-clinching-scenarios",
-     "source": "FOX Sports"
+     "title": "Bears embracing opportunity to capture NFC North in battle with Lions",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2xYcnM2cWZSM2M5VFdhWi01ZExGaVJHUW9yTDFLOW5vSjdWVmpVM0xHX2Q4S2p4VHJlNDZvTFRWNldJc0N3YUk3eUFRVWc5OHpaYlFSb1lpWE9XSjMzSXlCb0Q4N3Z2d0JZd282N09obml2OUxYc1B2aVI5NVZSS0ZQVWlHY2JmRGhacHFBaVVuWXNXc2xkOHdyczRpSVhic2Z3R2pn?oc=5",
+     "source": "Chicago Bears"
     },
     {
-     "title": "Bears-Lions: Previewing Week 17's NFC North showdown",
-     "url": "https://www.newsbreak.com/the-bear-down-buzz-390652809/5101867916440-bears-lions-previewing-week-17-s-nfc-north-showdown",
-     "source": "The Bear Down Buzz"
+     "title": "Chicago Bears lose another tight end to injured reserve",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUdWUGkxWHg4TkJEZ0VBUkVEa0twUE9LNXhHM0c0QUEzLW05YlBmZDhuQWJrd0xLLUV3aS1TajhuUlMtWVVHV3pRY2V6aGZpMnZON0lTNnpfei1uQjMzVHh6X1EyMmpleHpGOENGUkNxZkJpRjFBU0E1TENmbkprVjdOOXhYN1dyX3M5bWln?oc=5",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Bears' Sam Roush Heads to IR With Uncommon but Serious Injury",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUURuTi10NVNKal9xU0F4S3Y0a3RYM3RnR1RMMTlWcFh4LURmTG5PMmd1eldHMzdEZVBpOEJyb0FsVDdqZ1U1YXJaek1YZF85bWtNeE1CVTljMTMxamppRnFlcWRZZFdfM1p1ZlpLMGlHcVdSazhtLWQzQmY2Y21CSzZOcUhwUXdhRmh6UjlnR3k5YTA?oc=5",
+     "source": "Sports Illustrated"
     }
    ],
    "name": "Chicago Bears"
   },
   {
-   "record": "11–3, Big Ten champions",
+   "record": "11-3",
    "last": {
     "start": "2026-12-19T01:00Z",
     "home": false,
-    "opp": "BYU, College Football Playoff",
+    "opp": "BYU Cougars",
     "us": 21,
     "them": 31
    },
    "next": null,
-   "idle": "Season over. Back August 28 vs. Jacksonville State.",
    "news": [
     {
-     "title": "Indiana football loses staff member at key position to Ohio State",
-     "url": "https://sports.yahoo.com/college-football/articles/indiana-football-loses-staff-member-224405574.html",
-     "source": "Yahoo Sports"
+     "title": "Veteran running back reportedly returning to Indiana football for sixth year",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVnBNZGoyZmVOMG5yV215eFVMTE1GS1RGX1pYQmNqeWg4WU12ZGQzbTMyNUFZTHZiY252TWRHUXM3cjVvTUxSZ3VCS2xyNkpJT3FNM0E5MVJyVUxOVFZNb0k5cEk1cmk0dS1mNF9qNno0ekczYkhZMFV5WHltdW9OcWNYWkRIZHUxMDNjYlVJYXh4RF9BM0Z2WDFWTWhZVk80alpCalBZVzZpdUk1clBkdVQ5U01qZVdyMG0td3c3S2JOdDM1bTI1Wmgzb0o0VjN4NzhGUWpfb1V1Zw?oc=5",
+     "source": "IndyStar"
     },
     {
-     "title": "Who is out of eligibility and who can return for IU football: Quarterback",
-     "url": "https://www.thedailyhoosier.com/who-is-out-of-eligibility-and-who-can-return-for-iu-football-quarterback/",
-     "source": "The Daily Hoosier"
+     "title": "4 Indiana Football Freshmen Who Could Contribute in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzRoS056VC1nRE5jTThQUFdiZVYtZnJFY2s0NVVmV0luNlJwN1NGd0FoU2kzU3puaHQ0QkREWE4xblpQWjNFTnlEcDZQUWc2cGNEV3pVM1lUMG1BbGJ2WFBZNVhnVkhOSXF3b1pHNVkwbFQwcVpLRXJkc2RJaVFxUWVxZndhRFgtSXA5dlkyeUZZZl90R3lDN3hFNEFiUk43OXc?oc=5",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "What Buddha Williams’ departure means for Indiana football",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUJrMElpUzBtVDgzQ1NPVWM5UlZUZVF4b3RDOWw4X1dtM29EdzF4R3Fxc0sxRG4zUnl4eEUtdGQ0ZkgxZkh3TXJlNTk2OW5ZbGNYekROcFRoSmVJWndJNnJscFJzRkVmZmxWTEVWZXJRSWdlZmxkbUFtYklnTDdsa2NPdDlTMVp3LVFwVGlJa0pRTHNpWl9TUEF2S3NjYzF2Mlg0?oc=5",
+     "source": "The Crimson Quarry"
     }
    ],
+   "idle": "Season over. Back August 28 vs. Jacksonville State.",
    "name": "IU football"
   },
   {
-   "record": "14–0, 2–0 Big Ten, ranked No. 13",
+   "record": "14-0",
    "last": {
     "start": "2026-12-23T00:00Z",
     "home": true,
-    "opp": "FDU",
+    "opp": "Fairleigh Dickinson Knights",
     "us": 92,
     "them": 61
    },
    "next": {
     "start": "2027-01-02T19:00Z",
     "home": true,
-    "opp": "No. 15 USC",
-    "tv": "Peacock, NBCSN"
+    "opp": "USC Trojans",
+    "tv": "NBCSN",
+    "timeTBD": false
    },
    "news": [
     {
-     "title": "Game 15: IU basketball vs. USC preview",
-     "url": "https://www.insidethehall.com/2026/12/31/game-15-iu-basketball-vs-usc-preview/",
-     "source": "Inside the Hall"
+     "title": "Undefeated Indiana Men’s Basketball Returns Saturday: Hoosiers’ Next Game Promises to Thrill",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHV5UHZicDRKWVBZUTlhSW4tWXdPMnVpZmRKckhWLXU1cW9ZbFpMSE5DV2RPdFFCRnF5Wm51dVZMaTh1NUt5WENZaDk2RkJMUlBnZ2ZfLURUMHdnQ0FtS3RVYmxDZ2RGNlFOcl9LU1NRb2Njb0JqYlZKdDNkOEZSSHhDZUUxdnM1LXZ5aWtZdGdUSGxvV1l2UUpMOEpsMEs2UUswTzhFSF9wa3RBNVd0Zm1BM2ktQ0xmZlp5VmdZUkJhR2ZILXc?oc=5",
+     "source": "Hoosier Enquirer"
     },
     {
-     "title": "Full 2026-27 schedule and game notes",
-     "url": "https://iuhoosiers.com/sports/mens-basketball/schedule",
-     "source": "IU Athletics"
+     "title": "Indiana vs USC preview: Hoosiers face a strong offensive test against the Trojans",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZG1aRzBWUkxNYnpuMjhlNkZuUWk5QlVWQ1NrVmg5Njk2R0QxLXFFNHhtZXp1SjA1LVoyM0NCOFRJWmtETmF1OHYxQUlBRmpKWTh6U2FLR2FvSDBPbnRfdDhibGJLRXIyUnZaX3Jna0l6Njdoc3NteERpQUJvOXVMVUdFYVhMdG1rbk1BOUk4Z0JkV29NM2gwWmpkQmNrYUszUVJLalJ4UFVrMWMxNVJ3V1JKVzE?oc=5",
+     "source": "The Crimson Quarry"
+    },
+    {
+     "title": "Podcast Indiana Basketball Preview: No. 12 Indiana Vs. No. 15 USC",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFVKMjQ0Unl1UThleTFrRFJ0YV9wU19rQU9WdlVxRlJ1M0dwbjZVOHlvM09zRVdOLXlVb2xXRm03M0VVOW9kQk5PSk5KTXowMnpKYWNOMzZCQnNCTVNzWjExdGxZNjFzbGxuTGNZbDVLQWhfX3lVQXNqbGRfLTFmQUtqYUtROVRpT0ZFaTJqaXdHVC1pRktIMWpNd0dJaWNK?oc=5",
+     "source": "Hoosier Huddle"
     }
    ],
    "name": "IU basketball"
   },
   {
-   "record": "MLB lockout under way",
+   "record": "84-78",
    "last": null,
-   "next": null,
-   "idle": "First spring game: February 19 at the Dodgers, if the lockout ends in time.",
+   "next": {
+    "start": "2027-03-25T17:10Z",
+    "home": false,
+    "opp": "Detroit Tigers",
+    "tv": "MLB.TV",
+    "timeTBD": false
+   },
    "news": [
     {
-     "title": "White Sox quietly sign 6-foot-5, 215-pound right-hander amid MLB lockout",
-     "url": "https://sports.yahoo.com/mlb/articles/white-sox-quietly-sign-6-174932199.html",
-     "source": "Yahoo Sports"
+     "title": "In memoriam: The White Sox’s other losses in 2026",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPektxcXZLb3hTTWxfQnUtV0VWcUZ5ZVdpaEdSN0NEODA2Mkw4RUFpODFsakppWTBYSnFjYmZnLWs2U3loc3BTXzZ0RlBscVZzenZvcktEZHlDSkhESldia1U3a0swX2VkNHVNbmdzdkU5cXd2M3l3VTVkQWNPazJUTXZYRnQ?oc=5",
+     "source": "Sox Machine"
     },
     {
-     "title": "White Sox to add Nick Otte to coaching staff",
-     "url": "https://www.mlbtraderumors.com/chicago-white-sox",
-     "source": "MLB Trade Rumors"
+     "title": "2027 South Side Sox Prospect Vote: Round 30",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFBSZHgyNlNGQUJSQlFDN2VydG5EbjJyV2NfdHV4bWxJQS1DMnlXbXR2UzR0Z0FOOUtIZ19NMTJUR2JNU0c3NHNMYWpTalBERl8wY1B1NDN4LXo0Y2JvVlJRZnNEaWZRNFlvZDBnWHBCb2xjZ0I1dzdHN1FSRlplRG9UVjAxb1lDZkw0ZC14UFJhemctUUhpbXVVVHdMMTJTa0VBbDhiZVpsUQ?oc=5",
+     "source": "South Side Sox"
+    },
+    {
+     "title": "MLB Gameday: Tigers 3, White Sox 4 Final Score (09/15/1902)",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VVDVObHB1SXJOR2xCazVGSWsyd28wTXhQZy00MlN6dkhtNlhrVWlCYUU1UWtuQnpQNW5PSUpMYkVPNElFYkdKa3FHdkhUQUJnYVMteXNqVzk3Zm91ZWlFTlpIRmM0VGdLVWVSdmQ0WG4yQ3lqMU1EWG13?oc=5",
+     "source": "MLB.com"
     }
    ],
    "name": "Chicago White Sox"
@@ -186,32 +244,37 @@
  "national": [
   {
    "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-   "url": "https://www.2news.com/news/national/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains/article_512dc473-a1fe-5958-bbe3-7e3fe3fbbb6a.html",
-   "source": "AP"
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+   "source": "NPR"
   },
   {
-   "title": "Tornado strikes north of LA as storms, rain batter California",
-   "url": "https://www.yahoo.com/news/weather-news/articles/southern-california-braces-storm-potentially-124515720.html",
-   "source": "Yahoo News"
+   "title": "California Court Rejects Newsom Bid to Commute All Death Sentences",
+   "url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0?mod=rss_usnews",
+   "source": "WSJ"
   },
   {
-   "title": "Jan. 1 national and world news summary",
-   "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/",
-   "source": "AP via WHAV"
+   "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+   "source": "NPR"
   },
   {
-   "title": "New laws going into effect in California on Jan. 1",
-   "url": "https://www.yahoo.com/news/politics/articles/laws-going-effect-california-jan-135914934.html",
-   "source": "Yahoo News"
+   "title": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
+   "url": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c?mod=rss_usnews",
+   "source": "WSJ"
   },
   {
-   "title": "Friday morning news: January 1, 2027",
-   "url": "https://wng.org/podcasts/friday-morning-news-january-1-2027-1798747287",
-   "source": "WORLD Radio"
+   "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+   "source": "NPR"
+  },
+  {
+   "title": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
+   "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453?mod=rss_usnews",
+   "source": "WSJ"
   }
  ],
  "markets": {
-  "note": "Close on Thursday, December 31. Markets are closed today for New Year's Day.",
+  "note": "Close on Thursday, December 31.",
   "indexes": [
    {
     "name": "S&P 500",
@@ -231,74 +294,51 @@
   ],
   "news": [
    {
-    "title": "How major US stock indexes fared Thursday 12/31/2026",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
-    "source": "AP via Yahoo Finance"
+    "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+    "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+    "source": "WSJ"
    },
    {
-    "title": "Stocks end 2026 with a fourth straight loss as oil, copper and Treasury yields jump",
-    "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
-    "source": "TheStreet"
+    "title": "2026 was the year America’s biggest public companies were job destroyers",
+    "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=rss_socialeconomyfeed",
+    "source": "WSJ"
    },
    {
-    "title": "S&P 500 falls for a fourth month in a row",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-    "source": "Stock Titan"
+    "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+    "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+    "source": "WSJ"
    },
    {
-    "title": "Stock market news for Dec 31, 2026",
-    "url": "https://www.nasdaq.com/articles/stock-market-news-dec-31-2026",
-    "source": "Nasdaq"
+    "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXNYMlZrcndqUFJVLWdsM1RkNGJobWZkMVRBb182aDlGaTgyLTZ1SnNzT016OC1PQldCQTlzQkhIZGpGMHhPWWtCc1FJM1NmMzFTTzZZTDQ1a1JsNGg4dFlZcWpiSHVUQ3RYcGI2U3BqekNrejBTXzhiamQ1ZVV1ZGlYS0dTWGFuN2hDc2FfcnRyVlc1dTExZFpGM2xRTXFa?oc=5",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "How did the Nasdaq and stock market do in 2026?",
-    "url": "https://www.nacionale.com/en/articles/how-did-the-stock-market-do-in-2026-sp-500-dow-nasdaq-year-end-gains",
-    "source": "Nacionale"
+    "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
+    "source": "AgroLatam"
+   },
+   {
+    "title": "Stock Market Week Ahead: Putting Some Early Spin On 2027",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzFfdmkwXy1yWWl5VjhaSy1iWTE5SWk3cDRUUy1rUVRrRnJmaUptYjNFeEhOTmgtd2t5ZDFJa19BbS03Rjc1cXZtbm9tNVhDWW9QbUNacThhOGljUnZLTG50amlGUUszWllSaEgxM1JjZmZGZk81T2VyTUN2TUZrV0JDOVRHMHlhZXRDNVRWaW80Z21ZVTBncGMta3hvTm5FMXd4MDdHNUtONE9fM0RQTmRIZw?oc=5",
+    "source": "Investor's Business Daily"
    }
   ]
  },
  "lesson": {
-  "title": "The metal box that remade the world",
-  "ai": true,
+  "title": "Tulip mania",
+  "ai": false,
   "body": [
-   "In 1956, the slowest part of sending goods across an ocean often had nothing to do with the ocean. It was the dock.",
-   "Picture a cargo ship of the time. Its hold might contain sacks of coffee, bales of cotton, barrels, crates, cartons and loose machinery, every piece a different shape. Crews of longshoremen moved it all by hand, hook and net, off a truck, through a shed, over the rail and into a space where it had to be packed like a puzzle so it would not shift at sea. At the other end, another crew took the puzzle apart. This was called break-bulk shipping, and a ship could spend days tied up at the pier, earning nothing, while it happened.",
-   "The fix was a metal box. It sounds too dull to matter. It went on to change which cities grew rich, where your clothes are made and what a store can afford to put on its shelves.",
-   "## A trucker, not a sailor",
-   "The person most associated with the change, Malcom McLean, came from trucking. He was born in Maxton, North Carolina, in 1913 and built a small hauling business into one of the largest trucking firms in the country.",
-   "The story usually told is that in 1937 he drove a load of cotton to the New York area, then sat waiting while dockworkers unloaded trucks piece by piece. Why not, he wondered, just lift the whole trailer onto the ship? It is a neat origin story, and like many neat origin stories it may have been polished in the retelling. What is clear is that he came back to the problem in the 1950s with money and a plan.",
-   "Regulators would not let one company own both a trucking line and a shipping line. So in 1955 McLean gave up the trucking company he had spent two decades building and bought his way into shipping instead.",
-   "His first idea was to roll entire trailers aboard. That wasted too much room, because wheels and axles take up space and carry nothing. The better idea was to leave the wheels behind and ship only the box.",
-   "## The voyage of the Ideal X",
-   "On April 26, 1956, a converted wartime oil tanker named the Ideal X left Newark, New Jersey, for Houston. Fixed to a specially built deck were 58 metal containers, each about 35 feet long, which was a common truck length at the time. Below them the ship still carried oil. Five days later it arrived in Houston, where the boxes were set on trucks and driven away unopened.",
-   "It was not a glamorous ship, but the arithmetic was startling. Loading loose cargo by hand was calculated to cost about $5.83 a ton. Loading the Ideal X cost less than 16 cents a ton, a drop of roughly 97 percent.",
-   "That number deserves a caution. It covers only the loading, not the whole trip. Someone still had to pay for the containers, cranes, paved yards and rebuilt ships. But it showed that the most expensive, unpredictable step in moving goods could almost disappear.",
-   "## The boring part that made it work",
-   "McLean did not invent the idea of putting cargo in boxes. Railways and shippers had tried versions of it for generations. What was missing was a system, and a system requires agreement.",
-   "In the early years, companies used containers of different lengths with different fittings. A box built for one line's cranes might not fit another's ships. Through the 1960s, engineers, shipping lines, railroads and governments argued their way toward common international standards. The results covered dimensions, strength and, above all, the corners.",
-   "Look closely at a container and you will see a steel casting with oval holes at each corner. A device called a twistlock slides into the hole, turns and holds. Because those corners match, the same box can be gripped by a crane in Shanghai, stacked on a ship, locked onto a train in Los Angeles and set on a truck outside Chicago. Nobody along the way needs to know what is inside.",
-   "That is the real invention. The box is simple. The agreement about the box is what changed the world.",
-   "## Winners and losers",
-   "Containers needed something old ports did not have: space. Traditional docks were narrow piers in the middle of crowded cities. Container terminals needed acres of flat pavement, deep water and direct road and rail links.",
-   "So the trade moved. Around New York, shipping shifted from the piers of Manhattan and Brooklyn to open land in New Jersey. In London, the historic docks emptied out, and ports such as Felixstowe grew instead. Waterfront neighborhoods that had lived off the ships for a century lost their purpose within about a generation. Some of today's fashionable riverside apartments stand where cargo was once unloaded by hand.",
-   "The human cost was real. Dock work had been hard and dangerous, but it supported whole communities. Unions fought the change, and in some places negotiated payments and job guarantees in exchange for accepting it. Even so, the number of jobs on the docks fell steeply.",
-   "## Why it still matters",
-   "Once shipping became cheap and reliable, distance stopped being such a barrier. A company no longer had to build things near its customers. It could make parts in one country, assemble them in another and sell them in a third. Economists still debate how much of the growth in world trade to credit to the container and how much to falling tariffs and other changes. Few doubt that it was a large share.",
-   "The same efficiency created a new kind of fragility. Businesses learned to keep little stock on hand, trusting the next box to arrive on time. When one giant container ship, the Ever Given, wedged itself across the Suez Canal in March 2021, it blocked one of the world's busiest trade routes for six days, and the effects rippled through supply chains far from Egypt.",
-   "So the next time a freight train rolls past with its long row of colored boxes, look at the corners. Much of the modern economy is held together there, by a small piece of steel that everyone agreed to make the same way."
+   "Tulip mania (Dutch: tulpenmanie) was a period during the Dutch Golden Age when contract prices for some bulbs of the recently introduced and fashionable tulip reached extraordinarily high levels. The major acceleration started in 1634 and then dramatically collapsed in February 1637. It is generally considered to have been the first recorded speculative bubble or asset bubble in history.",
+   "In many ways, the tulip mania was more of a socio-economic phenomenon than a significant economic crisis. It had no critical influence on the prosperity of the Dutch Republic (now the Netherlands), which was one of the world's leading economic and financial powers in the 17th century, with the highest per capita income in the world from circa 1600 to 1720.",
+   "The term tulip mania is now often used metaphorically to refer to any large economic bubble when asset prices deviate from intrinsic values.",
+   "Forward markets appeared in the Dutch Republic during the 17th century. Among the most notable was one centred on the tulip market. At the peak of tulip mania in February 1637, certain tulip bulbs sold for more than 10 times the annual income of a skilled artisan. The Semper Augustus was the most expensive tulip during the mania, which at its peak sold for ƒ10,000 (in guilders; equivalent to approximately €135,000 in 2026). Research is difficult because of the limited economic data from the 1630s, much of which comes from biased and speculative sources. Some modern economists have proposed rational explanations rather than a speculative mania for the rise and fall in prices. For example, other flowers such as the hyacinth also had high initial prices at the time of their introduction, which then fell as the plants were propagated. The high prices may also have been driven by expectations of a parliamentary decree that contracts could be voided for a small cost, thus lowering the risk to buyers.",
+   "The 1637 event gained attention in 1841 with the publication of the book Extraordinary Popular Delusions and the Madness of Crowds, written by Scottish journalist Charles Mackay, who writes that at one point 5 hectares (12 acres) of land were offered for a Semper Augustus bulb. Mackay claims that many investors were ruined by the fall in prices and that Dutch commerce suffered a severe shock. Although Mackay's book is often referenced, his account is contested. Many modern scholars believe that the mania was not as destructive as he describes."
   ],
   "sources": [
    {
-    "title": "Wikipedia: Containerization",
-    "url": "https://en.wikipedia.org/wiki/Containerization"
-   },
-   {
-    "title": "Wikipedia: Malcom McLean",
-    "url": "https://en.wikipedia.org/wiki/Malcom_McLean"
-   },
-   {
-    "title": "The Geography of Transport Systems: Ideal-X",
-    "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/"
+    "title": "Wikipedia: Tulip mania",
+    "url": "https://en.wikipedia.org/wiki/Tulip_mania"
    }
   ]
  },
@@ -420,25 +460,36 @@
    "name": "NFL",
    "news": [
     {
-     "title": "NFL Week 17 clinching scenarios: Bears, Lions battle for NFC North title",
-     "url": "https://www.foxsports.com/stories/nfl/nfl-week-17-playoff-clinching-scenarios",
-     "source": "FOX Sports",
+     "title": "Bears put Sam Roush on injured reserve after he played through lacerated kidney vs. Packers",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMllRZUVGb1RsbHF3TTlxMktZMDdtaDdxQ0g2ZFktLW1sOTdjSmZiNWRhUWNYVXVZNHlDU0daTHIyeXJURXVwMVAxcEtJbmpUZjhiNlc1X3BUMnFleEtjdmZsYm5rbjExTFFuNXl2YWhCZnBwX09RNDI1Y2lhWHFUTXJ1QnhjOFNhVW12RmtGSl9vNjlYWXo1MGIxVFQycUtjendaYUg4OF9UTmk0YlM3cV8tYVFIWTBJSXV1SDRSUUV0dk1FYkVFQVFpLUo4MmpVSjZiMl93ZkN5WDdqek9TYlRJeW5QcUk?oc=5",
+     "source": "NBC Sports",
      "mine": "Bears"
     },
     {
-     "title": "Bengals claw back to beat Ravens in overtime, clinch AFC North title",
-     "url": "https://sports.yahoo.com/nfl/live/bengals-ravens-score-live-updates-highlights-stats-week-17-thursday-night-football-000803746.html",
-     "source": "Yahoo Sports"
+     "title": "Bears Must Find Snaps For Shemar Turner Before Sunday",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclVEM1FxbzM2R04wR2lManpOZ3VFaDJqazhscnBWVFFQTlR2UGxES01jU1Z5LW1GeFlNem9idkVuRWtOMTlrVXF1T3NpUFBjamdLejc1WTY4d1p0UEFiUkZBNVdEV3hIQ09OQVNzUjN4Mms3TXlSSHdRNEdzS3Z5eHVwSXhnMjRaSEc0?oc=5",
+     "source": "Yahoo Sports",
+     "mine": "Bears"
     },
     {
-     "title": "NFL playoff picture 2027: Week 17 scenarios, standings and bracket",
-     "url": "https://bleacherreport.com/articles/25550477-nfl-playoff-picture-2027-week-17-scenarios-standings-and-bracket-predictions",
-     "source": "Bleacher Report"
+     "title": "Cowboys WR George Pickens breaks silence, but remains mum on coach Brian Schottenheimer",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkg4aklYemtUN090TGVsZzNlUy1nYlRCMmJXTTVmdnc2eDNSaWRBUkpYV2lkUTdOZjJscmdyRTVfSi1fZmNOZXVObmVmLXVuaFJXaS0xNE1IQWxZTjdtMmt6cHJIell6MWs3cURNb19keEF6eWJ4VVJGYjV5S0hPQUVONWN1UXVjV01uY3FOcnRtWXlhTmxsSlpKY0M5eDV2T0ZTZ0hEZXBvTjU3b3h4NA?oc=5",
+     "source": "NFL.com"
     },
     {
-     "title": "2027 New Year's resolutions for every NFL team",
-     "url": "https://www.cbssports.com/nfl/news/2027-new-years-resolutions-nfl-team-super-bowl-49ers-cowboys/",
-     "source": "CBS Sports"
+     "title": "NFL 2026 Week 17 Start ‘Em Sit ‘Em: Kaelon Black and Khalil Shakir bring home the hardware",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSUdDZHVaSTdGZ3lFcTBqRGpXZ1djTDdsZ1VNM20xcHRPeEdORDJud2JYQWJ6NGctNWM5ZWpPdFcyNTRaeGRPR1d0ZlVhT0s4MXNkbmRSb3VRZ2ZUbF9LbXJkTWdWcjBuUHBZU0dRRjJuUjJZelRwTU5vSmdwRk0tUGxJeGJGTmpxOWE4MjFkUjJlbUYxWmZCVFhOX0xJempfalJEZS0xMkFkLWttX0lUdDhILUdHRVVTdUswX0dxNmJFcWJFOE1wZzVabkJINGZT?oc=5",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "LIONS DAILY: NFL players name Dan Campbell the coach they most want to play for",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczd6VEMzaW94MHJ3TGl1Y05OZ18tSkhwMkVQV1BTc1p5YnVWdzA2MGt2RW50Ynl0T0hEZFZUaDNvLUVNaDd5SmNVLW83LVJkZjZseXIxQUFmWEVRVkNNaF9tMXZzWDk2ZDhtSjIyVHNDMmVRdERuR2k3b2RhdzVndG9iRE83YVRCc1RIa1RKRU5XZ0ZIWXJIRHdHSTc3T2thdmFCZi0xdlkzTmNKdWlodWx3?oc=5",
+     "source": "Detroit Lions"
+    },
+    {
+     "title": "NFL community celebrates New Years Day on social media",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR3lSX3hzdXZxYzYyRDFuTFVEeTZnOUpYdTFGVGJmcWpqVG9iQ2k2dEt5WnkyazhFdDNYS01TMGRpcmk1WlhEaU9ydXZ6YnR6amNiX2VrMk4xUlhPUjRhY3l1UDR1TmdCbmduXzAyLTM3ZnJjaVpkRzBvUGR3Ml9vWllVbDc0czNEbG5TNA?oc=5",
+     "source": "NFL.com"
     }
    ]
   },
@@ -446,25 +497,36 @@
    "name": "NCAA football",
    "news": [
     {
-     "title": "Talkin' Bout the Hoosiers: looking back on the 2026 season",
-     "url": "https://www.on3.com/teams/indiana-hoosiers/news/talkin-bout-the-hoosiers-ep-97-indiana-football-podcast-after-2026-season-ends-at-byu/",
-     "source": "On3",
+     "title": "5 offensive players Indiana football can build around with 2027 roster",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDZ6aFRxQ0dCbU53Mk5qWEpiX0F5NmVCNEpLeWRJa2I4NURmMXhvUGp0aW0tMloySS1kTEJHbEd6dTNZcU43Yll6anNjMlY0cTdRa3FCOTdBMUU1dG1XRWZTb01iSHJ5dzl1UzIzUVFHaXlRUXVaZDctQ3V4NXRWUGIxUkNIWFFmN1FhSXB2WThDcGJ2S2EwQXhlZlk1UnVpNGxKRVVWbjVwQ3lhZ3BJSkVsTmNwLXpDaDVVLUUxb1VGX01zVEJiR25ZQ01xVEpaR2JqZ2UzVDl3cTFnQXNOZVZyQQ?oc=5",
+     "source": "IndyStar",
      "mine": "IU football"
     },
     {
-     "title": "Utah stifles Miami to win Fiesta Bowl and advance in College Football Playoff",
-     "url": "https://www.nbcdfw.com/news/sports/ncaaf/miami-utah-college-football-playoff-fiesta-bowl-score/4123325/",
-     "source": "NBC"
+     "title": "Indiana football RB Lee Beebe Jr. to return for 2027 season",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGU4cjdfLUtRLTlYV0ItTW40N2pSaV9mYmdkLWc1cV9MeDA5UU9NRVE3cXM0TVNCS2ZuVjkyMW0taEtWcGNaR1hhRGV2Tk01VVB5Zlg5WGhlVlpzWnFzMm5sTjhONkE1ZUwydzhJQ3FlejFtRVF4a2dwSkxHQVVpTWtNNXoxVndEMVVlb09xejBrSVdjcDNPSzA4NXRHR2ZUODdzZg?oc=5",
+     "source": "Indiana Daily Student",
+     "mine": "IU football"
     },
     {
-     "title": "College Football Playoff quarterfinals: games, schedule, TV",
-     "url": "https://fbschedules.com/college-football-playoff-2026-quarterfinal-games-schedule-tv-channels/",
-     "source": "FBSchedules"
+     "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0VxejZKeURuVWdwaGp2My15TmRFck94S04xWjRGRjFCa0p6TjJ5OHA2Rmgtdi1WNmhvX1VOcGdRWlZrRHRRN09mX0dqQ3RVcUlaYWNpWDlTTW41aVFQUDJjNC1talozdDdYOU15U2JtUUMtLU8zb1JBQmNmOTRVS0M0U1ZDeWdxd3RUeU5mejBtanNwOUdIVlNfYnBMUVFVUG5MRVZaS1BxdEJYcnFKNlE2anpJUGliU2hJ?oc=5",
+     "source": "CBS Sports"
     },
     {
-     "title": "Playoff picture after the Fiesta Bowl",
-     "url": "https://bleacherreport.com/articles/25550795-college-football-playoff-picture-2026-27-latest-bracket-after-fiesta-bowl-quarterfinal",
-     "source": "Bleacher Report"
+     "title": "College Football Playoff bracket, schedule, scores, rankings",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFpwNkVIRDVtLWtDNTlCNzFBNUVveTZhR05FcFlSSzQzdUMzVWpWZ3NpMmdEQjI4STlnLWFpbXhMYUtZTGdCZXJXRVUyZDlqQ3pNR2xMaUl5Sk93cG4tN0Z2UWZRem9EbmFWRHQ1dk5EaTZpWkF4QkQ4TFdlb29oMnB0Vk1vanVseERPWjctakNwRjZqUml0WHFLR1JnNmdTT3cxRHI5R3czOFV3UkRUUNIBtgFBVV95cUxQTmdvZDk4R2Q4ckNNdFRhYlkwUjJ4eWRRZlRQQUdtOC1HUHRLc29wRng0Y0dYYzhqLXFiOER3TEFSV0VoMTdpelI0YV82QldKQWtrdnJTd0NkVDJ2cks3LUFGLVZVR3dvSHJGb0sxTkNkTm1SWHBPNmQwN0lMQnFvQUYxZExZV1QtMDkydUczMFFfM3V4SU5VREhWMTFicGc3bDBNY200MW1VTmZLdnJMVk1KemlNdw?oc=5",
+     "source": "NCAA.com"
+    },
+    {
+     "title": "Bowl game schedule today: Previewing the College Football Playoff matchups on Jan. 1",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1hlcUdEaWh4OURJWHoxek9oR2JVMnpQMjhKdjExcjRFcm1jVkFCTV9RLUdWR1JfZ0NBdzVhSXNuZ2dpU0NlVFhSLWZZcU1zVWtnYm02QmhzM3dDeWtMNHlGWTR4UGt1bFItTlVYSXdFYXdKeldsak1NLTZVOG1rRjB1QkVMbU1hdjhvaUtWUjJSLXphZjU1VUtaZFVwNVgxdksxZDdpb2lXU2dMcklFdFZKX2hCT3M?oc=5",
+     "source": "USA Today"
+    },
+    {
+     "title": "Kirk Herbstreit Calls Out SEC Amid College Football Bowl Season",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlR5ZUR3TkwyX0FiSG45ekhTUDJaMVhNMC1KRmVyOHBKbnVaQ3VhZFdCOFh6TjhXZUpIbUV1ejYzeF9IeFRabU5TaHYwT2pQTl80eGIxZ1RhR2xtY1lmb3hEcjMtczh3bnFsd3dGcUJINDZfVDF2WmFsT2ZWa1J1ZkVtcGNwSjgtNm1Kdm1hUXpSaWIxOEhMQTVTM0hLaDdvbGRneF9sM3I0Q3hGTXFz?oc=5",
+     "source": "Sports Illustrated"
     }
    ]
   },
@@ -472,25 +534,36 @@
    "name": "NCAA basketball",
    "news": [
     {
-     "title": "Game 15: IU basketball vs. USC preview",
-     "url": "https://www.insidethehall.com/2026/12/31/game-15-iu-basketball-vs-usc-preview/",
+     "title": "Why is IU basketball off to its best start in 50 years? Here’s what the numbers tell us",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEVpeVJvdEt4X3ctOTljbHN4Mk1QVkpvRGdlNUx4SjVxc3l1V1FtWjM2LTlVVW5sTXkyd1l5OFBRX05yME00b3BHN0NQblAyRmJKNWR6QkYwZVdhdHJUQlYySFZNR09jTnFMTTZEc1NTU3pYQk01WXBLMlBaZGdaQjBkMUNMeHhYTmdrUWV5b1MtSUludzRTbFhxaUNvUWtlZUpwS2xhcjlSWE90V3liQ29UZzZYNy1SZ1E?oc=5",
+     "source": "The Daily Hoosier",
+     "mine": "IU basketball"
+    },
+    {
+     "title": "IU basketball mid-season review: Darren Harris",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM291SUl1LXNDUVEtX2Fic3VXZWpWRnlBS0IxeVhWU2lvQUFOTEl6NFhIN1Jmb1JVdjhxVGJpaUw2bFZHdVhVeDViSzQ3c1dyQ1luUEVpZFRmSkdhM1BsZFBROGxqZFBlemJtYTV2S21GOTc0UjRWUWRHWko5WkFuOU9DUk92YTFjRWxENjlIQUk?oc=5",
      "source": "Inside the Hall",
      "mine": "IU basketball"
     },
     {
-     "title": "New men's college basketball rankings: Duke falls to begin 2027",
-     "url": "https://sportsnaut.com/college-basketball/top-25-mens-college-basketball-rankings-december-31-2026",
-     "source": "Sportsnaut"
+     "title": "SAINT KATHERINE 2023-24 Men's College Basketball Stats",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVV4cmozVFVXMHZPeFdIeHNTSlktT3hzV1BmcTBFUWZ2Njc1VThOMmMyY1QtbVU0MjZjU21abVpFbUw0UWd3SUhQcVAzQlhseGkxOU5nNkg2dmxpYjdSeldMODkxSGNTZE9KSjk3YUVLdEkzSWQxenMtUlU1V1pHZGQ3dlBwUQ?oc=5",
+     "source": "ESPN"
     },
     {
-     "title": "AP Top 25 after Week 8",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/2026-college-basketball-top-25-172950099.html",
-     "source": "Yahoo Sports"
+     "title": "NCAA basketball: Murray State, Utah State headline New Year's Day college basketball schedule",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVFIeVVwaks5dnpRODZqa0h6UkJZV1dmLXFadkJlSW9qUHVveUVfYzA4WGxLcG5uSlAtdUg0ZFlKQUxNckVGM0RFd2psc05XemcwSTYwNllFVnR1THZDMElsQklPZkMtY1pPWUZ3TVhkZFZLUVNZMS12cUM3bllhTndDa0NhUkpwTWt0QWF6OUxEVDFVSDVydzl0ZGswaDluNHM5SEl2WkFrRERtSGF3cC16ZkRZUnVzdlNkOFpvWWRvSlZEWi1LUWFR?oc=5",
+     "source": "Busting Brackets"
     },
     {
-     "title": "Kentucky becomes first program with 1,000 weeks ranked in the AP Top 25",
-     "url": "https://www.news4jax.com/sports/2026/12/21/kentucky-becomes-the-first-program-with-1000-weeks-ranked-in-the-ap-top-25-mens-basketball-poll/",
-     "source": "AP"
+     "title": "Men’s College Basketball Roundup: Thursday’s Small-Conference Results",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQUtFSUlON0I3TkRZUVF6SnBfeFVvQWkyMmNWNUlCcjV5QVE1ZXZrQi1taHo3ODFFNEpRZDF5WnR4bFJuV0NmUTdpUzdsUUo3YTZnUW1pdXZ6a29UNGJwb3dPOTF2WjVkMDRxWHBEemVWR0NZeUtQUmVrSG5SVzFZZzhWam5HbjBpelRlUmRpekRLR0NBb3Eta0t6aHBtdUd1Skk2aVpBX3FnODJjWTBFeE9MXy04WWNQWURmck1MS0JzejJNMXE3Yy1LMGFHMmc?oc=5",
+     "source": "NewsBreak: Local News & Alerts"
+    },
+    {
+     "title": "Men's Basketball Game Notes At DePaul - Providence College Athletics",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RYjB3QnFoR3ppYVZJU1ItcjZjTGxYNFFDY2wyRmo3ck9OMXZMQVZfaHBHbUpnaWdKaE5OR0NOa045NmdfNjEtRE5wWHBuZGR1NWM3WDF1SzRROWxxVmt0blh0NkFKWEpOdGRfZS1tRFJiYTRWOE9pclBKSQ?oc=5",
+     "source": "Providence College Athletics"
     }
    ]
   },
@@ -498,25 +571,36 @@
    "name": "MLB",
    "news": [
     {
-     "title": "White Sox quietly sign right-hander amid MLB lockout",
-     "url": "https://sports.yahoo.com/mlb/articles/white-sox-quietly-sign-6-174932199.html",
-     "source": "Yahoo Sports",
+     "title": "In memoriam: The White Sox’s other losses in 2026",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPektxcXZLb3hTTWxfQnUtV0VWcUZ5ZVdpaEdSN0NEODA2Mkw4RUFpODFsakppWTBYSnFjYmZnLWs2U3loc3BTXzZ0RlBscVZzenZvcktEZHlDSkhESldia1U3a0swX2VkNHVNbmdzdkU5cXd2M3l3VTVkQWNPazJUTXZYRnQ?oc=5",
+     "source": "Sox Machine",
      "mine": "White Sox"
     },
     {
-     "title": "As MLB enters 2027 with a lockout, keep your eye on these dates",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-enters-2027-lockout-keep-153000150.html",
-     "source": "NY Daily News"
+     "title": "3 White Sox New Year's resolutions for the 2027 season",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYktNc3pWNHprMmJCeUNtQkZDWFlVNU1oRU1qNTV1OWloV3FlTThQYmtiYjExVjV6eFZCdDNPUVhVRVZjR1l2YWJHYWNsbW9xWFNJVHVPNUdNd004UGhjMEJxWjBTaHd2VVU2dGFDMjlvRHFBZ0RKRlNZdVgwR3YzMDBIOXZJSGdfc1hjMA?oc=5",
+     "source": "Southside Showdown",
+     "mine": "White Sox"
     },
     {
-     "title": "A legal deadline and $300M in potential bonuses loom",
-     "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom",
-     "source": "Front Office Sports"
+     "title": "MLB Gameday: Sea Dogs at Yard Goats, Probable Pitchers, Lineups, and more",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmU5djRaNU04cVJFSmFIaC1vZi1kMzdyNFMtTkNXYm8wRXFrNUdPZjVwWC00bnQ3UTNXVmFCbHlmWU9YNFdBYkstNWpPOTdJQnpuVUxqdi1pTFNzeEsyMFFrUVZuWGd2QS1wZmFpZW5iZ0ZVVFU0MllxZUlMUTVRNHZ3?oc=5",
+     "source": "MLB.com"
     },
     {
-     "title": "Hall of Fame releases 2027 ballot",
-     "url": "https://www.mlbtraderumors.com/2026/11/hall-of-fame-releases-2027-ballot.html",
-     "source": "MLB Trade Rumors"
+     "title": "MLB Gameday: Sounds at Bulls, Probable Pitchers, Lineups, and more",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fdHhVX19XOUk0NVJQS3hfaXZIbHlZZHVqN2JIU0lkZU9QLU93XzFuN2NIbzZWVi1jY3ROeXdrWWJtTGl2YkVKU3Uxcl9MV2tOLWViUGFQS0NHUDVQWEhxTHhTOFFwR0hiSzR1ZG5mMkJhZXhlR1hleQ?oc=5",
+     "source": "MLB.com"
+    },
+    {
+     "title": "MLB Gameday: Howlers at Nationals, Probable Pitchers, Lineups, and more",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSUR0akNZRUE5ams4Vko1Wm4zMXRBZTRQY0UxTXh6Ul9QSjFrWFZEaWZDbWhHd1gybUFEVkMxc21IQ3YwTGdHWVl2QkpuaHUzZWFvT19yT0RtRHFqVm4xMEdJSDE3NlR2blZXQUMwYld4M3JOcF82ZERycWxpa1k?oc=5",
+     "source": "MLB.com"
+    },
+    {
+     "title": "New Year, New SoxOn35th.com",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsT3RaNDNiUEUwamdnVzRlbE5fbVdZNnU3X2NKWktnWkF2ZWxJYzRyRldkNmM5MjlFUVRjazh2dnk2T3YwZHFzVDc3YUtKanoxR1phcnozUXhyTGNqTEhGdW5Zbw?oc=5",
+     "source": "Sox On 35th"
     }
    ]
   }
