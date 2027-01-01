@@ -1,22 +1,22 @@
 {
- "updated": "2027-01-01T13:26:04-06:00",
+ "updated": "2027-01-01T13:53:21-06:00",
  "stale": [
-  "weather"
+  "NASA photo"
  ],
  "weather": {
   "place": "Chicago 60614",
-  "now": 40.9,
+  "now": 40.7,
   "days": [
    {
     "date": "2027-01-01",
-    "hi": 41.1,
+    "hi": 40.9,
     "lo": 34.1,
     "kind": "cloudy",
     "text": "Cloudy",
     "wet": "No rain or snow expected",
     "amount": "",
-    "feels": "35° high, 27° low",
-    "wind": "Up to 12 mph from the N",
+    "feels": "35° high, 26° low",
+    "wind": "Up to 13 mph from the N",
     "gust": "Up to 23 mph",
     "humidity": "About 79%",
     "sun": "7:18 AM, 4:30 PM",
@@ -28,12 +28,12 @@
      },
      {
       "label": "Evening",
-      "temp": 38.1,
+      "temp": 37.6,
       "rain": 0
      },
      {
       "label": "Overnight",
-      "temp": 35.0,
+      "temp": 34.9,
       "rain": 0
      }
     ]
@@ -110,7 +110,8 @@
      }
     ]
    }
-  ]
+  ],
+  "alerts": []
  },
  "teams": [
   {
@@ -131,19 +132,22 @@
    },
    "news": [
     {
-     "title": "Bears to put Sam Roush on IR after TE played through lacerated kidney in win vs. Packers",
-     "url": "https://www.nytimes.com/athletic/7902509/2027/01/01/chicago-bears-sam-roush-lacerated-kidney/",
-     "source": "The New York Times"
-    },
-    {
      "title": "Bears rookie TE Sam Roush out rest of regular season with lacerated kidney",
      "url": "https://www.espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season",
-     "source": "ESPN"
+     "source": "ESPN",
+     "date": "2027-01-01T13:21-06:00"
+    },
+    {
+     "title": "Chicago Bears rookie TE Sam Roush heads to injured reserve with a lacerated kidney",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkw3N3pyS0lxTmtEYXpQNGdCbW9TX0dacFprd0x0bXZyZlhoMGhvd0thaGE4Skw3b1hsbkx6WEczMEY3ZmFMcVlVZ01hYmdVaWtSRmduekVSam94RHg5dDRIOUNELTlPak90bHl0OHBNOC1HcHZxdlRKQmc2cTdOZERwS3c1RWJDT2VV?oc=5",
+     "source": "Chicago Tribune",
+     "date": "2027-01-01T12:03-06:00"
     },
     {
      "title": "Chicago Bears lose another tight end to injured reserve",
-     "url": "https://www.msn.com/en-us/news/other/chicago-bears-lose-another-tight-end-to-injured-reserve/ar-AA2kK0oO",
-     "source": "Bears Wire on MSN"
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUdWUGkxWHg4TkJEZ0VBUkVEa0twUE9LNXhHM0c0QUEzLW05YlBmZDhuQWJrd0xLLUV3aS1TajhuUlMtWVVHV3pRY2V6aGZpMnZON0lTNnpfei1uQjMzVHh6X1EyMmpleHpGOENGUkNxZkJpRjFBU0E1TENmbkprVjdOOXhYN1dyX3M5bWln?oc=5",
+     "source": "Yahoo Sports",
+     "date": "2027-01-01T11:04-06:00"
     }
    ],
    "name": "Chicago Bears"
@@ -162,17 +166,20 @@
     {
      "title": "Some thoughts on where IU football could turn after loss of DE coach",
      "url": "https://www.thedailyhoosier.com/some-thoughts-on-where-iu-football-could-turn-after-loss-of-de-coach/",
-     "source": "The Daily Hoosier"
+     "source": "The Daily Hoosier",
+     "date": "2026-12-31T20:20-06:00"
     },
     {
-     "title": "The best college football quotes of the 2026 season",
-     "url": "https://www.espn.com/college-football/story/_/id/50857803/best-quotes-college-football-2026",
-     "source": "ESPN"
+     "title": "4 Indiana Football Freshmen Who Could Contribute in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzRoS056VC1nRE5jTThQUFdiZVYtZnJFY2s0NVVmV0luNlJwN1NGd0FoU2kzU3puaHQ0QkREWE4xblpQWjNFTnlEcDZQUWc2cGNEV3pVM1lUMG1BbGJ2WFBZNVhnVkhOSXF3b1pHNVkwbFQwcVpLRXJkc2RJaVFxUWVxZndhRFgtSXA5dlkyeUZZZl90R3lDN3hFNEFiUk43OXc?oc=5",
+     "source": "Sports Illustrated",
+     "date": "2026-12-31T11:00-06:00"
     },
     {
-     "title": "Five of Indiana Football's Most Impressive Statistics From 2026",
-     "url": "https://sports.yahoo.com/college-football/articles/five-indiana-footballs-most-impressive-212755751.html",
-     "source": "Yahoo Sports"
+     "title": "Veteran running back reportedly returning to Indiana football for sixth year",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVnBNZGoyZmVOMG5yV215eFVMTE1GS1RGX1pYQmNqeWg4WU12ZGQzbTMyNUFZTHZiY252TWRHUXM3cjVvTUxSZ3VCS2xyNkpJT3FNM0E5MVJyVUxOVFZNb0k5cEk1cmk0dS1mNF9qNno0ekczYkhZMFV5WHltdW9OcWNYWkRIZHUxMDNjYlVJYXh4RF9BM0Z2WDFWTWhZVk80alpCalBZVzZpdUk1clBkdVQ5U01qZVdyMG0td3c3S2JOdDM1bTI1Wmgzb0o0VjN4NzhGUWpfb1V1Zw?oc=5",
+     "source": "IndyStar",
+     "date": "2026-12-31T16:38-06:00"
     }
    ],
    "idle": "Season over. Back August 28 vs. Jacksonville State.",
@@ -198,17 +205,20 @@
     {
      "title": "IU basketball mid-season review: Darren Harris",
      "url": "https://www.insidethehall.com/2027/01/01/iu-basketball-mid-season-review-darren-harris/",
-     "source": "Inside the Hall"
+     "source": "Inside the Hall",
+     "date": "2027-01-01T08:17-06:00"
     },
     {
      "title": "Why is IU basketball off to its best start in 50 years? Here’s what the numbers tell us",
      "url": "https://www.thedailyhoosier.com/why-is-iu-basketball-off-to-its-best-start-in-50-years-heres-what-the-numbers-tell-us/",
-     "source": "The Daily Hoosier"
+     "source": "The Daily Hoosier",
+     "date": "2027-01-01T09:42-06:00"
     },
     {
-     "title": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
-     "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
-     "source": "ESPN"
+     "title": "Podcast Indiana Basketball Preview: No. 12 Indiana Vs. No. 15 USC",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFVKMjQ0Unl1UThleTFrRFJ0YV9wU19rQU9WdlVxRlJ1M0dwbjZVOHlvM09zRVdOLXlVb2xXRm03M0VVOW9kQk5PSk5KTXowMnpKYWNOMzZCQnNCTVNzWjExdGxZNjFzbGxuTGNZbDVLQWhfX3lVQXNqbGRfLTFmQUtqYUtROVRpT0ZFaTJqaXdHVC1pRktIMWpNd0dJaWNK?oc=5",
+     "source": "Hoosier Huddle",
+     "date": "2026-12-31T11:14-06:00"
     }
    ],
    "name": "IU basketball"
@@ -226,18 +236,21 @@
    "news": [
     {
      "title": "In memoriam: The White Sox’s other losses in 2026",
-     "url": "https://soxmachine.com/2027/01/in-memoriam-the-white-soxs-other-losses-in-2026/",
-     "source": "Sox Machine"
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPektxcXZLb3hTTWxfQnUtV0VWcUZ5ZVdpaEdSN0NEODA2Mkw4RUFpODFsakppWTBYSnFjYmZnLWs2U3loc3BTXzZ0RlBscVZzenZvcktEZHlDSkhESldia1U3a0swX2VkNHVNbmdzdkU5cXd2M3l3VTVkQWNPazJUTXZYRnQ?oc=5",
+     "source": "Sox Machine",
+     "date": "2027-01-01T07:17-06:00"
     },
     {
-     "title": "3 New Year's Resolutions the Chicago Cubs Should Make for 2027",
-     "url": "https://sports.yahoo.com/mlb/articles/3-years-resolutions-chicago-cubs-140004993.html",
-     "source": "Yahoo Sports"
+     "title": "In Memoriam: The White Sox We Lost in 2026",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFVQaHQzWHh0djJzaW5lemdyUkdpYnV6c3RUV2NDVUlWNS1yM3lzMUJ3d1lPRVRDbDBHaHI5V20wRjRqY2dLZWJFNlJUcFRBV2JxQkN1VjV0RkZPMFZCWExwZ29ta0U1Mzh6SGxhODJMaDRVMHFNWk9WQmMySWpyU19CRlV0RXBJUXhDMWdoVEp1UFpSVGE3aHR5bXhxV0E2OEVCdGhR?oc=5",
+     "source": "South Side Sox",
+     "date": "2026-12-31T10:42-06:00"
     },
     {
-     "title": "Former Diamondbacks pitcher signs with Korea's NC Dinos",
-     "url": "https://www.msn.com/en-us/sports/baseball/former-diamondbacks-pitcher-signs-with-korea-s-nc-dinos/ar-AA2kL6Uk",
-     "source": "Sports Illustrated on MSN"
+     "title": "3 White Sox New Year's resolutions for the 2027 season",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYktNc3pWNHprMmJCeUNtQkZDWFlVNU1oRU1qNTV1OWloV3FlTThQYmtiYjExVjV6eFZCdDNPUVhVRVZjR1l2YWJHYWNsbW9xWFNJVHVPNUdNd004UGhjMEJxWjBTaHd2VVU2dGFDMjlvRHFBZ0RKRlNZdVgwR3YzMDBIOXZJSGdfc1hjMA?oc=5",
+     "source": "Southside Showdown",
+     "date": "2027-01-01T08:00-06:00"
     }
    ],
    "name": "Chicago White Sox"
@@ -247,32 +260,38 @@
   {
    "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
    "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-   "source": "NPR"
+   "source": "NPR",
+   "date": "2027-01-01T11:24-06:00"
   },
   {
    "title": "California Court Rejects Newsom Bid to Commute All Death Sentences",
    "url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0?mod=rss_usnews",
-   "source": "WSJ"
+   "source": "WSJ",
+   "date": "2027-01-01T13:01-06:00"
   },
   {
    "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
    "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-   "source": "NPR"
+   "source": "NPR",
+   "date": "2027-01-01T08:44-06:00"
   },
   {
    "title": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
    "url": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c?mod=rss_usnews",
-   "source": "WSJ"
+   "source": "WSJ",
+   "date": "2026-12-31T20:00-06:00"
   },
   {
    "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
    "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-   "source": "NPR"
+   "source": "NPR",
+   "date": "2027-01-01T03:17-06:00"
   },
   {
    "title": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
    "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453?mod=rss_usnews",
-   "source": "WSJ"
+   "source": "WSJ",
+   "date": "2026-12-31T17:00-06:00"
   }
  ],
  "markets": {
@@ -298,17 +317,38 @@
    {
     "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
     "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
-    "source": "WSJ"
+    "source": "WSJ",
+    "date": "2027-01-01T04:30-06:00"
    },
    {
     "title": "2026 was the year America’s biggest public companies were job destroyers",
     "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=rss_socialeconomyfeed",
-    "source": "WSJ"
+    "source": "WSJ",
+    "date": "2026-12-31T20:00-06:00"
    },
    {
     "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
     "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
-    "source": "WSJ"
+    "source": "WSJ",
+    "date": "2026-12-31T16:14-06:00"
+   },
+   {
+    "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXNYMlZrcndqUFJVLWdsM1RkNGJobWZkMVRBb182aDlGaTgyLTZ1SnNzT016OC1PQldCQTlzQkhIZGpGMHhPWWtCc1FJM1NmMzFTTzZZTDQ1a1JsNGg4dFlZcWpiSHVUQ3RYcGI2U3BqekNrejBTXzhiamQ1ZVV1ZGlYS0dTWGFuN2hDc2FfcnRyVlc1dTExZFpGM2xRTXFa?oc=5",
+    "source": "Yahoo Finance",
+    "date": "2027-01-01T07:40-06:00"
+   },
+   {
+    "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
+    "source": "AgroLatam",
+    "date": "2027-01-01T10:45-06:00"
+   },
+   {
+    "title": "Stock Market Week Ahead: Putting Some Early Spin On 2027",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzFfdmkwXy1yWWl5VjhaSy1iWTE5SWk3cDRUUy1rUVRrRnJmaUptYjNFeEhOTmgtd2t5ZDFJa19BbS03Rjc1cXZtbm9tNVhDWW9QbUNacThhOGljUnZLTG50amlGUUszWllSaEgxM1JjZmZGZk81T2VyTUN2TUZrV0JDOVRHMHlhZXRDNVRWaW80Z21ZVTBncGMta3hvTm5FMXd4MDdHNUtONE9fM0RQTmRIZw?oc=5",
+    "source": "Investor's Business Daily",
+    "date": "2027-01-01T12:12-06:00"
    }
   ]
  },
@@ -330,6 +370,46 @@
   ]
  },
  "dates": [
+  {
+   "date": "2027-01-02",
+   "team": "IU basketball",
+   "what": "IU basketball vs. USC Trojans",
+   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/84",
+   "game": true,
+   "live": true,
+   "start": "2027-01-02T19:00Z",
+   "tv": "NBCSN"
+  },
+  {
+   "date": "2027-01-03",
+   "team": "Bears",
+   "what": "Bears vs. Detroit Lions",
+   "url": "https://www.espn.com/nfl/team/schedule/_/name/chi",
+   "game": true,
+   "live": true,
+   "start": "2027-01-03T21:25Z",
+   "tv": "Fox"
+  },
+  {
+   "date": "2027-01-06",
+   "team": "IU basketball",
+   "what": "IU basketball at Oregon Ducks",
+   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/84",
+   "game": true,
+   "live": true,
+   "start": "2027-01-07T03:30Z",
+   "tv": "BTN"
+  },
+  {
+   "date": "2027-01-10",
+   "team": "Bears",
+   "what": "Bears at Minnesota Vikings",
+   "url": "https://www.espn.com/nfl/team/schedule/_/name/chi",
+   "game": true,
+   "live": true,
+   "start": "",
+   "tv": ""
+  },
   {
    "date": "2027-01-14",
    "end": "2027-01-15",
@@ -456,33 +536,39 @@
      "title": "Lions coach Dan Campbell says Jahmyr Gibbs is 'good to go' for NFC North showdown vs. Bears",
      "url": "https://www.cbssports.com/nfl/news/lions-coach-dan-campbell-jahmyr-gibbs-good-to-go-nfc-north-bears/",
      "source": "CBS Sports",
+     "date": "2027-01-01T13:13-06:00",
      "mine": "Bears"
     },
     {
-     "title": "Bears to put Sam Roush on IR after TE played through lacerated kidney in win vs. Packers",
-     "url": "https://www.nytimes.com/athletic/7902509/2027/01/01/chicago-bears-sam-roush-lacerated-kidney/",
-     "source": "The New York Times",
+     "title": "Bears rookie TE Sam Roush out rest of regular season with lacerated kidney",
+     "url": "https://www.espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season",
+     "source": "ESPN",
+     "date": "2027-01-01T13:21-06:00",
      "mine": "Bears"
+    },
+    {
+     "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+     "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+     "source": "ESPN",
+     "date": "2027-01-01T13:47-06:00"
     },
     {
      "title": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
      "url": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
-     "source": "ESPN"
+     "source": "ESPN",
+     "date": "2027-01-01T13:13-06:00"
     },
     {
-     "title": "Rose Bowl postponement sets up the NFL vs. NCAA showdown the CFP didn’t want",
-     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-postponement-sets-nfl-191403509.html",
-     "source": "Yahoo Sports"
+     "title": "Cowboys WR George Pickens breaks silence, but remains mum on coach Brian Schottenheimer",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkg4aklYemtUN090TGVsZzNlUy1nYlRCMmJXTTVmdnc2eDNSaWRBUkpYV2lkUTdOZjJscmdyRTVfSi1fZmNOZXVObmVmLXVuaFJXaS0xNE1IQWxZTjdtMmt6cHJIell6MWs3cURNb19keEF6eWJ4VVJGYjV5S0hPQUVONWN1UXVjV01uY3FOcnRtWXlhTmxsSlpKY0M5eDV2T0ZTZ0hEZXBvTjU3b3h4NA?oc=5",
+     "source": "NFL.com",
+     "date": "2027-01-01T10:31-06:00"
     },
     {
      "title": "Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussion protocol",
      "url": "https://www.cbssports.com/nfl/news/will-cowboys-ceedee-lamb-play-vs-giants-status-update/",
-     "source": "CBS Sports"
-    },
-    {
-     "title": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
-     "url": "https://www.espn.com/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints",
-     "source": "ESPN"
+     "source": "CBS Sports",
+     "date": "2027-01-01T12:07-06:00"
     }
    ]
   },
@@ -490,36 +576,42 @@
    "name": "NCAA football",
    "news": [
     {
-     "title": "Five of Indiana Football's Most Impressive Statistics From 2026",
-     "url": "https://sports.yahoo.com/college-football/articles/five-indiana-footballs-most-impressive-212755751.html",
-     "source": "Yahoo Sports",
+     "title": "4 Indiana Football Freshmen Who Could Contribute in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzRoS056VC1nRE5jTThQUFdiZVYtZnJFY2s0NVVmV0luNlJwN1NGd0FoU2kzU3puaHQ0QkREWE4xblpQWjNFTnlEcDZQUWc2cGNEV3pVM1lUMG1BbGJ2WFBZNVhnVkhOSXF3b1pHNVkwbFQwcVpLRXJkc2RJaVFxUWVxZndhRFgtSXA5dlkyeUZZZl90R3lDN3hFNEFiUk43OXc?oc=5",
+     "source": "Sports Illustrated",
+     "date": "2026-12-31T11:00-06:00",
      "mine": "IU football"
     },
     {
      "title": "Some thoughts on where IU football could turn after loss of DE coach",
      "url": "https://www.thedailyhoosier.com/some-thoughts-on-where-iu-football-could-turn-after-loss-of-de-coach/",
      "source": "The Daily Hoosier",
+     "date": "2026-12-31T20:20-06:00",
      "mine": "IU football"
     },
     {
-     "title": "Sources: Hall of Fame coach Patterson retiring as USC defensive coordinator",
-     "url": "https://www.espn.com/college-football/story/_/id/50939413/sources-garry-patterson-retiring-usc-defensive-coordinator",
-     "source": "ESPN"
+     "title": "CFP quarterfinals live: Highlights, top players and analysis",
+     "url": "https://www.espn.com/college-football/story/_/id/50911590/cfp-quarterfinals-live",
+     "source": "ESPN",
+     "date": "2027-01-01T13:30-06:00"
     },
     {
-     "title": "Persistent, intense storm plaguing region forces Rose Bowl to move to Saturday",
-     "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
-     "source": "ESPN"
+     "title": "Sources: Hall of Fame coach Patterson retiring as USC defensive coordinator",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYU9fRGxGQjhKSDU2V3VsVk91dTNRREtsVW9DU2J3ckJLX0tZcVM2WHFIVjZhOTlRdGk0MEhiWWtGaGFORmh0UzN5cm13Sm9nMUlKdFJ0TzVUdmJ4dzdZcFFGUVZtWmVfZjdoWUp4Ni1WT0hXS0EyV24tSEJDU2FlY2pvRjUzUnF6WDdKdThjVkhDa2FobGw5TnFwT1E5Ull5dEFsRGg0WVh6RHlGUUlKS1V6cDhrT3c?oc=5",
+     "source": "ESPN",
+     "date": "2027-01-01T12:55-06:00"
     },
     {
      "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-     "source": "CBS Sports"
+     "source": "CBS Sports",
+     "date": "2027-01-01T13:48-06:00"
     },
     {
-     "title": "The best college football quotes of the 2026 season",
-     "url": "https://www.espn.com/college-football/story/_/id/50857803/best-quotes-college-football-2026",
-     "source": "ESPN"
+     "title": "Sources: Persistent storm plaguing region forces Rose Bowl to move to Saturday",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmtUZ0pWd1VJSHM0Y3ZFZFI4NVBoV3pWUkkyRFZfN2Y0dE9nQ1dnV05sSUk4b3pmWlk0aFRqT01oY2ZUQWxaWDJGTDBlVjRhdXlzOUdkZ0N3TEZUUDBJSW1iUXFUTldfZkZhRmlrTlNXVW84ZF8xQzhCQVhCcUNNdHNLSnFhMlR1a3EzSDkxSnFTSDAybU92RERZdUV1aVpmN0hfVHdQQ2k?oc=5",
+     "source": "ESPN",
+     "date": "2027-01-01T12:53-06:00"
     }
    ]
   },
@@ -530,33 +622,39 @@
      "title": "IU basketball mid-season review: Darren Harris",
      "url": "https://www.insidethehall.com/2027/01/01/iu-basketball-mid-season-review-darren-harris/",
      "source": "Inside the Hall",
+     "date": "2027-01-01T08:17-06:00",
      "mine": "IU basketball"
     },
     {
      "title": "Why is IU basketball off to its best start in 50 years? Here’s what the numbers tell us",
      "url": "https://www.thedailyhoosier.com/why-is-iu-basketball-off-to-its-best-start-in-50-years-heres-what-the-numbers-tell-us/",
      "source": "The Daily Hoosier",
+     "date": "2027-01-01T09:42-06:00",
      "mine": "IU basketball"
     },
     {
      "title": "2027 NCAA Tournament Bracketology: LSU rises to a No. 1 seed, North Carolina out of 76-team field projection",
      "url": "https://www.cbssports.com/college-basketball/news/2027-ncaa-tournament-bracketology-lsu-no-1-north-carolina-76-team-field-projection/",
-     "source": "CBS Sports"
+     "source": "CBS Sports",
+     "date": "2027-01-01T12:51-06:00"
+    },
+    {
+     "title": "New Year’s Resolutions for Seven Men’s College Basketball Programs in Need of Change",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWtIcTQySWZVS2V2RVB5QXhvLXA2aGhpVk5iVWI0R0RXV3FFOGs1bFktYzhzTUR2d2o4Um5YNW9RWkhwdXZ4WXpNXzZmamZUTXZpbGJRLTJEM2tzMmRGczNIX2FLMWZZZFlOb29PWU5SLVJlajVrN1d2dG96SDJjYWk2bW9vd01GVFNpbVNid3BJS21NT2U0SkVZenQwanNfd2w0?oc=5",
+     "source": "Sports Illustrated",
+     "date": "2026-12-31T06:00-06:00"
     },
     {
      "title": "College basketball rankings: UConn off to fast start in Big East despite injuries to key players",
      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-uconn-top-25-and-1/",
-     "source": "CBS Sports"
+     "source": "CBS Sports",
+     "date": "2027-01-01T12:31-06:00"
     },
     {
-     "title": "Gonzaga, Auburn among 10 college basketball teams that must prove they are as good as the metrics suggest",
-     "url": "https://www.cbssports.com/college-basketball/news/net-wab-prove-computer-metrics-gonzaga-auburn-missouri-nc-state-2026-27/",
-     "source": "CBS Sports"
-    },
-    {
-     "title": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
-     "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
-     "source": "ESPN"
+     "title": "WashU basketball coach Lisa Stone suffers life-threatening injuries after being hit by car - The Athletic",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeDc5OGxMdDAyZDE1bWpoUEkyb1JQUjlDZlVFQmFVNW12dXJkMWREajBnQ1Bwa1dKdnBDNGZtOEgxSXdkNE9YSU1SWUNPZDlFejgxcWl5TWk3X09SNUVHMk1NU0dEZzI0Smt1V0UxZnFGWk5DaENLblM4OUVIbFI5QWVtRXV3c2p1dFdkb0pyWm8yQlI4S3FweDhEUlJTSlZvb1RkR1FjbGlyeXoxM1I5LUtsX09mVUxGNXY0NW9ISmVZclpRUEdfWGZFQlZQQQ?oc=5",
+     "source": "The New York Times",
+     "date": "2026-12-31T19:44-06:00"
     }
    ]
   },
@@ -565,34 +663,41 @@
    "news": [
     {
      "title": "In memoriam: The White Sox’s other losses in 2026",
-     "url": "https://soxmachine.com/2027/01/in-memoriam-the-white-soxs-other-losses-in-2026/",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPektxcXZLb3hTTWxfQnUtV0VWcUZ5ZVdpaEdSN0NEODA2Mkw4RUFpODFsakppWTBYSnFjYmZnLWs2U3loc3BTXzZ0RlBscVZzenZvcktEZHlDSkhESldia1U3a0swX2VkNHVNbmdzdkU5cXd2M3l3VTVkQWNPazJUTXZYRnQ?oc=5",
      "source": "Sox Machine",
+     "date": "2027-01-01T07:17-06:00",
+     "mine": "White Sox"
+    },
+    {
+     "title": "In Memoriam: The White Sox We Lost in 2026",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFVQaHQzWHh0djJzaW5lemdyUkdpYnV6c3RUV2NDVUlWNS1yM3lzMUJ3d1lPRVRDbDBHaHI5V20wRjRqY2dLZWJFNlJUcFRBV2JxQkN1VjV0RkZPMFZCWExwZ29ta0U1Mzh6SGxhODJMaDRVMHFNWk9WQmMySWpyU19CRlV0RXBJUXhDMWdoVEp1UFpSVGE3aHR5bXhxV0E2OEVCdGhR?oc=5",
+     "source": "South Side Sox",
+     "date": "2026-12-31T10:42-06:00",
      "mine": "White Sox"
     },
     {
      "title": "Our favorite baseball games of 2026: MLB playoffs, WBC, more",
      "url": "https://www.espn.com/mlb/story/_/id/50910813/favorite-baseball-games-playoffs-wbc",
-     "source": "ESPN"
-    },
-    {
-     "title": "Which Texas Rangers Prospect Will Be the First to Reach MLB in 2027?",
-     "url": "https://www.si.com/mlb/rangers/onsi/which-texas-rangers-prospect-will-be-first-to-reach-mlb-2027",
-     "source": "Sports Illustrated"
+     "source": "ESPN",
+     "date": "2026-12-30T09:48-06:00"
     },
     {
      "title": "CPBL’s Uni-President Lions Sign Carl Edwards Jr.",
-     "url": "https://www.mlbtraderumors.com/2027/01/cpbls-uni-president-lions-sign-carl-edwards-jr.html",
-     "source": "MLB Trade Rumors"
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQlpVRmFoNndUSmh2NmRYQTctS1djMV9EVy1uZHhfTlJkOGU3cUQxSW9Yb0paZHdGOWFHbEVnMTM4R2xIaE1kMVFwVHZfYm5YOTNNVnp2aUlPbExhbHBMNWhvWGhMYjljZldZaG96Qm8yV0phTnBweEVRRXJ2ckt5ekk3ZnVHdlIzWXhNakZpbzR3SXUy?oc=5",
+     "source": "MLB Trade Rumors",
+     "date": "2027-01-01T12:01-06:00"
     },
     {
-     "title": "Which Red Sox Prospect Will Be the First to Reach MLB in 2027?",
-     "url": "https://www.si.com/mlb/red-sox/onsi/which-red-sox-prospect-will-be-the-first-to-reach-mlb-in-2027-ben3",
-     "source": "Sports Illustrated"
+     "title": "Poll: Do You Like The Use Of Walk-Up Music For MLB Hitters?",
+     "url": "https://www.mlbtraderumors.com/2027/01/poll-do-you-like-the-use-of-walk-up-music-for-mlb-hitters.html",
+     "source": "MLB Trade Rumors",
+     "date": "2027-01-01T13:31-06:00"
     },
     {
-     "title": "Ranking nine players who would have been free agents this offseason: Jesús Luzardo, Garrett Crochet and more",
-     "url": "https://www.cbssports.com/mlb/news/mlb-free-agency-extensions-luzardo-crochet-kirk/",
-     "source": "CBS Sports"
+     "title": "Poll: Did You Attend An MLB Game In 2026?",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjhEbjdTNHhnNmhKT2Nwc1oweTlwV3M4M1VneTFtQktORXVxSGVwOXNjS212UENraXVyZWVISVNuT1dEcE9GclN2MHA5bExJOG1FMkZ0aC00VHZEaTlPWEFTeGE1YWZBUTc0dWsxX3BNc3hMVmdTQlpneEY0V1BiMENVXzVZQU9lR2Zn?oc=5",
+     "source": "MLB Trade Rumors",
+     "date": "2026-12-31T16:01-06:00"
     }
    ]
   }
@@ -732,10 +837,60 @@
  ],
  "posts": {},
  "problems": [
-  "FAILED weather: HTTPError HTTP Error 429: Too Many Requests",
-  "Google News: HTTPError HTTP Error 503: Service Unavailable",
-  "Google News: HTTPError HTTP Error 503: Service Unavailable",
-  "Partial NCAA basketball: ValueError ESPN list was empty",
-  "Partial news https://news.google.com/rss/search?q=stock+market+OR+%22Federal+Reserve%22+when:1d&hl=en-US&gl=US&ceid=US:en: HTTPError HTTP Error 503: Service Unavailable"
- ]
+  "Partial Chicago: ValueError feed had no usable headlines",
+  "NASA data service: HTTPError HTTP Error 503: Service Unavailable",
+  "FAILED NASA photo: TypeError 'NoneType' object is not subscriptable",
+  "Partial NCAA basketball: ValueError ESPN list was empty"
+ ],
+ "chicago": [
+  {
+   "title": "Big Blue Swim School Opening in Chicago’s Lincoln Park Neighborhood",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGxpbVVtYkszRHJ5cnNpRE16ZTdseDNnb3duZ3U1Z3RVZnhfd1d1VzZ6Z2ZtcnJVVjVkSGZsN1VsT3NyY0Fpd1RHU0JJVFBub2pkbVlkZmNRV0Q5dmk5Z21ncmVEaFNpTENnTHkxLU1oeUQ2cE1MM3lRTjl2X2JYbWwxN1RRTFZVYzY5X29lZkZxRGRDTWxyMHlMMVFLaUxjM1QybWRVRTBmWW1HSm11TVJkQdIBuAFBVV95cUxNLWt6R2hjQkZpV0lPV1J1U1A1Q214NkV1M1dVMUpYVUd1RUxuQnBHZm1odUVEMVZ2UUNJTFVjT294QzFlc1AwZ0s3Ul9wczhWSklLZmJUdUo0NFQxcnJEdmpwOFVCNTJZWUxzQV9jSnlsNWxIb2k5bnE3U3ZTRVNyYnVQRWVsS1VVSkFTdkQ1VHUwZUdmUTNqbWFwMmloWjM1XzJiay15ck8wUXhTVGRzTzJCOUZNUS1O?oc=5",
+   "source": "Franchising.com",
+   "date": "2026-12-31T05:35-06:00",
+   "mine": "Near you"
+  },
+  {
+   "title": "Applications Still Open For City’s Property Tax Relief Program",
+   "url": "https://blockclubchicago.org/2026/12/31/applications-still-open-for-citys-property-tax-relief-program/",
+   "source": "Block Club Chicago",
+   "date": "2026-12-31T08:00-06:00"
+  },
+  {
+   "title": "Kohinoor Bar & Grill Awaits Opening Date in Lincoln Park, Chicago",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjJ0eG9KbmMwR3h2UmxrenlwRWZZaUpOOUVfbHBqcmRtNUtRWE1fRTFEa1U3V012bHV4UWhlRlgzTUpNb3lPMWFWeUt3T2oyQzJmaE1zS1lpeHRiTlNZd0hDeXlOU0lYMXc5Tmk5MGFFY29ma2RhUUM0YnpTb21KWVY4U3llX0FYaFU4RWV4cXNCeFpXUTFxRjZkLUlXUl9JWmtGZg?oc=5",
+   "source": "Hoodline",
+   "date": "2026-12-30T15:54-06:00",
+   "mine": "Near you"
+  },
+  {
+   "title": "12 Things To Do Outside In Chicago This January",
+   "url": "https://blockclubchicago.org/2026/12/31/12-things-to-do-outside-in-chicago-this-january/",
+   "source": "Block Club Chicago",
+   "date": "2026-12-31T08:00-06:00"
+  },
+  {
+   "title": "Woodlawn Senior Home Residents Say They’ve Had No Heat For Weeks, Using Stoves For Warmth",
+   "url": "https://blockclubchicago.org/2026/12/30/woodlawn-senior-home-residents-say-theyve-had-no-heat-for-weeks-using-stoves-for-warmth/",
+   "source": "Block Club Chicago",
+   "date": "2026-12-30T16:09-06:00"
+  },
+  {
+   "title": "10 free things to do in Chicago this January 2027",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1NrdlR5bkFIUURKWW9aaW5zcjlYVFZROUpiUjc4RFVBYUhSYWtnRGhZeUVyLWtsZXZaWG1YUnF3OHpPN2w0WW5qSkYxQkF1cGduT1NVaDJ4ay1VVXdLSjdBekdpSGI5V3VLa3VJVTQxbDFQcm1DNWc2UHZkNm9abW1KUVc?oc=5",
+   "source": "Choose Chicago",
+   "date": "2027-01-01T08:06-06:00"
+  }
+ ],
+ "art": {
+  "title": "Gaming Set, Probably Made for the Russian Court",
+  "by": "Du Paquier Porcelain Manufactory",
+  "date": "c. 1735",
+  "medium": "Hard-paste porcelain, polychrome enamels, gold, and diamonds",
+  "text": "This richly decorated gaming box is one of the most extravagant works produced by the Du Paquier Porcelain Manufactory during its 25-year existence. Perhaps presented as a diplomatic gift, the box is painted in a complex, tightly organized pattern with colored enamels and gilding.",
+  "image": "https://www.artic.edu/iiif/2/55c7170e-0011-df2a-8943-b22cb5585661/full/843,/0/default.jpg",
+  "alt": "Gilded porcelain box of betting chips for card game.",
+  "url": "https://www.artic.edu/artworks/126981"
+ },
+ "nasa": null
 }
