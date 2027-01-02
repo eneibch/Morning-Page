@@ -656,7 +656,10 @@
   ],
   "x_posts_per_group": 12,
   "skip_news": [
-    "opinion |"
+    "opinion |",
+    "stock market open today",
+    "stock market closed today",
+    "trading hours"
   ],
   "big_games": [
     "playoff",

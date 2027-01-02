@@ -402,15 +402,17 @@ def when(text):
 
 def parse_rss(raw, limit, source=""):
     out, seen = [], set()
-    for i in ET.fromstring(raw).iter("item"):
-        title, url = (i.findtext("title") or "").strip(), (i.findtext("link") or "").strip()
+    root, atom = ET.fromstring(raw), "{http://www.w3.org/2005/Atom}"
+    for i in [*root.iter("item"), *root.iter(atom + "entry")]:
+        link = next((x.get("href") for x in i.findall(atom + "link") if x.get("rel", "alternate") == "alternate"), None)
+        title, url = strip_tags(i.findtext("title") or i.findtext(atom + "title")), (link or i.findtext("link") or "").strip()
         src = (i.findtext("source") or source).strip()
         if src and title.endswith(" - " + src):
             title = title[:-len(src) - 3]
         if not title or title.lower() in seen:
             continue
         seen.add(title.lower())
-        out.append({"title": title, "url": url, "source": src, "date": when(i.findtext("pubDate") or "")})
+        out.append({"title": title, "url": url, "source": src, "date": when(i.findtext("pubDate") or i.findtext(atom + "published") or i.findtext(atom + "updated") or "")})
         if len(out) == limit:
             break
     if not out:
@@ -593,7 +595,7 @@ def pick_chicago(items, c):
 
 # ---------- pictures ----------
 def strip_tags(t):
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t or ""))).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"</?(?:i|em|b|strong|span|a)\b[^>]*>", "", t or "", flags=re.I)))).strip()
 
 
 def sentences(t, limit):
@@ -606,51 +608,71 @@ def sentences(t, limit):
     return out
 
 
-ART = "https://api.artic.edu/api/v1/artworks/search?params="
+def opens(url):
+    """True if the address really returns a picture. Some sites refuse to show theirs elsewhere."""
+    if not (url or "").startswith("https://"):
+        return False
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return r.headers.get("Content-Type", "").startswith("image/")
+    except Exception as e:
+        note("Picture " + url[:80], e)
+        return False
+
+
+ART = "https://openaccess-api.clevelandart.org/api/artworks/?cc0&has_image=1&limit=1"
 
 
 def art(today):
-    """One highlight a day from the Art Institute of Chicago's public-domain works."""
-    def page(n):
-        q = {"query": {"bool": {"filter": [{"term": {"is_public_domain": True}}, {"term": {"is_boosted": True}}, {"exists": {"field": "image_id"}}]}},
-             "sort": [{"id": "asc"}], "limit": 1, "page": n,
-             "fields": ["id", "title", "artist_title", "artist_display", "date_display", "medium_display", "image_id", "short_description", "description", "thumbnail"]}
-        return get_json(ART + urllib.parse.quote(json.dumps(q)))
-    total = min(page(1)["pagination"]["total"], 900)
-    if not total:
-        raise ValueError("no artworks found")
-    return parse_art(page(today.toordinal() * 37 % total + 1)["data"][0])      # steps through the collection out of order
+    """One public-domain work a day from the Cleveland Museum of Art, featured works first."""
+    for group in ("&highlight=1", "&type=Painting"):
+        total = get_json(ART + group)["info"]["total"]
+        if total < 60:
+            continue
+        for extra in range(5):                  # skip works with no write-up or a picture that will not open
+            a = parse_art(get_json(f"{ART}{group}&skip={(today.toordinal() * 37 + extra * 101) % total}")["data"][0])
+            if a["text"] and opens(a["image"]):
+                return a
+    raise ValueError("no artwork with a working picture")
 
 
 def parse_art(a):
-    return {"title": a["title"], "by": a.get("artist_title") or strip_tags((a.get("artist_display") or "").split("\n")[0]),
-            "date": a.get("date_display") or "", "medium": a.get("medium_display") or "",
-            "text": sentences(strip_tags(a.get("short_description") or a.get("description")), 320),
-            "image": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/843,/0/default.jpg",
-            "alt": (a.get("thumbnail") or {}).get("alt_text") or a["title"], "url": f"https://www.artic.edu/artworks/{a['id']}"}
+    who = re.sub(r"\s*\(.*$", "", (a.get("creators") or [{}])[0].get("description") or "")
+    return {"title": strip_tags(a["title"]), "by": who or ", ".join(a.get("culture") or []), "date": a.get("creation_date") or "",
+            "medium": (a.get("technique") or "").capitalize(), "museum": "Cleveland Museum of Art",
+            "text": sentences(strip_tags(a.get("description") or a.get("did_you_know")), 320),
+            "image": ((a.get("images") or {}).get("web") or {}).get("url") or "", "alt": strip_tags(a["title"]), "url": a["url"]}
+
+
+def parse_iotd(raw):
+    i = next(ET.fromstring(raw).iter("item"))
+    pic = i.find("enclosure")
+    return {"title": strip_tags(i.findtext("title")), "text": sentences(strip_tags(i.findtext("description")), 320),
+            "image": re.sub("^http:", "https:", pic.get("url")) if pic is not None else "", "alt": strip_tags(i.findtext("title")),
+            "credit": "NASA", "date": when(i.findtext("pubDate") or ""), "video": False, "url": i.findtext("link") or "https://www.nasa.gov"}
+
+
+def parse_apod(a):
+    image = a.get("url") if a.get("media_type") == "image" else a.get("thumbnail_url")
+    return {"title": a["title"], "text": sentences(strip_tags(a["explanation"]), 320), "image": image or "", "alt": a["title"],
+            "credit": strip_tags(a.get("copyright")) or "NASA", "date": a["date"], "video": a.get("media_type") != "image",
+            "url": "https://apod.nasa.gov/apod/ap" + a["date"][2:].replace("-", "") + ".html"}
 
 
 def nasa():
-    """Astronomy Picture of the Day, from NASA's data service or, if that is busy, its web page."""
-    try:
-        a = get_json("https://api.nasa.gov/planetary/apod?thumbs=true&api_key=" + (os.environ.get("NASA_API_KEY") or "DEMO_KEY"))
-        image = a.get("url") if a.get("media_type") == "image" else a.get("thumbnail_url")
-        return {"title": a["title"], "text": sentences(strip_tags(a["explanation"]), 320), "image": image or "", "alt": a["title"],
-                "credit": strip_tags(a.get("copyright")) or "NASA", "date": a["date"], "video": a.get("media_type") != "image",
-                "url": "https://apod.nasa.gov/apod/ap" + a["date"][2:].replace("-", "") + ".html"}
-    except Exception as e:
-        note("NASA data service", e)
-    return parse_apod_page(get("https://apod.nasa.gov/apod/astropix.html").decode("utf-8", "replace"))
-
-
-def parse_apod_page(p):
-    image = re.search(r"<img\s+src=\"(image/[^\"]+)\"", p, re.I)
-    title = strip_tags(re.search(r"<b>(.+?)</b>", p, re.S | re.I)[1])
-    text = strip_tags(re.search(r"Explanation:\s*</b>(.+?)(?:<p>\s*<center>|Tomorrow's picture)", p, re.S | re.I)[1])
-    credit = re.search(r"Credit[^:]*:\s*</b>(.+?)</center>", p, re.S | re.I)
-    return {"title": title, "text": sentences(text, 320), "image": "https://apod.nasa.gov/apod/" + image[1] if image else "",
-            "alt": title, "credit": strip_tags(credit[1]) if credit else "NASA", "date": "", "video": not image,
-            "url": "https://apod.nasa.gov/apod/astropix.html"}
+    """NASA's Image of the Day, or the Astronomy Picture of the Day if that is unavailable."""
+    key = os.environ.get("NASA_API_KEY") or "DEMO_KEY"
+    for label, fn in (("Image of the Day", lambda: parse_iotd(get("https://www.nasa.gov/feeds/iotd-feed/"))),
+                      ("Astronomy Picture of the Day", lambda: parse_apod(get_json(
+                          "https://api.nasa.gov/planetary/apod?thumbs=true&api_key=" + key)))):
+        try:
+            p = fn()
+            if opens(p["image"]):
+                return p
+        except Exception as e:
+            note("NASA " + label, e)
+    raise ValueError("no NASA picture would open")
 
 
 # ---------- posts on X (optional, paid) ----------
@@ -787,7 +809,7 @@ def build(cfg, old, now):
         new["teams"].append(row)
     new["national"] = attempt("national news", lambda: merged_news(cfg["news"]["national"], 6, (), [*cfg["skip"], *cfg["skip_news"]], 3)) or old["national"]
     new["chicago"] = attempt("Chicago news", lambda: chicago_news(cfg["chicago"])) or old.get("chicago", [])
-    new["art"] = attempt("art of the day", lambda: art(now.date())) or old.get("art")
+    new["art"] = attempt("art of the day", lambda: art(now.date())) or ((old.get("art") or {}).get("museum") and old["art"]) or None
     new["nasa"] = attempt("NASA photo", nasa) or old.get("nasa")
     new["watch"] = attempt("big games", lambda: big_games(cfg, now)) or []     # never show an old schedule
     was = {l["name"]: l for l in old["leagues"]}
