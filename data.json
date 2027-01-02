@@ -1,39 +1,37 @@
 {
- "updated": "2027-01-02T05:14:43-06:00",
- "stale": [
-  "NASA photo"
- ],
+ "updated": "2027-01-02T07:22:30-06:00",
+ "stale": [],
  "weather": {
   "place": "Chicago 60614",
-  "now": 34.0,
+  "now": 36.6,
   "days": [
    {
     "date": "2027-01-02",
-    "hi": 38.9,
-    "lo": 33.7,
-    "kind": "clear",
-    "text": "Clear",
+    "hi": 39.1,
+    "lo": 33.4,
+    "kind": "cloudy",
+    "text": "Cloudy",
     "wet": "No rain or snow expected",
     "amount": "",
-    "feels": "30° high, 23° low",
+    "feels": "31° high, 23° low",
     "wind": "Up to 16 mph from the E",
     "gust": "Up to 24 mph",
-    "humidity": "About 77%",
+    "humidity": "About 79%",
     "sun": "7:18 AM, 4:30 PM",
     "parts": [
      {
       "label": "Morning",
-      "temp": 37.2,
+      "temp": 37.4,
       "rain": 0
      },
      {
       "label": "Afternoon",
-      "temp": 38.7,
+      "temp": 39.1,
       "rain": 0
      },
      {
       "label": "Evening",
-      "temp": 37.4,
+      "temp": 36.8,
       "rain": 0
      },
      {
@@ -69,48 +67,48 @@
      },
      {
       "label": "Evening",
-      "temp": 39.4,
+      "temp": 39.5,
       "rain": 0
      },
      {
       "label": "Overnight",
       "temp": 39.4,
-      "rain": 11
+      "rain": 0
      }
     ]
    },
    {
     "date": "2027-01-04",
-    "hi": 47.3,
+    "hi": 45.4,
     "lo": 39.4,
     "kind": "cloudy",
     "text": "Cloudy",
     "wet": "41% chance of rain, 7 AM to 1 PM",
     "amount": "0.02 in",
-    "feels": "41° high, 28° low",
-    "wind": "Up to 16 mph from the SE",
-    "gust": "Up to 42 mph",
-    "humidity": "About 78%",
+    "feels": "39° high, 28° low",
+    "wind": "Up to 15 mph from the SE",
+    "gust": "Up to 39 mph",
+    "humidity": "About 80%",
     "sun": "7:18 AM, 4:32 PM",
     "parts": [
      {
       "label": "Morning",
-      "temp": 44.3,
+      "temp": 42.5,
       "rain": 41
      },
      {
       "label": "Afternoon",
-      "temp": 47.3,
+      "temp": 45.4,
       "rain": 41
      },
      {
       "label": "Evening",
-      "temp": 46.8,
+      "temp": 44.9,
       "rain": 12
      },
      {
       "label": "Overnight",
-      "temp": 44.9,
+      "temp": 43.9,
       "rain": 3
      }
     ]
@@ -149,10 +147,10 @@
      "date": "2027-01-01T16:30-06:00"
     },
     {
-     "title": "Chicago Bears rookie TE Sam Roush heads to injured reserve with a lacerated kidney",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkw3N3pyS0lxTmtEYXpQNGdCbW9TX0dacFprd0x0bXZyZlhoMGhvd0thaGE4Skw3b1hsbkx6WEczMEY3ZmFMcVlVZ01hYmdVaWtSRmduekVSam94RHg5dDRIOUNELTlPak90bHl0OHBNOC1HcHZxdlRKQmc2cTdOZERwS3c1RWJDT2VV?oc=5",
-     "source": "Chicago Tribune",
-     "date": "2027-01-01T12:03-06:00"
+     "title": "Bears-Lions: What To Watch For",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcTdrSHFkS0h5QkRaVzBkcnJkUWs0QS1oU1dGUi1qMExiY1V2eFlGank2OW84UzQxaV9QWXI4SGtCNUp0UzdsWkw1c0pMd3JvdnRfbTdTQUxRczk2dHNwTTJsWDNtck5PMW5aZ2dhb3BRT0hNd0JuM1daSjh2V3FjNTVCLUJJanNzcjJ1WHpZNkl0bDYySktBS2lUTlhhWmhCR1JEX0FWd3c2UmxoTkxjdC1XbndoVjdpRmtQTWVORzZkYU01V1pHN01sQjQ?oc=5",
+     "source": "Chicago Sun-Times",
+     "date": "2027-01-02T06:04-06:00"
     }
    ],
    "name": "Chicago Bears"
@@ -169,7 +167,7 @@
    "next": null,
    "news": [
     {
-     "title": "Who is out of eligibility, who can return for IU football:  Safety",
+     "title": "Who is out of eligibility, who can return for IU football: Safety",
      "url": "https://www.thedailyhoosier.com/who-is-out-of-eligibility-who-can-return-for-iu-football-safety/",
      "source": "The Daily Hoosier",
      "date": "2027-01-01T20:47-06:00"
@@ -223,7 +221,7 @@
      "title": "Undefeated Indiana Men’s Basketball Returns Saturday: Hoosiers’ Next Game Promises to Thrill",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHV5UHZicDRKWVBZUTlhSW4tWXdPMnVpZmRKckhWLXU1cW9ZbFpMSE5DV2RPdFFCRnF5Wm51dVZMaTh1NUt5WENZaDk2RkJMUlBnZ2ZfLURUMHdnQ0FtS3RVYmxDZ2RGNlFOcl9LU1NRb2Njb0JqYlZKdDNkOEZSSHhDZUUxdnM1LXZ5aWtZdGdUSGxvV1l2UUpMOEpsMEs2UUswTzhFSF9wa3RBNVd0Zm1BM2ktQ0xmZlp5VmdZUkJhR2ZILXc?oc=5",
      "source": "Hoosier Enquirer",
-     "date": "2027-01-01T03:20-06:00"
+     "date": "2027-01-01T20:23-06:00"
     }
    ],
    "name": "IU basketball"
@@ -240,10 +238,10 @@
    },
    "news": [
     {
-     "title": "In memoriam: The White Sox’s other losses in 2026",
-     "url": "https://soxmachine.com/2027/01/in-memoriam-the-white-soxs-other-losses-in-2026/",
+     "title": "Sporcle Saturday: At least a double and a triple",
+     "url": "https://soxmachine.com/2027/01/sporcle-saturday-at-least-a-double-and-a-triple/",
      "source": "Sox Machine",
-     "date": "2027-01-01T07:00-06:00"
+     "date": "2027-01-02T07:00-06:00"
     },
     {
      "title": "In Memoriam: The White Sox We Lost in 2026",
@@ -332,6 +330,12 @@
     "date": "2027-01-01T17:59-06:00"
    },
    {
+    "title": "Is It Still Safe to Invest in the Stock Market in 2027? Here's My Honest Opinion.",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQREdQWXNmTTYtRmRXVC1BT3lad2R5WnNaSUEtWjRia0Y1TFlUdnJZS1pzYlRLM3NUZjFCS1hQSmxHTWlaSWZrNnlrSHVwRjNOM0llRnFKdFhpeFloYTB6ZmpDbVNhNXlZWUN4SG9qS3lwVEl3a0g0YlJVQXY0M01xeThGejJweHdoajZuMVR4SjhPazdaTm9zZGhhTQ?oc=5",
+    "source": "Yahoo Finance",
+    "date": "2027-01-02T04:04-06:00"
+   },
+   {
     "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
     "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
     "source": "WSJ",
@@ -348,12 +352,6 @@
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
     "source": "Barron's",
     "date": "2027-01-01T18:38-06:00"
-   },
-   {
-    "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
-    "source": "AgroLatam",
-    "date": "2027-01-01T10:45-06:00"
    }
   ]
  },
@@ -554,12 +552,6 @@
      "date": "2027-01-02T05:00-06:00"
     },
     {
-     "title": "Commanders play up or down to the level of their opponent like no other NFL team",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeF9pTUNaWW9zcHhLSU92OWttZ2VNLVF2VWhIR1dvR0IwVnJYRVB0WmZmcXJoR2ZLNmNSX2VPR2VHSThGNXVQeEllMzZQU0RqSDNBZUtUTkIzVmR1dEFpYUZHdl9WWXR5bXBlNC01RXdaMHV6RDg1VWhvQWdSM0NmamJsa1pUd0tOUnpNRlRZemUwUTkyTkNIRWpJeFVLaEE1WmZsVW1xSkcyYjdHcE40WjJOQl9lTzVXOWpWeHJSQjRzQkpYTDQ1WTU0TVJHWHlqNUNGal9DdmZoUQ?oc=5",
-     "source": "NBC Sports",
-     "date": "2027-01-02T04:18-06:00"
-    },
-    {
      "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
      "source": "CBS Sports",
@@ -570,6 +562,12 @@
      "url": "https://www.espn.com/nfl/story/_/id/50920081/titans-5-best-moments-nissan-stadium-closes",
      "source": "ESPN",
      "date": "2026-12-31T05:00-06:00"
+    },
+    {
+     "title": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
+     "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/",
+     "source": "CBS Sports",
+     "date": "2027-01-01T17:22-06:00"
     }
    ]
   },
@@ -584,7 +582,7 @@
      "mine": "IU football"
     },
     {
-     "title": "Who is out of eligibility, who can return for IU football:  Safety",
+     "title": "Who is out of eligibility, who can return for IU football: Safety",
      "url": "https://www.thedailyhoosier.com/who-is-out-of-eligibility-who-can-return-for-iu-football-safety/",
      "source": "The Daily Hoosier",
      "date": "2027-01-01T20:47-06:00",
@@ -603,10 +601,10 @@
      "date": "2027-01-01T20:56-06:00"
     },
     {
-     "title": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste",
+     "title": "Georgia's Rasean Dinkins admits CFP handcuffs celebration in poor taste",
      "url": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
      "source": "ESPN",
-     "date": "2027-01-02T00:51-06:00"
+     "date": "2027-01-02T07:14-06:00"
     },
     {
      "title": "No. 1 Georgia throttles No. 8 BYU in Peach Bowl to advance to College Football Playoff semifinals",
@@ -634,28 +632,28 @@
      "mine": "IU basketball"
     },
     {
-     "title": "New Year’s Resolutions for Seven Men’s College Basketball Programs in Need of Change",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWtIcTQySWZVS2V2RVB5QXhvLXA2aGhpVk5iVWI0R0RXV3FFOGs1bFktYzhzTUR2d2o4Um5YNW9RWkhwdXZ4WXpNXzZmamZUTXZpbGJRLTJEM2tzMmRGczNIX2FLMWZZZFlOb29PWU5SLVJlajVrN1d2dG96SDJjYWk2bW9vd01GVFNpbVNid3BJS21NT2U0SkVZenQwanNfd2w0?oc=5",
-     "source": "Sports Illustrated",
-     "date": "2026-12-31T06:00-06:00"
+     "title": "WashU basketball coach Lisa Stone suffers life-threatening injuries after being hit by car - The Athletic",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeDc5OGxMdDAyZDE1bWpoUEkyb1JQUjlDZlVFQmFVNW12dXJkMWREajBnQ1Bwa1dKdnBDNGZtOEgxSXdkNE9YSU1SWUNPZDlFejgxcWl5TWk3X09SNUVHMk1NU0dEZzI0Smt1V0UxZnFGWk5DaENLblM4OUVIbFI5QWVtRXV3c2p1dFdkb0pyWm8yQlI4S3FweDhEUlJTSlZvb1RkR1FjbGlyeXoxM1I5LUtsX09mVUxGNXY0NW9ISmVZclpRUEdfWGZFQlZQQQ?oc=5",
+     "source": "The New York Times",
+     "date": "2027-01-01T11:25-06:00"
     },
     {
      "title": "Gonzaga's offense comes alive ahead of historic Pac-12 debut",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON3pzM2hYVlRwYmlfQWpjeGdacXY0Ql9Qa25PWVBYMGJNcEt0MnhUR21rU1FGMlVNaUdGeXhDUzlZUVBLQ0NEMEticF9DdmNZa05RRDNyRGFpb0VDSjdxa1NSOUNpOHMtOTI0c2dIRzJGSWNteE9tUkMtZEdsaDJpMWFQVlN2bDlSSVJXZmpSa2tXZTZWY0xEeTAzYWpkWXhyZHU3R29RQ2RWWUU?oc=5",
      "source": "Sports Illustrated",
-     "date": "2026-12-31T23:20-06:00"
-    },
-    {
-     "title": "Gonzaga gets long-awaited backcourt boost ahead of Pac-12 play",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWVZci11YmRIeldFSHFlR3oyLUNRZFhQN1ZTMUxpR1NoUlg2SGJ1bjBydGcxQllrdVlVYTVMQTVwczN2U0VKbENBUEdNdnJaNWYzVDFhWDFKcV9vaEVkcVl6SEZhXzI2MUVuTUY3c1FaSnc1eUpoNkhQZ1YzUGM5UVVaOFRDdDRyWXdJd3lfT29wbTRHSFVkM2tYNWtObmJndUJF?oc=5",
-     "source": "Sports Illustrated",
-     "date": "2026-12-31T18:14-06:00"
+     "date": "2026-12-31T21:03-06:00"
     },
     {
      "title": "2027 NCAA Tournament Bracketology: LSU rises to a No. 1 seed, North Carolina out of 76-team field projection",
      "url": "https://www.cbssports.com/college-basketball/news/2027-ncaa-tournament-bracketology-lsu-no-1-north-carolina-76-team-field-projection/",
      "source": "CBS Sports",
      "date": "2027-01-01T12:51-06:00"
+    },
+    {
+     "title": "College basketball rankings: UConn off to fast start in Big East despite injuries to key players",
+     "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-uconn-top-25-and-1/",
+     "source": "CBS Sports",
+     "date": "2027-01-01T12:31-06:00"
     }
    ]
   },
@@ -670,10 +668,10 @@
      "mine": "White Sox"
     },
     {
-     "title": "In memoriam: The White Sox’s other losses in 2026",
-     "url": "https://soxmachine.com/2027/01/in-memoriam-the-white-soxs-other-losses-in-2026/",
-     "source": "Sox Machine",
-     "date": "2027-01-01T07:00-06:00",
+     "title": "In Memoriam: The White Sox We Lost in 2026",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFVQaHQzWHh0djJzaW5lemdyUkdpYnV6c3RUV2NDVUlWNS1yM3lzMUJ3d1lPRVRDbDBHaHI5V20wRjRqY2dLZWJFNlJUcFRBV2JxQkN1VjV0RkZPMFZCWExwZ29ta0U1Mzh6SGxhODJMaDRVMHFNWk9WQmMySWpyU19CRlV0RXBJUXhDMWdoVEp1UFpSVGE3aHR5bXhxV0E2OEVCdGhR?oc=5",
+     "source": "South Side Sox",
+     "date": "2026-12-31T10:42-06:00",
      "mine": "White Sox"
     },
     {
@@ -824,18 +822,20 @@
  ],
  "posts": {},
  "problems": [
-  "Partial Chicago: ValueError feed had no usable headlines",
-  "NASA data service: TimeoutError The read operation timed out",
-  "FAILED NASA photo: TypeError 'NoneType' object is not subscriptable",
   "Partial NCAA basketball: ValueError ESPN list was empty"
  ],
  "chicago": [
   {
-   "title": "Big Blue Swim School Opening in Chicago’s Lincoln Park Neighborhood",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGxpbVVtYkszRHJ5cnNpRE16ZTdseDNnb3duZ3U1Z3RVZnhfd1d1VzZ6Z2ZtcnJVVjVkSGZsN1VsT3NyY0Fpd1RHU0JJVFBub2pkbVlkZmNRV0Q5dmk5Z21ncmVEaFNpTENnTHkxLU1oeUQ2cE1MM3lRTjl2X2JYbWwxN1RRTFZVYzY5X29lZkZxRGRDTWxyMHlMMVFLaUxjM1QybWRVRTBmWW1HSm11TVJkQdIBuAFBVV95cUxNLWt6R2hjQkZpV0lPV1J1U1A1Q214NkV1M1dVMUpYVUd1RUxuQnBHZm1odUVEMVZ2UUNJTFVjT294QzFlc1AwZ0s3Ul9wczhWSklLZmJUdUo0NFQxcnJEdmpwOFVCNTJZWUxzQV9jSnlsNWxIb2k5bnE3U3ZTRVNyYnVQRWVsS1VVSkFTdkQ1VHUwZUdmUTNqbWFwMmloWjM1XzJiay15ck8wUXhTVGRzTzJCOUZNUS1O?oc=5",
-   "source": "Franchising.com",
-   "date": "2026-12-31T05:35-06:00",
-   "mine": "Near you"
+   "title": "Should dogs be allowed in restaurants? Here's what you told us",
+   "url": "https://chicago.suntimes.com/food-drink/2027/01/02/should-dogs-be-allowed-in-restaurants-heres-what-you-told-us",
+   "source": "Chicago Sun-Times",
+   "date": "2027-01-02T06:30-06:00"
+  },
+  {
+   "title": "Youth crush it at city budget hearings",
+   "url": "https://chicago.suntimes.com/letters-to-the-editor/2027/01/02/youth-city-budget-gender-based-violence-uic-hard-scrabble-sky-pavilion-trump-cuba-earth",
+   "source": "Chicago Sun-Times",
+   "date": "2027-01-02T06:00-06:00"
   },
   {
    "title": "Applications Still Open For City’s Property Tax Relief Program",
@@ -860,23 +860,27 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XdFRaS3o4RXFtQjZzWHk1MEtOTUhScng2dllJZTQ2N2laMkFueTFkeGlnT2NtNkpvQ2VFOFNhbjc3NXd4R2pTVkN1eFVXYWtHYTlqU1pkcWZ2T1RfbkR4dFZhOFcwNWtDWURVS0dqcmxhTmhvemdyYUtGN24?oc=5",
    "source": "Chicago Tribune",
    "date": "2026-12-31T12:43-06:00"
-  },
-  {
-   "title": "10 free things to do in Chicago this January 2027",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1NrdlR5bkFIUURKWW9aaW5zcjlYVFZROUpiUjc4RFVBYUhSYWtnRGhZeUVyLWtsZXZaWG1YUnF3OHpPN2w0WW5qSkYxQkF1cGduT1NVaDJ4ay1VVXdLSjdBekdpSGI5V3VLa3VJVTQxbDFQcm1DNWc2UHZkNm9abW1KUVc?oc=5",
-   "source": "Choose Chicago",
-   "date": "2027-01-01T08:06-06:00"
   }
  ],
  "art": {
-  "title": "King Vulture",
-  "by": "Johann Joachim Kändler",
-  "date": "1734",
-  "medium": "Hard-paste porcelain and polychrome enamels",
-  "text": "Produced beginning in 1710, Meissen porcelain was an exclusive luxury good of its time. Around 1728, Augustus, the king of Poland, conceived of replicating the animal kingdom in porcelain for a Baroque palace.",
-  "image": "https://www.artic.edu/iiif/2/4216354e-9c12-4129-a43f-a5c114fb95f1/full/843,/0/default.jpg",
-  "alt": "Porcelain vulture with red, black, feathers on white tree stump.",
-  "url": "https://www.artic.edu/artworks/189715"
+  "title": "Ancestral Commemorative Head (uhunmwun-elao)",
+  "by": "Nigeria, Benin Kingdom, Ẹdo peoples, members of the Igun Eronmwon (royal brasscasters) guild",
+  "date": "possibly mid-1500s or early 1600s",
+  "medium": "Copper alloy and iron",
+  "museum": "Cleveland Museum of Art",
+  "text": "Brass heads are among many objects a new Ọba commissions when dedicating a shrine to their predecessor. This head of an Ọba wears layered necklaces of royal coral beads. Tubular beads adorn both the netted cap and slender braids alongside his temples.",
+  "image": "https://openaccess-cdn.clevelandart.org/1938.6/1938.6_web.jpg",
+  "alt": "Ancestral Commemorative Head (uhunmwun-elao)",
+  "url": "https://clevelandart.org/art/1938.6"
  },
- "nasa": null
+ "nasa": {
+  "title": "Artemis III SLS Short Stack Rolls Out",
+  "text": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.",
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+  "alt": "Artemis III SLS Short Stack Rolls Out",
+  "credit": "NASA",
+  "date": "2026-12-31T09:38-06:00",
+  "video": false,
+  "url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/"
+ }
 }
